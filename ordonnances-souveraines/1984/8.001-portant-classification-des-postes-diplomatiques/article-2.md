@@ -2,9 +2,9 @@
 
 Les postes consulaires sont les suivants :
 
-- Afrique du Sud : Johannesburg ;
+- Afrique du Sud : Johannesburg, Cap Town,
 
-- Allemagne (République Fédérale d') : Düsseldorf, Francfort/Main, Hambourg, Munich, Potsdam, Stuttgart ;
+- Allemagne (République Fédérale d') : Berlin, Düsseldorf, Frankfort, Hambourg, Munich, Stuttgart ; Düsseldorf, Francfort/Main, Hambourg, Munich, Potsdam, Stuttgart ;
 
 - Argentine : Buenos Aires ;
 
@@ -14,15 +14,11 @@ Les postes consulaires sont les suivants :
 
 - Bahamas : Nassau ;
 
-- Belgique : Anvers, Liège, Ostende ;
+- Belgique : Anvers, Bruxelles, Liège, Ostende ;
 
 - Bermudes (Îles) : Hamilton ;
 
 - Brésil : Sao Paulo ;
-
-- Burkina Faso : Ouagadougou ;
-
-- Burundi : Bujumbura ;
 
 - Cameroun : Douala ;
 
@@ -30,9 +26,11 @@ Les postes consulaires sont les suivants :
 
 - Chili : Santiago, Valparaiso ;
 
-- Chine (République Populaire de) : Beijing, Hong Kong, Shangai ;
+- Chine, Hong-Kong, Shanghai ;
 
 - Chypre : Nicosie ;
+
+- Chili : Valparaiso ;
 
 - Colombie : Bogota ;
 
@@ -46,27 +44,17 @@ Les postes consulaires sont les suivants :
 
 - Danemark : Copenhague ;
 
-- Djibouti (République de) : Djibouti ;
-
 - Égypte : Le Caire ;
 
 - Équateur : Guayaquil, Quito ;
 
 - Espagne : Barcelone, Bilbao, Madrid, Malaga, Palma de Majorque, Santa Cruz de Tenerife, Valence ;
 
-- Estonie : Tallinn ;
-
-- États-Unis d'Amérique : Atlanta, Boston, Chicago, Dallas, Las Vegas, Los Angeles, Miami, New York, La Nouvelle Orléans, San Francisco ;
+- États-Unis d'Amérique : Atlanta, Boston, Chicago, Dallas, Los Angeles, Miami, New York, San Francisco ;
 
 - Finlande : Helsinki ;
 
-- France : Bordeaux, Lille, Lyon, Marseille, Nantes, Strasbourg, Toulouse ;
-
-- Gabon : Libreville ;
-
-- Géorgie : Tbilissi ;
-
-- Ghana : Accra ;
+- France : Bordeaux, Calais, Le Havre, Lyon, Marseille, Montpellier, Nice, Papeete, Strasbourg, Toulouse ;
 
 - Grande-Bretagne : Birmingham, Bristol, Edimbourg, Londres, Manchester ;
 
@@ -76,8 +64,6 @@ Les postes consulaires sont les suivants :
 
 - Hong Kong : Hong Kong ;
 
-- Hongrie (République de) : Budapest ;
-
 - Inde : New Dehli ;
 
 - Indonésie : Djakarta ;
@@ -86,43 +72,23 @@ Les postes consulaires sont les suivants :
 
 - Israël : Tel Aviv ;
 
-- Italie : Ancône, Bari, Bologne, Cagliari, Florence, Gênes, Milan, Naples, Palerme, Turin, Venise ;
-
-- Jamaïque : Kingston ;
+- Italie : Bari, Bologne, Cagliari, Florence, Gênes, Livourne, Milan, Naples, Palerme, Rome, Trieste, Turin, Venise, Vintimille ;
 
 - Japon : Tokyo ;
-
-- Kenya : Nairobi ;
-
-- Lettonie : Riga ;
 
 - Liban : Beyrouth, Tripoli ;
 
 - Liechtenstein : Vaduz ;
 
-- Lituanie : Vilnius ;
-
 - Luxembourg : Luxembourg ;
 
 - Madagascar : Antananarivo ;
 
-- Malaisie : Kuala Lumpur ;
-
-- Mali : Bamako ;
-
 - Malte : La Valette ;
 
-- Maroc : Agadir, Casablanca, Rabat ;
+- Maroc : Rabat ;
 
-- Mauritanie : Nouakchott ;
-
-- Mexique : Mexico ;
-
-- Mongolie : Oulan-Bator ;
-
-- Mozambique (République du) ; Maputo ;
-
-- Népal : Katmandou ;
+- Mexique : Mexico ; Casablanca ;
 
 - Niger : Niamey ;
 
@@ -138,29 +104,11 @@ Les postes consulaires sont les suivants :
 
 - Philippines : Manille ;
 
-- Pologne : Varsovie ;
-
 - Porto Rico : San Juan ;
 
 - Portugal : Lisbonne, Ponta Delgada, Porto ;
 
-- République de Bulgarie : Sofia ;
-
-- République de Corée : Séoul ;
-
-- République Dominicaine : Saint Domingue ;
-
-- République du Kazakhstan : Astana ;
-
-- République de Maurice : Port Louis ;
-
-- République Slovaque : Bratislava ;
-
-- République Tchèque : Prague ;
-
-- Roumanie : Bucarest ;
-
-- Russie (Fédération de) : Moscou, Rostov-sur-le-Don, Saint-Pétersbourg ;
+- Russie (Fédération de) : Saint-Pétersbourg ;
 
 - Saint-Marin : Saint-Marin ;
 
@@ -172,24 +120,14 @@ Les postes consulaires sont les suivants :
 
 - Singapour : Singapour ;
 
-- Slovénie : Ljubljana ;
-
 - Suède : Göteborg, Stockolm ;
 
-- Suisse : Bâle, Berne, Lugano, Zurich ;
-
-- Sultanat d'Oman : Muscat ;
+- Suisse : Bâle, Berne, Genève, Lugano, Zurich ;
 
 - Thaïlande : Bangkok ;
-
-- Timor-Leste : Dili ;
 
 - Tunisie : Tunis ;
 
 - Turquie : Istanbul ;
 
-- Vanuatu : Port-Vila ;
-
-- Venezuela : Caracas ;
-
-- Vietnam : Hanoi.
+- Venezuela : Caracas.
