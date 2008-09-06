@@ -20,13 +20,15 @@ Les postes consulaires sont les suivants :
 
 - Brésil : Sao Paulo ;
 
+- Burkina Faso : Ouagadougou ;
+
 - Cameroun : Douala ;
 
 - Canada : Montréal, Vancouver, Toronto ;
 
 - Chili : Santiago, Valparaiso ;
 
-- Chine, Hong-Kong, Shanghai ;
+- Chine (République Populaire de) : Beijing, Hong Kong, Shangai ;
 
 - Chypre : Nicosie ;
 
@@ -48,7 +50,9 @@ Les postes consulaires sont les suivants :
 
 - Équateur : Guayaquil, Quito ;
 
-- Espagne : Alicante, Barcelone, Las Palmas, Madrid, Malaga, Palma de Majorque, Saint-Sébastien, Santa Cruz de Ténériffe, Valence, Vigo ; Barcelone, Bilbao, Madrid, Malaga, Palma de Majorque, Saint-Sébastien, Santa Cruz de Ténériffe, Valence ;
+- Espagne : Barcelone, Bilbao, Madrid, Malaga, Palma de Majorque, Santa Cruz de Tenerife, Valence ;
+
+- Estonie : Tallinn ;
 
 - États-Unis d'Amérique : Atlanta, Boston, Chicago, Dallas, Los Angeles, Miami, New York, San Francisco ;
 
@@ -64,6 +68,8 @@ Les postes consulaires sont les suivants :
 
 - Hong Kong : Hong Kong ;
 
+- Hongrie (République de) : Budapest ;
+
 - Inde : New Dehli ;
 
 - Indonésie : Djakarta ;
@@ -74,7 +80,11 @@ Les postes consulaires sont les suivants :
 
 - Italie : Bari, Bologne, Cagliari, Florence, Gênes, Livourne, Milan, Naples, Palerme, Rome, Trieste, Turin, Venise, Vintimille ;
 
+- Jamaïque : Kingston ;
+
 - Japon : Tokyo ;
+
+- Kenya : Nairobi ;
 
 - Liban : Beyrouth, Tripoli ;
 
@@ -87,6 +97,8 @@ Les postes consulaires sont les suivants :
 - Malte : La Valette ;
 
 - Maroc : Rabat ;
+
+- Mauritanie : Nouakchott ;
 
 - Mexique : Mexico ; Casablanca ;
 
@@ -104,11 +116,17 @@ Les postes consulaires sont les suivants :
 
 - Philippines : Manille ;
 
+- Pologne : Varsovie ;
+
 - Porto Rico : San Juan ;
 
 - Portugal : Lisbonne, Ponta Delgada, Porto ;
 
-- Russie (Fédération de) : Saint-Pétersbourg ;
+- République de Bulgarie : Sofia ;
+
+- République de Maurice : Port Louis.
+
+- Russie (Fédération de) : Moscou, Saint-Pétersbourg ;
 
 - Saint-Marin : Saint-Marin ;
 
@@ -119,6 +137,8 @@ Les postes consulaires sont les suivants :
 - Seychelles : Port Victoria ;
 
 - Singapour : Singapour ;
+
+- Slovénie : Ljubljana ;
 
 - Suède : Göteborg, Stockolm ;
 
