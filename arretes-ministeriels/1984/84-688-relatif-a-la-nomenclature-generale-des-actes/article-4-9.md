@@ -36,4 +36,4 @@ Séance de prévention des lésions des pieds à risque de grade 2 ou de grade 3
 
 La facturation des séances de prévention n'est autorisée que si le pédicure-podologue fait état d'une formation spécifique aux soins du patient diabétique en plus de sa formation initiale et si l'environnement d'exécution des soins est conforme au référentiel de moyens prévu à la convention nationale des pédicures-podologues, et défini par la profession.
 
-La facturation, le même jour, pour un même patient, de deux séances de prévention ou d'une séance de prévention et d'un acte de l'article 3 «Actes de pédicurie' n'est pas autorisée»'.
+La facturation, le même jour, pour un même patient, de deux séances de prévention ou d'une séance de prévention et d'un acte de l'article 3 »Actes de pédicurie' n'est pas autorisée«'.

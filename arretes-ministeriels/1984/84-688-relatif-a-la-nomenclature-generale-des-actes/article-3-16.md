@@ -4,9 +4,7 @@ Stations thermales pour lesquelles une prise en charge peut être accordée (les
 
 Stations thermales | Orientations thérapeutiques
 
-Aix-en-Provence (Bouches-du-Rhône)............ | Phlébologie, Gynécologie, - Maladies de l'appareil génital, Rhumatologie et séquelles de traumatismes ostéo-articulaires.
-
-Stations thermales | Orientations thérapeutiques
+Aix-en-Provence (Bouches-du-Rhône) | Phlébologie, Gynécologie, - Maladies de l'appareil génital, Rhumatologie et séquelles de traumatismes ostéo-articulaires.
 
 Aix-les-Bains - Marlioz (Savoie)............ | Voies respiratoires, stomatologie.
 
@@ -26,7 +24,7 @@ Aurensan (Gers)............ | Rhumatologie et séquelles de traumatismes ostéo-
 
 Avène-les-Bains (Hérault) ............ | Dermatologie et stomatologie.
 
-Ax-les-Thermes (Ariège)............ - Rhumatologie et séquelles de traumatismes ostéo-articulaires. Voies respiratoires.
+Ax-les-Thermes (Ariège)............ | Rhumatologie et séquelles de traumatismes ostéo-articulaires. Voies respiratoires.
 
 Bagnères-de-Bigorre (Hautes-Pyrénées)............ | Rhumatologie et séquelles de traumatismes ostéo-articulaires. Thérapeutiques des affections psychosomatiques. Voies respiratoires.
 
@@ -37,8 +35,6 @@ Bagnols-les-Bains (Lozère) ............ | Rhumatologie et séquelles de traumat
 Bains-les-Bains (Vosges) ............ | Maladies cardio-artérielles. Rhumatologie et séquelles de traumatismes ostéo-articulaires.
 
 Balaruc (Hérault) ............ | Rhumatologie et séquelles de traumatismes ostéoarticulaires. Gynécologie en complément de la rhumatologie et séquelles de traumatismes ostéo-articulaires.
-
-Stations thermales | Orientations thérapeutiques
 
 Barbazan (Haute-Garonne)............ | Maladies de l'appareil digestif et maladies métaboliques.
 
@@ -66,8 +62,6 @@ Cambo-les-Bains (Pyrénées-Atlantiques)............ | Rhumatologie et séquelle
 
 Camoins-les-Bains (Bouches-du-Rhône)............ | Voies respiratoires. Rhumatologie et séquelles de traumatismes ostéo-articulaires.
 
-Stations thermales | Orientations thérapeutiques
-
 Capvern-les-Bains (Hautes-Pyrénées)............ | Maladies de l'appareil urinaire et maladies métaboliques. Maladies de l'appareil digestif et maladies métaboliques. Rhumatologie et séquelles de traumatismes ostéo-articulaires.
 
 Casteljaloux (Lot-et-Garonne)............ | Rhumatologie et séquelles de traumatismes ostéo-articulaires.
@@ -94,8 +88,6 @@ Cransac (Aveyron) ............ | Rhumatologie et séquelles de traumatismes ost�
 
 Dax (Landes) ............ | Rhumatologie et séquelles de traumatismes ostéo-articulaires. Gynécologie. Maladies de l'appareil génital. Phlébologie.
 
-Stations thermales | Orientations thérapeutiques
-
 Digne (Alpes-de-Haute-Provence) ............ | Rhumatologie et séquelles de traumatismes ostéo-articulaires. Voies respiratoires.
 
 Divonne-les-Bains (Ain)............ | Thérapeutiques des affections psychosomatiques.
@@ -108,7 +100,7 @@ Enghien-les-Bains (Val d'Oise) ... | Voies respiratoires. Rhumatologie et séque
 
 Eugénie-les-Bains (Landes)............ | Maladies de l'appareil urinaire et maladies métaboliques. Rhumatologie et séquelles de traumatismes ostéo-articulaires.
 
-Évaux-les-Bains (Creuse) ............ Rhumatologie et séquelles de traumatismes ostéo-articulaires. Gynécologie. Maladies de l'appareil génital. - Phlébologie.
+Évaux-les-Bains (Creuse) | Rhumatologie et séquelles de traumatismes ostéo-articulaires. Gynécologie. Maladies de l'appareil génital. - Phlébologie.
 
 Évian-les-Bains (Haute-Savoie).. | Maladies de l'appareil urinaire et maladies métaboliques. Maladies de l'appareil digestif et maladies métaboliques. Rhumatologie et séquelles de traumatismes ostéo-articulaires en complément des maladies de l'appareil urinaire et maladies métaboliques.
 
@@ -121,8 +113,6 @@ Guagno-les-Bains (Corse-du-Sud)............ | Rhumatologie et séquelles de trau
 Isolaccio-di-Fiumorbo - Pietrapola (Haute Corse)............ | Rhumatologie et séquelles de traumatismes ostéo-articulaires.
 
 Jonzac (Charente-Maritime) ............ | Rhumatologie et séquelles de traumatismes ostéo-articulaires.
-
-Stations thermales | Orientations thérapeutiques
 
 Lamalou-les-Bains (Hérault) ............ | Neurologie. Rhumatologie et séquelles de traumatismes ostéo-articulaires.
 
@@ -149,8 +139,6 @@ Morsbronn-les-Bains (Bas-Rhin). | Rhumatologie et séquelles de traumatismes ost
 Néris-les-Bains (Allier)............ | Thérapeutiques des affections psychosomatiques. Neurologie. Rhumatologie et séquelles de traumatismes ostéo-articulaires.
 
 Neyrac-les-Bains (Ardèche) ............ | Rhumatologie et séquelles de traumatismes ostéo-articulaires et dermatologie.
-
-Stations thermales | Orientations thérapeutiques
 
 Niederbronn-les-Bains (Bas-Rhin) ............ | Rhumatologie et séquelles de traumatismes ostéo-articulaires.
 
@@ -186,8 +174,6 @@ Saint-Gervais (Haute-Savoie)............ | Dermatologie et stomatologie. Voies r
 
 Saint-Honoré-les-Bains (Nièvre). | Voies respiratoires. Rhumatologie et séquelles de traumatismes ostéo-articulaires.
 
-Stations thermales | Orientations thérapeutiques
-
 Saint-Lary (Hautes-Pyrénées)............ | Voies respiratoires. Rhumatologie et séquelles de traumatismes ostéo-articulaires.
 
 Saint-Laurent-les-Bains (Ardèche)............ | Rhumatologie et séquelles de traumatismes ostéo-articulaires.
@@ -214,15 +200,13 @@ Tercis-les-Bains (Landes) ............ | Voies respiratoires. Rhumatologie et s�
 
 Thonon-les-Bains (Haute-Savoie) ............ | Maladies de l'appareil urinaire et maladies métaboliques. Maladies de l'appareil digestif et maladies métaboliques. Rhumatologie et séquelles de traumatismes ostéo-articulaires.
 
-Stations thermales | Orientations thérapeutiques
-
 Uriage (Isère) ............ | Rhumatologie et séquelles de traumatismes ostéo-articulaires. Dermatologie et stomatologie. Voies respiratoires.
 
 Ussat-les-Bains (Ariège)............ | Neurologie. Gynécologie. Maladies de l'appareil génital. Thérapeutique des affections psychosomatiques.
 
 Vals-les-Bains (Ardèche) ............ | Maladies de l'appareil digestif et maladies métaboliques.
 
-Vernet-les-Bains (Pyrénées-Orientales)............ - Rhumatologie et séquelles de traumatismes ostéo-articulaires. Voies respiratoires.
+Vernet-les-Bains (Pyrénées-Orientales) | Rhumatologie et séquelles de traumatismes ostéo-articulaires. Voies respiratoires.
 
 Vichy (Allier)............ | Maladies de l'appareil digestif et maladies métaboliques. Rhumatologie et séquelles de traumatismes ostéo-articulaires.
 

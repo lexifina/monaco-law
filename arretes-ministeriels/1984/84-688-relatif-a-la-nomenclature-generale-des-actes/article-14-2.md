@@ -36,7 +36,7 @@ La visite qu'il effectue donne lieu, en sus des honoraires, à une majoration de
 
 - 2° État de dépendance psychique avec incapacité de communication ;
 
-- 3° État séniles ;
+- 3° État sénile ;
 
 - 4° Soins palliatifs ou état grabataire ;
 

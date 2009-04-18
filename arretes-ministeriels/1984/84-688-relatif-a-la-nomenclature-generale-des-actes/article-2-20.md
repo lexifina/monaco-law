@@ -4,7 +4,7 @@ Le tableau ci-après indique les pratiques médicales thermales qui, lorsqu'elle
 
 PRATIQUES MÉDICALES complémentaires et orientations thérapeutiques | STATIONS THERMALES | HONORAIRES par séance
 
-Douches filiformes : dermatologie et stomatologie. | La Bourboule, Les Fumades, Molitg-les-Bains, La Roche-Posay, Sail-les-Bains, Saint-Christau, Saint-Gervais-les-Bains, Tercis-les-Bains, Uriage, Avène-les-Bains, Neyrac-les-Bains, - Rochefort-sur-Mer ............ | 2 (avec un maximum de 18 séances)
+Douches filiformes : dermatologie, affection des muqueuses bucco-linguales, à l'exclusion des parodontopathies isolées et traitement des parodontopathies en complément d'une orientation thérapeutique autre que l'affection des muqueuses bucco-linguales ;. | La Bourboule, Les Fumades, Molitg-les-Bains, La Roche-Posay, Sail-les-Bains, Saint-Christau, Saint-Gervais-les-Bains, Tercis-les-Bains, Uriage, Avène-les-Bains, Neyrac-les-Bains, - Rochefort-sur-Mer ............ | 2 (avec un maximum de 18 séances)
 
 Douches médicales : thérapeutiques des affections psychosomatiques. | Bagnères-de-Bigorre, Divonne-les-Bains, Saujon. ............ | 1,5 (avec un maximum de 21 séances)
 
