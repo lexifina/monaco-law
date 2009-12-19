@@ -46,6 +46,8 @@ Les postes consulaires sont les suivants :
 
 - Danemark : Copenhague ;
 
+- Djibouti (République de) : Djibouti ;
+
 - Égypte : Le Caire ;
 
 - Équateur : Guayaquil, Quito ;
@@ -94,6 +96,8 @@ Les postes consulaires sont les suivants :
 
 - Madagascar : Antananarivo ;
 
+- Mali : Bamako ;
+
 - Malte : La Valette ;
 
 - Maroc : Rabat ;
@@ -101,6 +105,10 @@ Les postes consulaires sont les suivants :
 - Mauritanie : Nouakchott ;
 
 - Mexique : Mexico ; Casablanca ;
+
+- Mongolie : Oulan-Bator ;
+
+- Mozambique (République du) ; Maputo ;
 
 - Niger : Niamey ;
 
@@ -145,6 +153,8 @@ Les postes consulaires sont les suivants :
 - Suisse : Bâle, Berne, Genève, Lugano, Zurich ;
 
 - Thaïlande : Bangkok ;
+
+- Timor-Leste : Dili ;
 
 - Tunisie : Tunis ;
 
