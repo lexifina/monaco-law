@@ -132,7 +132,9 @@ Les postes consulaires sont les suivants :
 
 - République de Bulgarie : Sofia ;
 
-- République de Maurice : Port Louis.
+- République Dominicaine : Saint Domingue ;
+
+- République de Maurice : Port Louis ;
 
 - Russie (Fédération de) : Moscou, Saint-Pétersbourg ;
 
@@ -160,4 +162,6 @@ Les postes consulaires sont les suivants :
 
 - Turquie : Istanbul ;
 
-- Venezuela : Caracas.
+- Venezuela : Caracas ;
+
+- Vietnam : Hanoi.
