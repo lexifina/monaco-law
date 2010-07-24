@@ -1,5 +1,7 @@
 # Article 5-7
 
+Rééducation des conséquences des affections respiratoires :
+
 Rééducation des maladies respiratoires avec désencombrement urgent (bronchiolite du nourrisson, poussée aiguë au cours d'une pathologie respiratoire chronique, poussée aiguë au cours d'une mucoviscidose) : 8.
 
 Les séances peuvent être réalisées au rythme de deux par jour et la durée est adaptée en fonction de la situation clinique.

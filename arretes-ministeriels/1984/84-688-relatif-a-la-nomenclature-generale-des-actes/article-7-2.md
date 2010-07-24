@@ -1,5 +1,7 @@
 # Article 7-2
 
+Rééducation des conséquences des affections vasculaires.
+
 Rééducation pour artériopathie des membres inférieurs (claudication, troubles trophiques) : 7.
 
 Rééducation pour insuffisance veineuse des membres inférieurs avec retentissement articulaire et/ou troubles trophiques : 7.

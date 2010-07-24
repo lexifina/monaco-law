@@ -2,6 +2,8 @@
 
 1. Couronne dentaire ajustée ou coulée, entièrement métallique ............ | D50
 
+Couronne dentaire unitaire à infrastructure céramique quand la dent ne peut être reconstituée de façon durable par une obturation ............ | D50
+
 L'accord préalable de la caisse ne peut être donné que si la dent ne peut être reconstituée de façon durable par une obturation, en l'absence d'affection apicale, s'il existe un antagonisme valable, et sur présentation d'un cliché radiographique après traitement.
 
 Sont en tout état de cause exclues du remboursement les couronnes préfabriquées et les couronnes posées sur les dents temporaires.
