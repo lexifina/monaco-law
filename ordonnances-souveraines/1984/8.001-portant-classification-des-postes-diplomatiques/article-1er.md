@@ -12,8 +12,6 @@ Les postes diplomatiques sont les suivants :
 
 - Ambassade au Canada : en résidence à Washington (États-Unis d'Amérique) ;
 
-- Ambassade en Croatie (République de Croatie) : en résidence à Rome (Italie) ;
-
 - Ambassade en Espagne (Royaume d'Espagne) : Madrid,
 
 - Ambassade en France (République française) : Paris,
@@ -24,11 +22,7 @@ Les postes diplomatiques sont les suivants :
 
 - Ambassade au Luxembourg (Grand-Duché de Luxembourg) : en résidence à Bruxelles (Belgique),
 
-- Ambassade auprès de l'Ordre de Malte : en résidence au Vatican ;
-
 - Ambassade aux Pays-Bas (Royaume des Pays-Bas) : en résidence à Bruxelles (Belgique),
-
-- Ambassade en Pologne (République de Pologne) : en résidence à Berlin (République Fédérale d'Allemagne) ;
 
 - Ambassade en Roumanie (République de Roumanie) : en résidence à Rome (Italie) ;
 
