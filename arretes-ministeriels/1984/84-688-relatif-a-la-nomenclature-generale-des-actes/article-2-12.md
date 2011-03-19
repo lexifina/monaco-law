@@ -10,7 +10,7 @@ Sont en tout état de cause exclues du remboursement les couronnes préfabriqué
 
 2. Conception, adaptation et pose d'une infrastructure coronoradiculaire métallique coulée à ancrage radiculaire (inlay-core) : | D27
 
-3. Conception, adaptation et pose d'une infrastructure coronoradiculaire métallique coulée à ancrage radiculaire avec clavette (inlay-core avec clavette) : | D31
+3. Conception, adaptation et pose d'une infrastructure coronoradiculaire métallique coulée à ancrage radiculaire avec clavette (inlay-core avec clavette) : | D35
 
 4. Dent à tenon ne faisant pas intervenir une technique de coulée : | D35
 

@@ -38,6 +38,8 @@ ZN : | actes utilisant des radioéléments en sources non scellées pratiqués p
 
 SPM ou SCP : | actes d'orthopédie dento-faciale, actes pour obturations dentaires définitives et traitement des parodontoses et actes de prothèse dentaire respectivement pratiqués par le médecin ou le chirurgien-dentiste.
 
+DIMP : | actes de prothèse dentaire réalisée sur implant
+
 D ou DC : | actes autres que d'orthopédie, dento-faciale, d'obturations dentaires définitives, de traitement des parodontoses et de prothèse dentaire pratiqués par le chirurgien-dentiste. La lettre-clé DC est utilisée par le chirurgien-dentiste pour les actes affectés à la lettre KC à la deuxième partie de la nomenclature.
 
 SF : | actes pratiqués par la sage-femme.

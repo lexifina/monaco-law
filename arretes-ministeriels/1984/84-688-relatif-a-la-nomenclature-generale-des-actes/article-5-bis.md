@@ -1,5 +1,7 @@
 # Article 5 bis
 
+Prise en charge à domicile d'un patient insulino-traité :
+
 Surveillance et observation d'un patient diabétique insulino-traité dont l'état nécessite une adaptation régulière des doses d'insuline en fonction des indications de la prescription médicale et du résultat du contrôle extemporané, y compris la tenue d'une fiche de surveillance, par séance ............ | 1
 
 Injection sous-cutanée d'insuline ............ | 1

@@ -1,7 +1,5 @@
 # Article 2-18
 
-Rééducation des conséquences des affections rhumatismales inflammatoires.
-
 Rééducation des malades atteints de rhumatisme inflammatoire (pelvispondylite, polyarthrite rhumatoïde...) :
 
 - atteinte localisée à un membre ou le tronc : 7 ;

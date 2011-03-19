@@ -21,5 +21,3 @@ Groupe incisivo-canin ............ | 10 | 12
 Groupe prémolaires ............ | 15 | 19
 
 Groupe molaires ............ | 25 | 30
-
-Lorsque les actes ci-dessus énoncés : 1, 2, 3 et 4 sont effectués sous anesthésie générale, ils doivent faire l'objet d'une demande d'entente préalable.

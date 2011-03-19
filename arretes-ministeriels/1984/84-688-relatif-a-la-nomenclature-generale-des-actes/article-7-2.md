@@ -1,19 +1,25 @@
 # Article 7-2
 
-Rééducation des conséquences des affections vasculaires.
+La prise en charge de prothèses implanto-portées est soumise à l'accord préalable de la Caisse.
 
-Rééducation pour artériopathie des membres inférieurs (claudication, troubles trophiques) : 7.
+Le praticien doit obligatoirement fournir :
 
-Rééducation pour insuffisance veineuse des membres inférieurs avec retentissement articulaire et/ou troubles trophiques : 7.
+1. le bilan radiographique antérieur à tous les travaux prothétiques envisagés ;
 
-Rééducation pour lymphœdèmes vrais (après chirurgie et/ou radiothérapie, lymphœdèmes congénitaux) par drainage manuel :
+2. le nombre d'ancrages métalliques nécessaires et leur situation sur le schéma dentaire. La cotation des éléments intermédiaires et des plaques base métallique se fait conformément à l'article 6 supra.
 
-- pour un membre ou pour le cou et la face : 7 ;
+Cotation des couronnes fixées sur ancrage métallique.
 
-- pour deux membres : 9.
+1 dent | DIMP 31 | 8 dents | DIMP 56
 
-Supplément pour bandage multicouche :
+2 dents | DIMP 32 | 9 dents | DIMP 61
 
-- un membre : 1 ;
+3 dents | DIMP 33 | 10 dents | DIMP 66
 
-- deux membres : 2.
+4 dents | DIMP 36 | 11 dents | DIMP 71
+
+5 dents | DIMP 41 | 12 dents | DIMP 76
+
+6 dents | DIMP 46 | 13 dents | DIMP 81
+
+7 dents | DIMP 51 | 14 dents | DIMP 86
