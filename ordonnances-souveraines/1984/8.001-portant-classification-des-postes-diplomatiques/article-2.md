@@ -100,7 +100,7 @@ Les postes consulaires sont les suivants :
 
 - Malte : La Valette ;
 
-- Maroc : Rabat ;
+- Maroc : Agadir, Casablanca, Rabat ;
 
 - Mauritanie : Nouakchott ;
 
