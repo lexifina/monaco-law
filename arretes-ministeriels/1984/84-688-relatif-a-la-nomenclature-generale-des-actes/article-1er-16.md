@@ -1,53 +1,35 @@
 # Article 1er-16
 
-Toutes les cotations ci-dessous comprennent la rédaction de conclusions ; le contrôle médical a le droit d'exiger du médecin la communication des tracés et doit les lui renvoyer.
+Étude isolée de la mobilité pharyngo-laryngée lors de la phonation, quelle que soit la technique utilisée et le nombre d'épreuves effectuées............ | 10 |
 
-La mesure de l'oxymétrie et de la capnimétrie réalisée par autotest(s) ne peut donner lieu à cotation.
+Laryngoscopie directe en suspension, avec biopsie(s) éventuelle(s), sous anesthésie générale............ | 30 | 30
 
-Mesures isolées de l'oxymétrie et de la capnimétrie du sang artériel (ponctions et dosages compris) précisant, outre les résultats, les indications de l'examen et l'origine du prélèvement, avec un maximum de deux cotations par jour............ | 19
+Épluchage du larynx sous laryngoscopie directe en suspension, sous anesthésie générale ............ | 50 KC | 30
 
-Spirographie complète avec mesures multiples de la capacité vitale, du VEMS, détermination du volume résiduel de la ventilation maximale et de la consommation du volume d'oxygène et éventuellement épreuve pharmacodynamique qualitative............ | 30
+Nasofibrolaryngoscopie ............ | 15 |
 
-Même examen avec oxymétrie et capnimétrie du sang artériel (ponctions et dosages compris)............ | 45
+Supplément pour biopsie(s) éventuelle(s) ............ | 5 |
 
-Même examen que la spirographie complète sans mesure du volume résiduel ............ | 18
+Panendoscopie des voies aérodigestives supérieures effectuée en salle d'opération, pour le bilan d'une lésion néoplastique, comprenant l'étude du larynx dans ses trois étages, l'étude de la trachée et de l'œsophage jusqu'au cardia et éventuellement l'étude des sinus, avec biopsie(s) éventuelle(s) ............ | 60 | 40
 
-Même examen que le précédent avec oxymétrie et capnimétrie du sang artériel (ponctions et dosages compris) ............ | 35
+Dilatation laryngée, par séance............ | 10 |
 
-Épreuve quantitative aux agents pharmacodynamiques ou de provocation aux allergènes comportant une mesure du seuil de réactivité ............ | 22
+Ouverture d'une collection endo ou périlaryngée par les voies naturelles............ | 20 KC |
 
-Même examen avec oxymétrie et capnimétrie du sang artériel (ponctions et dosages compris)............ | 36
+Ablation d'un polype du larynx par les voies naturelles ............ | 40 KC |
 
-Épreuve d'exercice de trois à dix minutes à puissance constante et mesurable, avec enregistrement de la ventilation et de la consommation d'oxygène avant, pendant et après l'exercice............ | 18
+Extraction d'un corps étranger de l'hypopharynx ou du larynx ............ | 20 KC |
 
-Même examen avec oxymétrie et capnimétrie du sang artériel (ponctions et dosages compris)............ | 32
+Traitement chirurgical par voie externe des sténoses laryngo-trachéales et des paralysies laryngées............ | 150 KCC | 60
 
-Exercice de quinze minutes ou plus, à puissance constante et croissante, avec période témoin de cinq minutes avant et période de récupération de cinq minutes, avec enregistrement de la ventilation, de la consommation d'oxygène et du rejet de CO2 pendant l'épreuve ............ | 36
+Thyrotomie............ | 80 KCC | 30
 
-Même examen avec oxymétrie et capnimétrie du sang artériel (ponctions et dosages compris)............ | 50
+Laryngectomie partielle............ | 100 KCC | 40
 
-Mesure du transfert du CO en état stable, en apnée, en inspiration unique ou en réinspiration ............ | 18
+Laryngectomie totale ou sus-glottique ............ | 180 KCC | 80
 
-Même examen avec oxymétrie et capnimétrie du sang artériel (ponctions et dosages compris)............ | 32
+Pharyngolaryngectomie avec curage ganglionnaire.. | 250 KCC | 130
 
-Mesure du transfert du CO en état stable, en apnée, en inspiration unique ou en réinspiration, avec épreuve d'exercice............ | 27
+Pharyngolaryngectomie avec curage ganglionnaire bilatéral............ | 310 KCC | 165
 
-Même examen avec oxymétrie et capnimétrie du sang artériel (ponctions et dosages compris)............ | 40
-
-Mesure de la ventilation alvéolaire et étude des échanges pulmonaires par prélèvement simultané du gaz expiré et de sang artériel (prélèvements et dosages compris) ............ | 36
-
-Adaptation à l'oxygénothérapie dans le cadre d'une insuffisance respiratoire chronique grave : mise en route et surveillance au cours des vingt-quatre premières heures, avec un minimum de deux mesures de l'oxymétrie et de capnimétrie du sang artériel (ponctions et dosages compris) ............ | 36
-
-Étude de la mécanique ventilatoire : |
-
-Par barographie oesophagienne comportant l'établissement de courbes volume-pression, avec étude des propriétés statiques du poumon, mesure de la compliance dynamique et du travail ventilatoire.. | 27
-
-Même examen avec oxymétrie et capnimétrie du sang artériel (ponctions et dosages compris)............ | 40
-
-Par pléthysmographie de la ventilation pulmonaire y compris mesures des volumes, des débits de la capacité résiduelle fonctionnelle et de la résistance des voies aériennes y compris éventuellement la spirographie complète............ | 40
-
-Même examen avec oxymétrie et capnimétrie du sang artériel (ponctions et dosages compris)............ | 55
-
-Par la mesure de la résistance des voies aériennes, par l'interruption du courant aérien ou par oscillation ............ | 15
-
-Même examen avec oxymétrie et capnimétrie du sang artériel (ponctions et dosages compris)............ | 30
+Injection de produit opaque pour laryngographie ............ | 10 |

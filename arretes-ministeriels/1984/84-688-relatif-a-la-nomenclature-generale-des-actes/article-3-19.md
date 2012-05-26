@@ -1,11 +1,19 @@
 # Article 3-19
 
-Pour les actes effectués en salle d'opération ou en unité de réanimation, la cotation est majorée de 40 %.
+Pansements lourds et complexes nécessitant des conditions d'aseptie rigoureuse :
 
-Cette majoration ne s'applique pas :
+Pansement de brûlure étendue ou de plaie chimique ou thermique étendue, sur une surface supérieure à 5 % de la surface corporelle ............ | 4
 
-- aux actes de radiologie vasculaire et interventionnelle, quel que soit le lieu où ceux-ci sont réalisés (salle d'opération, salle d'angiographie, laboratoire de cathétérisme) ;
+Pansement d'ulcère étendu ou de greffe cutanée, sur une surface supérieure à 60 cm²............ | 4
 
-- à la radioscopie de longue durée avec amplificateur de brillance ;
+Pansement d'amputation nécessitant détersion, épluchage et régularisation ............ | 4
 
-- aux examens effectués au lit du patient hospitalisé, sauf si celui-ci est intransportable. Dans ce cas, la cotation est majorée de 40 %.
+Pansement de fistule digestive............ | 4
+
+Pansement pour pertes de substances traumatique ou néoplasique, avec lésions profondes, sous aponévrotiques, musculaires, tendineuses ou osseuses............ | 4
+
+Pansement chirurgical nécessitant un méchage ou une irrigation............ | 4
+
+Pansement d'escarre profonde et étendue atteignant les muscles ou les tendons............ | 4
+
+Pansement chirurgical avec matériel d'ostéosynthèse extériorisé............ | 4

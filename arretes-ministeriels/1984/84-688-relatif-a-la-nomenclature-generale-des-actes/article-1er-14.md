@@ -1,35 +1,5 @@
 # Article 1er-14
 
-Étude isolée de la mobilité pharyngo-laryngée lors de la phonation, quelle que soit la technique utilisée et le nombre d'épreuves effectuées............ | 10 |
+Traitement des agénésies dentaires multiples liées aux maladies rares, chez l'enfant : oligodontie mandibulaire (agénésie d'au moins 6 dents permanentes à l'arcade mandibulaire, non compris les dents de sagesse) avec pose de 2 implants (voire 4 maximum) uniquement dans la région antérieure mandibulaire, au-delà de 6 ans et jusqu'à la fin de la croissance, après échec ou intolérance de la prothèse conventionnelle.
 
-Laryngoscopie directe en suspension, avec biopsie(s) éventuelle(s), sous anesthésie générale............ | 30 | 30
-
-Épluchage du larynx sous laryngoscopie directe en suspension, sous anesthésie générale ............ | 50 KC | 30
-
-Nasofibrolaryngoscopie ............ | 15 |
-
-Supplément pour biopsie(s) éventuelle(s) ............ | 5 |
-
-Panendoscopie des voies aérodigestives supérieures effectuée en salle d'opération, pour le bilan d'une lésion néoplastique, comprenant l'étude du larynx dans ses trois étages, l'étude de la trachée et de l'œsophage jusqu'au cardia et éventuellement l'étude des sinus, avec biopsie(s) éventuelle(s) ............ | 60 | 40
-
-Dilatation laryngée, par séance............ | 10 |
-
-Ouverture d'une collection endo ou périlaryngée par les voies naturelles............ | 20 KC |
-
-Ablation d'un polype du larynx par les voies naturelles ............ | 40 KC |
-
-Extraction d'un corps étranger de l'hypopharynx ou du larynx ............ | 20 KC |
-
-Traitement chirurgical par voie externe des sténoses laryngo-trachéales et des paralysies laryngées............ | 150 KCC | 60
-
-Thyrotomie............ | 80 KCC | 30
-
-Laryngectomie partielle............ | 100 KCC | 40
-
-Laryngectomie totale ou sus-glottique ............ | 180 KCC | 80
-
-Pharyngolaryngectomie avec curage ganglionnaire.. | 250 KCC | 130
-
-Pharyngolaryngectomie avec curage ganglionnaire bilatéral............ | 310 KCC | 165
-
-Injection de produit opaque pour laryngographie ............ | 10 |
+La prise en charge par les organismes sociaux est conditionnée par l'Accord Préalable du Dentiste-Conseil, étant précisé que l'entente préalable pourra être sollicitée par le praticien uniquement pour les patients bénéficiant d'une exonération du ticket modérateur au titre de la maladie ayant entraîné les agénésies dentaires à traiter.

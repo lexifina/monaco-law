@@ -1,7 +1,27 @@
 # Article 1er-26
 
-Pour donner lieu à remboursement, tout acte de radiodiagnostic doit comporter une ou plusieurs incidence(s) radiographique(s) matérialisée(s) par un document, film ou épreuve, et être accompagné d'un compte rendu écrit, signé par le médecin. Le compte rendu, ainsi que chaque film ou épreuve, doit être daté et porter les nom et prénom du patient examiné, ainsi que le nom du médecin ayant effectué l'examen.
+Prélèvement par ponction veineuse directe............ | 1,5
 
-Le compte rendu doit comporter les indications, les incidences, l'analyse et l'interprétation de l'examen.
+Saignée............ | 5
 
-Une incidence est caractérisée par une position du patient par rapport à la source ; un changement d'orientation de la source ou de la surface examinée selon un angle différent ou selon une position différente du patient constitue une nouvelle incidence.
+Prélèvement aseptique cutané ou de sécrétions muqueuses, prélèvement de selles ou d'urine pour examens cytologiques, bactériologiques, mycologiques, virologiques ou parasitologiques............ | 1
+
+Injection intraveineuse directe isolée ............ | 2
+
+Injection intraveineuse directe en série ............ | 1,5
+
+Injection intraveineuse directe chez un enfant de moins de cinq ans ............ | 2
+
+Injection intramusculaire ............ | 1
+
+Injection d'un sérum d'origine humaine ou animale selon la méthode de Besredka, y compris la surveillance ............ | 5
+
+Injection sous-cutanée ............ | 1
+
+Injection intradermique............ | 1
+
+Injection d'un ou plusieurs allergènes, poursuivant un traitement d'hyposensibilisation spécifique, selon le protocole écrit, y compris la surveillance, la tenue du dossier de soins, la transmission des informations au médecin prescripteur ............ | 3
+
+Injection d'un implant sous-cutané ............ | 2,5
+
+Injection en goutte à goutte par voie rectale ............ | 2

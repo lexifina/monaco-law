@@ -1,21 +1,21 @@
 # Article 2-34
 
-KC | K | Z | ARE |
+Scintigraphie plane statique :
 
-Stimulation auriculaire par voie transoesophagienne à visée thérapeutique en établissement de soins disposant de matériel de réanimation ............ | 40 | | |
+Par incidence............ | 30
 
-Ablation par radiofréquence de structures intracardiaques (voie de conduction normale ou anormale, zone arythmogène) : | | | |
+Avec un plafond, quel que soit le nombre d'organes, de............ | 100
 
-En cas de cathétérisme droit............ | 180 | 150 | 30 |
+Examen du corps entier par dispositif spécialisé ............ | 100
 
-En cas de double cathétérisme droit et gauche ............ | 220 | 150 | 45 |
+Supplément pour quantification nécessitant le traitement informatique des données scintigraphiques............ | 30
 
-Primo-implantation d'un stimulateur cardiaque définitif monochambre ............ | 110 | 14,5 | 30 |
+Scintigraphie plane séquentielle et/ou étude dynamique quantitative nécessitant le traitement informatique des données scintigraphiques (la quantification par ordinateur est comprise dans la cotation) ............ | 150
 
-Primo-implantation d'un stimulateur cardiaque définitif double chambre (restaurant la synchronisation auriculoventriculaire) ............ | 130 | 25 | 30 |
+Tomoscintigraphie comportant la réalisation de plusieurs coupes tomographiques par caméra tomographique associée à un ordinateur ............ | 150
 
-Changement de boîtier simple............ | 50 | | |
+En cas de scintigraphie plane et de tomoscintigraphie d'un même organe, la cotation applicable est plafonnée à 150.
 
-Changement d'un pacemaker monochambre par un pacemaker double chambre............ | 120 | 14,5 | 30 |
+Si l'exploration comporte une répétition de l'examen à diverses reprises au cours de séances différentes, à la suite de la même injection d'un radiopharmaceutique, un coefficient de 1,5 est appliqué, quel que soit le nombre de reprises et de séances.
 
-Extraction de sonde de stimulateur implanté, en cas d'infection, dans un centre disposant d'une possibilité de chirurgie thoracique ou cardiaque ............ | 150 | 25 | 45 |
+Si l'exploration d'un même organe comporte l'étude de deux fonctions différentes par deux radiopharmaceutiques, les deux examens sont considérés comme deux actes différents.

@@ -1,23 +1,41 @@
 # Article 3-14
 
-Rééducation d'un pied (à l'exclusion de l'articulation tibio-tarsienne), en relation avec une intervention chirurgicale sur l'avant-pied, par séance d'une durée de trente minutes ............ | 4 | E
+Création, insufflation ou exsufflation de pneumothorax ............ | 10
 
-Rééducation des deux pieds (à l'exclusion des articulations tibio-tarsiennes), en relation avec une intervention chirurgicale sur les avant-pieds, par séance d'une durée de trente minutes............ | 6 | E
+Ponction de la plèvre (à but diagnostique ou thérapeutique) ............ | 4 |
 
-Massage d'un pied (à l'exclusion de l'articulation tibio-tarsienne), en relation avec une intervention chirurgicale sur les avant-pieds ............ | 2 | E
+Pleuroscopie (à but diagnostique ou thérapeutique). | 40 |
 
-Massage des deux pieds (à l'exclusion des articulations tibio-tarsiennes), en relation avec une intervention chirurgicale sur les avant-pieds ............ | 3 | E
+Symphyse provoquée (y compris la pleuroscopie et suites opératoires) ............ | 40 KC |
 
-Pansement petit............ | 0,75 |
+Ponction évacuatrice de la plèvre (avec ou sans lavage) ............ | 12 |
 
-Pansement moyen ou pansements multiples sur un pied............ | 1,25 |
+Ponction biopsie de la plèvre avec évacuation pleurale ............ | 15 |
 
-Pansement moyen ou pansements multiples sur deux pieds ............ | 2 |
+Aspiration ou drainage endo-cavitaire ............ | 20 |
 
-Pansement d'hygroma consécutif à l'intervention du médecin............ | 1,50 |
+Pleurotomie simple ............ | 20 KC |
 
-Traitement pédicural de cas pathologiques du domaine du pédicure (hygromas, onyxis, ect.) non justiciable d'un acte opératoire, suivant prescription médicale, pansement compris : | |
+Pleurotomie avec résection costale ............ | 30 KCC |
 
-Pour la première séance............ | 2 |
+Pneumotomie, spéléotomie, en un ou plusieurs temps ............ | 100 KCC | 50
 
-Pour les suivantes ............ | 1,5 |
+Thoracotomie ............ | 100 KCC | 50
+
+Thorocolaparotomie ............ | 120 KCC | 60
+
+Traitement par thoracotomie des lésions pariétales et pulmonaires dans les traumatismes graves du thorax ............ | 150 KCC | 70
+
+Décortication pleurale ............ | 150 KCC | 70
+
+Ablation d'un segment ou d'un poumon ............ | 150 KCC | 70
+
+Ablation d'un ou plusieurs lobes et de plusieurs segments dans les lobes différents ............ | 180 KCC | 70
+
+Traitement en un temps par une seule voie d'abord de lésions dans les deux poumons ............ | 200 KCC | 70
+
+Traitement par exérèse simultanée de lésions septiques pulmonaires et pleurales avec décortication. | 250 KCC | 90
+
+Pneumonectomie élargie pour cancer avec curage ganglionnaire médiastinal ............ | 250 KCC | 90
+
+Lobectomie élargie pour cancer avec curage ganglionnaire médiastinal ............ | 250 KCC | 90

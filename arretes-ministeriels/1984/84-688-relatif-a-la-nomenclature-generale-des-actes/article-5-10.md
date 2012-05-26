@@ -1,41 +1,23 @@
 # Article 5-10
 
-Bilan complet du rachis segmentaire, y compris les zones transitionnelles :
+La formalité de l'entente préalable est supprimée.
 
-Bilan complet radiologique du rachis cervical, y compris les zones transitionnelles, minimum trois incidences............ | 34
+Le protocole doit comporter :
 
-Bilan complet radiographique du rachis dorsal, y compris les zones transitionnelles, minimum deux incidences............ | 24
+- 1° Le nom des différents produits injectés.
 
-Bilan complet radiographique du rachis lombo-sacré, y compris les zones transitionnelles, minimum trois incidences............ | 39
+- 2° Leur mode, durée et horaires d'administration.
 
-Ces cotations ne sont pas cumulables entre elles. |
+- 3° Les nombres, durées et horaires des séances par vingt-quatre heures.
 
-Bilan complet radiographique de deux segments rachidiens contigus............ | 56
+- 4° Le nombre de jours de traitement pour la cure.
 
-Bilan complet radiographique de deux segments rachidiens non contigus............ | 69
+- 5° Les éventuels gestes associés (prélèvements intraveineux, héparinisation).
 
-Bilan complet radiographique de trois segments rachidiens. | 76
+Séances de perfusion intraveineuse d'antibiotique quelle que soit la voie d'abord, sous surveillance continue, chez un patient atteint de mucoviscidose, avec un maximum de trois séances par vingt-quatre heures, la séance............ | 15
 
-En cas d'exploration simultanée du bassin et du rachis lombosacré, la cotation relative au bassin est limitée à une seule incidence.
+Cette cotation est globale, elle inclut l'ensemble des gestes nécessaires à la réalisation de l'acte et à la surveillance du patient, ainsi que les autres actes infirmiers éventuels liés au traitement de la mucoviscidose.
 
-Incidences en complément d'un examen effectué au cours d'une séance antérieure :
+Une feuille de surveillance détaillée permettant le suivi du malade doit être impérativement tenue au domicile du malade.
 
-Une incidence en complément d'un examen radiographique du rachis effectué au cours d'une séance antérieure, sous réserve des dispositions de l'article 12 C des Dispositions générales ............ | 15
-
-Deux incidences et plus en complément d'un examen radiographique du rachis effectué au cours d'une séance antérieure, sous réserve des dispositions de l'article 12 C des Dispositions générales............ | 18
-
-Exploration radiographique isolée du sacrum et/ou du coccyx............ | 15
-
-Cette cotation n'est pas cumulable avec celle de l'examen du rachis lombo-sacré et avec celles des explorations du bassin.
-
-Téléradiographie du rachis dans son entier, face ou profil ... | 35
-
-Téléradiographie du rachis dans son entier, face plus profil. | 43
-
-Téléradiographie du rachis de face et/ou de profil et étude morphologique segmentaire............ | 60
-
-Bilan radiologique complexe avant décision thérapeutique pour scoliose ou cyphose grave sans téléradiographie............ | 60
-
-Téléradiographie du rachis face et/ou profil, associée à un bilan complexe avant décision thérapeutique, pour scoliose ou cyphose grave (étude dynamique, charnières et tractions) ............ | 95
-
-Ces trois dernières cotations ne sont pas cumulables entre elles.
+En l'absence de surveillance continue, les cotations habituelles des perfusions s'appliquent en fonction de la voie d'abord.

@@ -1,5 +1,17 @@
 # Article 1er-22
 
-Les honoraires dus aux médecins pour la surveillance des cures thermales sont calculés sous la forme d'un forfait, dont la valeur est déterminée dans les mêmes conditions que celle des lettres-clés visées à l'article 2 de la présente nomenclature.
+Rééducation d'un membre et de sa racine, quelles que soient la nature et la localisation de la pathologie traitée (la cotation est la même que la rééducation porte sur l'ensemble du membre ou sur un segment de membre) : 7,5.
 
-Sous réserve des exceptions prévues à l'article 2 ci-après, le forfait de surveillance médicale des cures thermales rémunère tous les actes accomplis pendant la durée normale de la cure et se rapportant directement à l'affection ayant provoqué la cure.
+Rééducation de tout ou partie de plusieurs membres ou du tronc et d'un ou plusieurs membres : 9,5.
+
+Rééducation et réadaptation après amputation de tout ou partie d'un membre, y compris l'adaptation à l'appareillage :
+
+- amputation de tout ou partie d'un membre : 7,5 ;
+
+- amputation de tout ou partie de plusieurs membres : 9,5.
+
+Les cotations afférentes aux quatre actes ci-dessus comprennent l'éventuelle rééducation des ceintures.
+
+Rééducation du rachis et/ou des ceintures, quelles que soient la nature et la localisation de la pathologie traitée (la cotation est la même quand la pathologie rachidienne s'accompagne d'une radiculalgie n'entraînant pas de déficit moteur) : 7,5.
+
+Rééducation de l'enfant ou de l'adolescent pour déviation latérale ou sagittale du rachis : 7,5.

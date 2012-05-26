@@ -1,27 +1,5 @@
 # Article 1er-24
 
-Prélèvement par ponction veineuse directe............ | 1,5
+Les honoraires dus aux médecins pour la surveillance des cures thermales sont calculés sous la forme d'un forfait, dont la valeur est déterminée dans les mêmes conditions que celle des lettres-clés visées à l'article 2 de la présente nomenclature.
 
-Saignée............ | 5
-
-Prélèvement aseptique cutané ou de sécrétions muqueuses, prélèvement de selles ou d'urine pour examens cytologiques, bactériologiques, mycologiques, virologiques ou parasitologiques............ | 1
-
-Injection intraveineuse directe isolée ............ | 2
-
-Injection intraveineuse directe en série ............ | 1,5
-
-Injection intraveineuse directe chez un enfant de moins de cinq ans ............ | 2
-
-Injection intramusculaire ............ | 1
-
-Injection d'un sérum d'origine humaine ou animale selon la méthode de Besredka, y compris la surveillance ............ | 5
-
-Injection sous-cutanée ............ | 1
-
-Injection intradermique............ | 1
-
-Injection d'un ou plusieurs allergènes, poursuivant un traitement d'hyposensibilisation spécifique, selon le protocole écrit, y compris la surveillance, la tenue du dossier de soins, la transmission des informations au médecin prescripteur ............ | 3
-
-Injection d'un implant sous-cutané ............ | 2,5
-
-Injection en goutte à goutte par voie rectale ............ | 2
+Sous réserve des exceptions prévues à l'article 2 ci-après, le forfait de surveillance médicale des cures thermales rémunère tous les actes accomplis pendant la durée normale de la cure et se rapportant directement à l'affection ayant provoqué la cure.

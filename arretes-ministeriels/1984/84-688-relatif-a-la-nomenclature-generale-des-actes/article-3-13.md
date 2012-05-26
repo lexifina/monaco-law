@@ -1,17 +1,19 @@
 # Article 3-13
 
-Surveillance monitorée continue et traitement d'un ou deux malades au maximum, hospitalisés, sous la responsabilité d'un médecin, avec surveillance du tracé électrocardioscopique sur oscilloscope et du cardio-fréquence-mètre y compris éventuellement les actes habituels d'électrocardiographie et de réanimation et les prises continues ou intermittentes de pression avec ou sans enregistrements, quelle que soit la technique : |
+Désignation de l'acte | Coefficient | Lettre clé
 
-Pour une durée maximum de sept jours, par malade et par vingt-quatre heures ............ | 14
+Greffe épithélio conjonctive ou conjonctive sur la gencive- sur un secteur de 1 à 3 dents | 38 | DC ou KC
 
-Surveillance monitorée continue et traitement des malades hospitalisés au sein d'un centre de réanimation cardiaque, par plusieurs médecins spécialistes dont l'un au moins présent de façon constante, pour un maximum de dix malades, par équipe, avec surveillance du tracé électrocardioscopique sur oscilloscope et du cardio-fréquencemètres, y compris éventuellement les actes habituels d'électrocardiographie et de réanimation et les prises continues ou intermittentes de pression avec ou sans enregistrements, quelle que soit la technique : |
+- sur un sextant | 45 | DC ou KC
 
-Par équipe, par malade et par vingt-quatre heures ............ | 30
+Ostéoplastie additive de l'arcade alvéolaire - sur un secteur de 1 à 3 dents | 41 | DC ou KC
 
-Seuls peuvent être cotés en supplément pour chaque malade : |
+- sur un secteur de 4 à 6 dents | 129 | DC ou KC
 
-Choc électrique par défibrillateur (quel qu'en soit le nombre au cours de vingt-quatre heures)............ | 30
+- sur un secteur de 7 dents ou plus | 143 | DC ou KC
 
-Pose ou changement d'un cathéter endo-cavitaire pour entraînement électrosystolique ............ | 50
+Plastie muco gingivale par lambeau déplacé latéralement, coronairement ou apicalement | 36 | DC ou KC
 
-Pose d'un micro-cathéter endo-cavitaire pour prise de pression dans les cavités droites ............ | 20
+Comblement préimplantaire sous muqueux du sinus maxillaire | 115 | DC ou KC
+
+Le recours à une anesthésie générale peut être nécessaire ; dans ce cas le code des actes d'anesthésie figure dans la Classification Commune des Actes Médicaux.

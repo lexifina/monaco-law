@@ -1,41 +1,31 @@
 # Article 3-12
 
-Création, insufflation ou exsufflation de pneumothorax ............ | 10
+Le recours à une anesthésie générale peut être nécessaire ; dans ce cas le code des actes d'anesthésie figure dans la CCAM.
 
-Ponction de la plèvre (à but diagnostique ou thérapeutique) ............ | 4 |
+Désignation de l'acte | Coefficient | Lettre clé
 
-Pleuroscopie (à but diagnostique ou thérapeutique). | 40 |
+Pose d'implant pré-prothétique intra-osseux intra-buccal :- le premier implant au cours de la même séance de pose d'implants | 210 | DC ou KC
 
-Symphyse provoquée (y compris la pleuroscopie et suites opératoires) ............ | 40 KC |
+- chacun des suivants jusqu'au 4ème implant au cours de la même séance de pose d'implants | 176 | DC ou KC
 
-Ponction évacuatrice de la plèvre (avec ou sans lavage) ............ | 12 |
+| |
 
-Ponction biopsie de la plèvre avec évacuation pleurale ............ | 15 |
+Dégagement et activation d'implant pré-prothétique intra-osseux intra-buccal :- le premier implant au cours de la même séance de dégagement et activation d'implants | 45 | DC ou KC
 
-Aspiration ou drainage endo-cavitaire ............ | 20 |
+- chacun des suivants jusqu'au 4ème implant au cours de la même séance de dégagement et activation d'implants | 33 | DC ou KC
 
-Pleurotomie simple ............ | 20 KC |
+| |
 
-Pleurotomie avec résection costale ............ | 30 KCC |
+En cas de pose d'implant avec dégagement et activation au cours de la même séance, la cotation du dégagement et de l'activation sera réduite de 50 %.
 
-Pneumotomie, spéléotomie, en un ou plusieurs temps ............ | 100 KCC | 50
+Pose de moyen de liaison sur implants intra-buccaux :- le premier moyen de liaison unitaire sur implant au cours de la même séance de pose de moyen de liaison | 77 | DC ou KC
 
-Thoracotomie ............ | 100 KCC | 50
+- chacun des suivants jusqu'au 4ème moyen de liaison unitaire sur implant au cours de la même séance de pose de moyen de liaison | 71 | DC ou KC
 
-Thorocolaparotomie ............ | 120 KCC | 60
+Révision des piliers implantoportés d'une prothèse dentaire | 9 | DC ou KC
 
-Traitement par thoracotomie des lésions pariétales et pulmonaires dans les traumatismes graves du thorax ............ | 150 KCC | 70
+| |
 
-Décortication pleurale ............ | 150 KCC | 70
+Ablation d'un implant pré-prothétique intra-osseux intra-buccal avec résection osseuse : - le premier implant au cours de la même séance d'ablation d'implants | 42 | DC ou KC
 
-Ablation d'un segment ou d'un poumon ............ | 150 KCC | 70
-
-Ablation d'un ou plusieurs lobes et de plusieurs segments dans les lobes différents ............ | 180 KCC | 70
-
-Traitement en un temps par une seule voie d'abord de lésions dans les deux poumons ............ | 200 KCC | 70
-
-Traitement par exérèse simultanée de lésions septiques pulmonaires et pleurales avec décortication. | 250 KCC | 90
-
-Pneumonectomie élargie pour cancer avec curage ganglionnaire médiastinal ............ | 250 KCC | 90
-
-Lobectomie élargie pour cancer avec curage ganglionnaire médiastinal ............ | 250 KCC | 90
+- chacun des suivants au cours de la même séance d'ablation d'implants | 9 | DC ou KC

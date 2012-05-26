@@ -1,21 +1,11 @@
 # Article 4-8
 
-Ponction du péricarde............ | 15 |
+Désignation de l'acte | Coefficient | Lettre clé
 
-Suture d'une ou plusieurs plaies du cœur ou du péricarde ............ | 200 KCC | 100
+Pose d'une prothèse amovible mandibulaire supra-implantaire à plaque base résine comportant moins de 9 dents | 50 | SCP ou SPM
 
-Péricardectomie ............ | 250 KCC | 110
+Pose d'une prothèse amovible mandibulaire supra-implantaire à plaque base résine comportant de 9 à 13 dents | 70 | SCP ou SPM
 
-Mise en place d'un stimulateur électrosystolique avec électrode épicardique ............ | 150 KCC | 60
+Pose d'une prothèse amovible complète mandibulaire supra-implantaire à plaque base résine | 85 | SCP ou SPM
 
-Changement de boîtier ............ | 50 KCC |
-
-Toute intervention portant sur un appareil valvulaire ............ | 200 KCC | 110
-
-Toute intervention portant sur le myocarde, ouvrant ou non une ou plusieurs cavités du cœur ............ | 250 KCC | 130
-
-Opération de revascularisation du myocarde par tunellisation (type Vineberg) : | |
-
-Avec une artère ............ | 250 KCC | 110
-
-Avec deux artères ............ | 300 KCC | 130
+Changement de dispositif d'attachement d'une prothèse dentaire amovible supra-implantaire | 15 | SCP ou SPM

@@ -1,15 +1,11 @@
 # Article 3-21
 
-Examen radiologique de l'abdomen sans préparation, quel que soit le nombre d'incidences ............ | 15
+Pour les actes effectués en salle d'opération ou en unité de réanimation, la cotation est majorée de 40 %.
 
-Examen radiologique de la vésicule et des voies biliaires et/ou pancréatiques, quel que soit le genre d'examen, incluant l'abdomen sans préparation............ | 43
+Cette majoration ne s'applique pas :
 
-Examen radiologique isolé de l'œsophage............ | 40
+- aux actes de radiologie vasculaire et interventionnelle, quel que soit le lieu où ceux-ci sont réalisés (salle d'opération, salle d'angiographie, laboratoire de cathétérisme) ;
 
-Transit oeso-gastro-duodénal, incluant l'abdomen sans préparation ............ | 85
+- à la radioscopie de longue durée avec amplificateur de brillance ;
 
-Examen radiologique du côlon incluant l'abdomen sans préparation ............ | 90
-
-Défécographie............ | 65
-
-Transit du grêle, incluant l'abdomen sans préparation ............ | 90
+- aux examens effectués au lit du patient hospitalisé, sauf si celui-ci est intransportable. Dans ce cas, la cotation est majorée de 40 %.
