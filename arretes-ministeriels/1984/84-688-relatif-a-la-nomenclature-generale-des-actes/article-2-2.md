@@ -16,6 +16,8 @@ CsC : | consultation spécifique au cabinet par un médecin spécialiste en path
 
 CNPSY : | consultation au cabinet par le médecin neuro -psychiatre qualifié, psychiatre qualifié ou neurologue qualifié.
 
+CDE : | Consultation de dépistage du mélanome réalisée au cabinet par un médecin spécialiste en dermatologie.
+
 V : | visite au domicile du malade par le médecin omnipraticien, le chirurgien-dentiste omnipraticien ou la sage-femme.
 
 VS : | visite au domicile du malade par le médecin spécialiste qualifié ou le chirurgien-dentiste spécialiste qualifié.
