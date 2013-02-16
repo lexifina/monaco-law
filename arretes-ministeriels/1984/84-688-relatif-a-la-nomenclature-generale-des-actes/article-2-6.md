@@ -1,23 +1,15 @@
 # Article 2-6
 
-Ablation de bouchon de cérumen ou épidermique uni ou bilatéral ............ | 5 |
+Les enregistrements visés par le présent article peuvent être pris en charge ou remboursés par les caisses d'assurance maladie lorsqu'ils sont effectués personnellement par un orthoptiste sur prescription d'un médecin sans réalisation d'un bilan au préalable.
 
-Ablation de bouchons épidermiques, sous anesthésie générale ............ | 10 |
+Désignation de l'acte | Lettre-Clé | Coefficient ; AP
 
-Ablation de corps étranger non enclavé du conduit auditif externe............ | 5 |
+Périmétrie (champ visuel) ou campimétrie réalisée sans mesure de seuil | AMY | 9,5
 
-Ablation de corps étranger enclavé du conduit auditif externe ............ | 10 |
+Périmétrie (champ visuel) ou campimétrie réalisée avec mesure de seuil | AMY | 10,3
 
-Ablation de corps étranger nécessitant une opération sanglante ............ | 30 KCC |
+Courbe d'adaptation à l'obscurité | AMY | 9
 
-Exérèse d'une tumeur osseuse bénigne oblitérante du conduit auditif externe............ | 60 KCC |
+Exploration du sens chromatique | AMY | 6
 
-Traitement par curetage d'un othématome important............ | 15 KCC |
-
-Chirurgie corrective bilatérale des oreilles décollées ............ | 60 KCC | 30
-
-Reconstitution du pavillon de l'oreille pour aplasie ou mutilation grave, avec greffe cartilagineuse, non compris les temps de préparation des lambeaux cutanés ............ | 120 KCC | 40
-
-Résection simple d'une tumeur maligne de l'oreille externe............ | 20 KCC |
-
-Résection large d'une tumeur maligne de l'oreille externe............ | 60 KCC |
+Exploration du sens chromatique au test de Farnsworth 100 HUE, assisté par ordinateur, avec graphique et score | AMY | 9

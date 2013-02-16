@@ -44,9 +44,9 @@ c) La transmission du résumé du plan de soins infirmiers par l'infirmier au m�
 
 L'intégralité du plan de soins infirmiers est transmise au médecin prescripteur, au médecin-conseil et au patient, à leur demande.
 
-Le résumé du plan de soins infirmiers constitue le support de la demande d'entente préalable.
+Le résumé du plan de soins infirmiers constitue le support de la demande d'accord préalable.
 
-2) Séance de soins infirmiers, par séance d'une demi-heure, à raison de 4 au maximum par 24 heures............ | 3 E
+2) Séance de soins infirmiers, par séance d'une demi-heure, à raison de 4 au maximum par 24 heures............ | 3 AP
 
 La séance de soins infirmiers comprend l'ensemble des actions de soins liées aux fonctions d'entretien et de continuité de la vie, visant à protéger, maintenir, restaurer ou compenser les capacités d'autonomie de la personne.
 
@@ -56,13 +56,13 @@ Par dérogation à cette disposition et à l'article 11 B des Dispositions gén�
 
 La cotation de séances de soins infirmiers est subordonnée à l'élaboration préalable du plan de soins infirmiers. Ces séances ne peuvent être prescrites pour une durée supérieure à trois mois. Leur renouvellement nécessite la prescription et l'élaboration d'un nouveau plan de soins infirmiers.
 
-3) Mise en œuvre d'un programme d'aide personnalisée en vue d'insérer ou de maintenir le patient dans son cadre de vie, pendant lequel l'infirmier l'aide à accomplir les actes quotidiens de la vie, éduque son entourage ou organise le relais avec les travailleurs sociaux, par séance d'une demi-heure, à raison de 4 au maximum par 24 heures ............ | 3,1 E
+3) Mise en œuvre d'un programme d'aide personnalisée en vue d'insérer ou de maintenir le patient dans son cadre de vie, pendant lequel l'infirmier l'aide à accomplir les actes quotidiens de la vie, éduque son entourage ou organise le relais avec les travailleurs sociaux, par séance d'une demi-heure, à raison de 4 au maximum par 24 heures ............ | 3,1 AP
 
 La cotation des séances d'aide dans le cadre d'un programme d'aide personnalisée est subordonnée à l'élaboration préalable du plan de soins infirmiers. Ces séances ne peuvent être prescrites pour une durée supérieure à 15 jours.
 
 Exceptionnellement, cette durée peut être portée à 30 jours, sur avis du médecin prescripteur et de l'infirmier, s'il apparaît que, pour cette première période, l'insertion ou le maintien du patient dans son cadre de vie n'apparaît pas possible.
 
-4) Séance hebdomadaire de surveillance clinique infirmière et de prévention, par séance d'une demi-heure ............ | 4 E
+4) Séance hebdomadaire de surveillance clinique infirmière et de prévention, par séance d'une demi-heure ............ | 4 AP
 
 Cet acte comporte :
 

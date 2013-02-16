@@ -1,7 +1,23 @@
 # Article 2-18
 
-Enregistrement d'un phonomécanogramme sur enregistreur d'au moins quatre pistes comportant une dérivation électrocardiographique de référence, l'enregistrement du son d'au moins cinq foyers en basse, moyenne et haute fréquence, l'enregistrement d'au mois trois courbes mécanographiques, l'établissement d'un compte rendu détaillé ............ | 20
+Les examens des troubles du sommeil sont pris en charge dans le cadre du diagnostic, du contrôle et de l'adaptation du traitement du syndrome des apnées du sommeil et, en ce qui concerne l'enregistrement polysomnographique, dans le cadre du diagnostic de la narcolepsie, avec ou sans cataplexie. Ils comprennent trois heures minimum d'enregistrement comportant la totalité des voies interprétables simultanément. |
 
-Supplément pour épreuves pharmaco-dynamiques faites en milieu disposant de moyens nécessaires à la réanimation ............ | 20
+Ils font l'objet d'un compte rendu adressé au contrôle médical sur sa demande ; un archivage du signal brut est réalisé. |
 
-Acte de surveillance d'un malade porteur d'un stimulateur cardiaque interne comprenant la prise des divers enregistrements, dont les électrocardiogrammes, avec épreuves physiologiques d'accélération et de ralentissement de la fréquence cardiaque, manœuvres magnétiques et électromagnétiques modifiant le fonctionnement du stimulateur, étude oscilloscopique et électronique des impulsions délivrées par le stimulateur à l'aide d'une période mètre d'une précision d'au moins un dixième de milliseconde et d'un oscilloscope pour photoanalyse de l'impulsion avec enregistrement photographique ............ | 25
+L'appareillage permet le scorage et la rectification de l'analyse automatique. |
+
+Un examen de contrôle peut être effectué à l'issue d'un délai de trois mois. Un examen annuel de contrôle peut être éventuellement pris en charge. |
+
+Tout examen supplémentaire, motivé par une évolution clinique inhabituelle, doit faire l'objet d'une demande d'accord préalable. |
+
+Enregistrement polygraphique ventilatoire ............ | 43
+
+Enregistrement nocturne d'une durée minimale de six heures, associant une mesure de la saturation artérielle en oxygène effectuée par oxymétrie, une mesure de flux aérien naso-buccal, une mesure des efforts respiratoires et éventuellement une mesure de la position corporelle. |
+
+Le compte rendu doit comporter la durée de l'enregistrement (heures de début et de fin), le nombre d'apnées et d'hypopnées par heure (durée moyenne et durée maximale), le pourcentage respectif des événements obstructifs, centraux et mixtes, le nombre de désaturations, la saturation minimum, le temps passé avec une saturation inférieure à 90 %. |
+
+Enregistrement polysomnographique ............ | 71
+
+Outre les enregistrements prévus dans le cadre de la polygraphie, cet examen doit comporter un électroencéphalogramme (une dérivation), un électroculogramme (une dérivation), un électromyogramme (une dérivation). |
+
+Le compte rendu doit mentionner, en sus des éléments indiqués pour l'examen polygraphique ventilatoire, le temps total de sommeil, les pourcentages respectifs des différents stades, le nombre d'éveils et le nombre de changement de stade. |

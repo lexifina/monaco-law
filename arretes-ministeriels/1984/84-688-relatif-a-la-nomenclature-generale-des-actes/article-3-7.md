@@ -12,6 +12,6 @@ Traitement chirurgical d'une collection suppurée de la face, y compris éventue
 
 Réfection uni ou bilatérale d'un massif osseux par greffe osseuse, cartilagineuse, ou par matériau inerte, intéressant l'orbite, l'os malaire, les maxillaires et la mandibule pour lésion congénitale ou ancienne ............ | 150 KCC | 60
 
-Comblement bilatéral de dépressions sous-cutanées oro-faciales liées à une lipodystrophie iatrogène par autotransplantation de cellules graisseuses, y compris leur prélèvement, leur préparation et leur réinjection ............ | E 120 KCC | 60
+Comblement bilatéral de dépressions sous-cutanées oro-faciales liées à une lipodystrophie iatrogène par autotransplantation de cellules graisseuses, y compris leur prélèvement, leur préparation et leur réinjection ............ | AP 120 KCC | 60
 
-Réinjection bilatérale complémentaire par autotransplantation de cellules graisseuses, y compris leur prélèvement et leur préparation, après un premier traitement par lipodystrophie iatrogène ............ | E 30 KCC |
+Réinjection bilatérale complémentaire par autotransplantation de cellules graisseuses, y compris leur prélèvement et leur préparation, après un premier traitement par lipodystrophie iatrogène ............ | AP 30 KCC |

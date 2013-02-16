@@ -10,4 +10,4 @@ Le diagnostic de maladie rare doit être confirmé par un généticien ou un pra
 
 Cette prise en charge s'applique lorsque la croissance est terminée.
 
-La prise en charge par les organismes sociaux est conditionnée par l'Accord Préalable du Dentiste-Conseil, étant précisé que l'entente préalable pourra être sollicitée par le praticien uniquement pour les patients bénéficiant d'une exonération du ticket modérateur au titre de la maladie ayant entraîné les agénésies dentaires à traiter.
+La prise en charge par les organismes sociaux est conditionnée par l'Accord Préalable du Dentiste-Conseil, étant précisé que l'accord préalable pourra être sollicitée par le praticien uniquement pour les patients bénéficiant d'une exonération du ticket modérateur au titre de la maladie ayant entraîné les agénésies dentaires à traiter.

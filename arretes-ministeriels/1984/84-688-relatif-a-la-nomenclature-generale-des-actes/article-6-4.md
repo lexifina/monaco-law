@@ -26,9 +26,9 @@ De treize dents ............ | 80
 
 De quatorze dents ............ | 85
 
-Dent prothétique contreplaquée sur plaque base en matière plastique, supplément ............ | 10 E
+Dent prothétique contreplaquée sur plaque base en matière plastique, supplément ............ | 10 AP
 
-Plaque base métallique, supplément ............ | 60 E
+Plaque base métallique, supplément ............ | 60 AP
 
 La plaque base métallique n'est acceptée : |
 
@@ -36,7 +36,7 @@ La plaque base métallique n'est acceptée : |
 
 - que si elle est indispensable à la stabilisation d'une prothèse maxillo-faciale. |
 
-Dent prothétique contreplaquée ou massive soudée sur plaque métallique de base, supplément............ | 15 E
+Dent prothétique contreplaquée ou massive soudée sur plaque métallique de base, supplément............ | 15 AP
 
 Réparation de fracture sur la plaque base matière plastique ............ | 10
 

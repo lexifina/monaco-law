@@ -1,7 +1,11 @@
 # Article 2-20
 
-Rééducation des malades atteints de rhumatisme inflammatoire (pelvispondylite, polyarthrite rhumatoïde...) :
+Désignation de l'acte | Lettre-Clé ; | Coefficient
 
-- atteinte localisée à un membre ou le tronc : 7 ;
+Prélèvement cervicovaginal (Prélèvement cervicovaginal pour frottis cytologique | SF | 3,4
 
-- atteinte de plusieurs membres, ou du tronc et d'un ou plusieurs membres : 9.
+Pose d'un dispositif intra-utérin | SF | 13,7
+
+Changement d'un dispositif intra-utérin | SF | 13,7
+
+L'ablation seule d'un dispositif intra-utérin, par voie vaginale n'est pas facturable

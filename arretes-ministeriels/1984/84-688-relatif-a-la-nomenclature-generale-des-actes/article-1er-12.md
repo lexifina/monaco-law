@@ -1,6 +1,6 @@
 # Article 1er-12
 
-Lorsqu'une ou plusieurs extractions dentaires sont effectuées sous anesthésie générale, une demande d'entente préalable est nécessaire.
+Lorsqu'une ou plusieurs extractions dentaires sont effectuées sous anesthésie générale, une demande d'accord préalable est nécessaire.
 
 L'anesthésie locale ou loco-régionale pour les actes de cette section ne donne pas lieu à cotation.
 
@@ -26,7 +26,7 @@ Treize et au-dessus............ | 30 |
 
 Pour les actes qui suivent, une radiographie pré-opératoire est obligatoire : | |
 
-L'anesthésie générale peut être effectuée sans demande d'entente préalable, lorsque au minimum trois dents de sagesse incluses, enclavées ou à l'état de germe sont extraites au cours d'une même séance : | |
+L'anesthésie générale peut être effectuée sans demande d'accord préalable, lorsque au minimum trois dents de sagesse incluses, enclavées ou à l'état de germe sont extraites au cours d'une même séance : | |
 
 Extraction des dents de sagesse incluses, enclavées ou à l'état de germe : | |
 
@@ -56,6 +56,6 @@ Extraction d'une dent ectopique et incluse (coroné, gonion, branche montante, b
 
 Extraction chirurgicale d'une dent permanente incluse, traitement radiculaire éventuel, réimplantation, contention : | |
 
-D'une dent ............ | 100 KC/E | 30
+D'une dent ............ | 100 KC/AP | 30
 
-De deux dents ............ | 150 KC/E | 40
+De deux dents ............ | 150 KC/AP | 40

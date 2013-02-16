@@ -12,13 +12,29 @@ B. - Avis ponctuel de consultant
 
 Principes Généraux
 
-L'avis ponctuel de consultant est un avis donné par un médecin spécialiste à la demande explicite et écrite du médecin qui assure habituellement le suivi thérapeutique du patient ou de son remplaçant ou, par dérogation pour le stomatologiste, à la demande explicite du chirurgien-dentiste traitant ou de son remplaçant.
+L'avis ponctuel de consultant est un avis donné par un médecin spécialiste à la demande explicite du médecin traitant ou, par dérogation pour le stomatologiste, à la demande explicite du chirurgien-dentiste traitant.
 
-Le médecin correspondant, sollicité pour cet avis ponctuel de consultant, adresse au médecin traitant ou au chirurgien-dentiste traitant ses conclusions et propositions thérapeutiques. Il s'engage à ne pas donner au patient de soins continus et à laisser au médecin traitant ou au chirurgien-dentiste traitant la charge de surveiller l'application de ses prescriptions.
+Le praticien traitant est celui qui sollicite explicitement l'avis du consultant dans le cadre de la prise en charge de son patient.
+
+Le médecin correspondant, sollicité pour cet avis ponctuel de consultant, adresse au médecin traitant ou au chirurgien-dentiste ses conclusions et propositions thérapeutiques. Il s'engage à ne pas donner au patient de soins continus et à laisser au médecin traitant ou au chirurgien-dentiste la charge de surveiller l'application de ses prescriptions.
 
 Le médecin consultant ne doit pas avoir reçu le patient dans les six mois précédant l'avis ponctuel de consultant et ne doit pas le revoir dans les six mois suivants.
 
-Les honoraires des avis ponctuels de consultant ne se cumulent pas avec ceux d'autres actes effectués dans le même temps, à l'exception de la radiographie pulmonaire pour le pneumologue, de l'ostéodensitométrie sur deux sites par méthode biphotonique pour les rhumatologues et les médecins de médecine physique et de réadaptation et de l'électro-cardiogramme.
+Les honoraires des avis ponctuels de consultant ne se cumulent pas avec ceux d'autres actes effectués dans le même temps, à l'exception :
+
+- de la radiographie pulmonaire pour le pneumologue ;
+
+- de l'ostéodensitométrie sur deux sites par méthode biphotonique pour les rhumatologues et les médecins de médecine physique et de réadaptation ;
+
+- de l'électrocardiogramme ;
+
+- de la biopsie dermoépidermique par abord direct (QZHA001) et de la biopsie des tissus sous-cutanés susfasciaux par abord direct (QZHA005) pour les dermatologues.
+
+Dans ce cas, l'acte technique est tarifé à 50 % de sa valeur ;
+
+- du prélèvement cervicovaginal (JKHD001).
+
+Dans ce cas, l'acte technique est tarifé à 50 % de sa valeur. Ce prélèvement n'est pris en charge qu'une fois tous les trois ans, dans le cadre du dépistage du cancer du col utérin, après la réalisation de deux frottis cervico-vaginaux annuels normaux chez les femmes de 25 à 65 ans.
 
 Le médecin traitant ou le chirurgien-dentiste s'engage par ailleurs à ne pas solliciter, pour un patient donné, un avis ponctuel de consultant de même spécialité et pour la même pathologie plus d'une fois par semestre ; dans le cas où il juge nécessaire de solliciter un nouvel avis ponctuel dans ce délai, il en informe dans le même temps le service du contrôle médical.
 

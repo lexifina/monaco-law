@@ -1,23 +1,19 @@
 # Article 1er-10
 
-Dents permanentes des enfants de moins de 13 ans |
+Traitement des fractures des procès alvéolaires avec conservation des dents mobiles et déplacées -traitement radiculaire non compris............ | 50 KC |
 
-1. Cavité simple, traitement global (l'obturation de plusieurs cavités simples sur la même face ne peut être comptée que pour une seule obturation composée intéressant deux faces) ............ | 6 | 7
+Traitement orthopédique d'une fracture complète sans déplacement (appareillage compris)............ | 60 KC |
 
-2. Cavité composée, traitement global intéressant deux faces ............ | 9 | 11
+Traitement orthopédique d'une fracture complète avec déplacement (appareillage compris) ............ | 100 KC | 40
 
-3. Cavité composée, traitement global intéressant trois faces et plus ............ | 15 | 18
+Traitement d'une disjonction crânio-faciale (appareillage compris) : | |
 
-Les matériaux utilisés pour les actes ci-dessus (1, 2, 3) doivent être radio-opaques et détectables par des moyens physiques. | |
+Sans déplacement............ | 80 KCC | 30
 
-4. Soins de la pulpe et des canaux (ces soins ne peuvent être remboursés que si l'obturation a été effectuée à l'aide d'une pâte radio-opaque). | |
+Avec déplacement ............ | 120 KCC | 50
 
-Pulpotomie, pulpectomie coronaire avec obturation de la chambre pulpaire (traitement global). | 7 | 10
+Traitement d'une fracture complète et simultanée des deux maxillaires (appareillage compris) ............ | 150 KCC | 80
 
-Pulpectomie coronaire et radiculaire avec obturation des canaux et soins consécutifs à une gangrène pulpairc (traitement global). | |
+Traitement sanglant complet par ostéosynthèse des fractures des maxillaires, de l'os malaire ou du zygoma, quelle que soit leur forme anatomique (contention comprise)............ | 100 KCC | 40
 
-Groupe incisivo-canin ............ | 10 | 12
-
-Groupe prémolaires ............ | 15 | 19
-
-Groupe molaires ............ | 25 | 30
+Traitement chirurgical d'une pseudarthrose (prélèvement des greffons compris), voir : traitement sanglant complet d'une fracture d'un maxillaire. avec supplément de 50 %. | |

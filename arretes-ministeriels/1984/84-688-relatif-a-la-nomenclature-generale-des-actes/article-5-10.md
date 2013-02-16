@@ -1,6 +1,6 @@
 # Article 5-10
 
-La formalité de l'entente préalable est supprimée.
+La formalité de l'accord préalable est supprimée.
 
 Le protocole doit comporter :
 

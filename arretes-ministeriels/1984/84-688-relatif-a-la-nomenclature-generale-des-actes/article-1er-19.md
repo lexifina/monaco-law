@@ -18,6 +18,6 @@ Ces deux derniers actes ne sont cotables que s'ils sont pratiqués par un pratic
 
 Électrocardiogramme avec épreuve d'effort dans une salle disposant des moyens nécessaires à la réanimation(1) ............ | 40
 
-Réadaptation à l'effort des patients atteints de pathologies cardiaques dans une salle disposant des moyens nécessaires à la réanimation avec un maximum de vingt séances, sur entente préalable: |
+Réadaptation à l'effort des patients atteints de pathologies cardiaques dans une salle disposant des moyens nécessaires à la réanimation avec un maximum de vingt séances, sur accord préalable: |
 
 La séance ............ | 15

@@ -14,9 +14,9 @@ Pose de moyen de liaison sur implant pré prothétique intraosseux intrabuccal- 
 
 - chacun des suivants jusqu'au 10ème moyen de liaison unitaire sur implant | 71 | DC ou KC
 
-Pose de moyen de liaison entre implants intrabuccaux (barre de conjonction entre 2 implants) | 46 | DC ou KC
+Pose de barre de conjonction entre 2 implants intrabuccaux | 46 | DC ou KC
 
-Pose de moyen de liaison entre implants intra buccaux (barre de conjonction entre 3 implants ou plus) | 69 | DC ou KC
+Pose de barre de conjonction entre 3 implants intrabuccaux ou plus | 69 | DC ou KC
 
 Révision des piliers implanto portés d'une prothèse dentaire | 9 |
 

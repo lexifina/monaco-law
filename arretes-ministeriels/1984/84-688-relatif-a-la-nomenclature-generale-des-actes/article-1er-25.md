@@ -16,7 +16,7 @@ Les cotations ci-dessous comprennent l'iconographie. Elles ne sont pas cumulable
 
 Échocardiogramme bidimensionnel et temps mouvement avec trace électrocardiographique de référence et analyse qualitative et quantitative, associé au doppler pulsé et continu, par voie transoesophagienne, réalisé en milieu disposant des moyens nécessaires à la réanimation............ | 65
 
-Ces examens doivent faire l'objet d'une demande d'entente préalable à partir du troisième examen réalisé dans un délai de six mois.
+Ces examens doivent faire l'objet d'une demande d'accord préalable à partir du troisième examen réalisé dans un délai de six mois.
 
 Examen échographique mammaire (unilatéral ou bilatéral) ............ | 22
 
@@ -40,7 +40,7 @@ Ces cotations ne sont pas applicables au contrôle ou à la surveillance d'une p
 
 Contrôle ou surveillance échographique d'une pathologie d'un ou deux organes intra-abdominaux et/ou intrapelviens (ex. : surveillance de lithiases rénales ou vésiculaires, surveillance de métastases hépatiques)............ | 20
 
-Ces examens doivent faire l'objet d'une demande d'entente préalable à partir du troisième examen dans un délai de six mois. |
+Ces examens doivent faire l'objet d'une demande d'accord préalable à partir du troisième examen dans un délai de six mois. |
 
 2° Échographies obstétricales : |
 
@@ -58,23 +58,23 @@ Examen échographique au cours du troisième trimestre comportant au minimum : l
 
 deux fœtus ou plus............ Surveillance échographique pour pathologie gravidique foetale ou maternelle, avec rédaction d'un dossier médical qui est communiqué au contrôle médical sur demande : | 40 |
 
-- un fœtus ............ | 16 | E
+- un fœtus ............ | 16 | AP
 
-- deux fœtus ou plus............ Examen de complément de l'échographie du deuxième trimestre ou du troisième trimestre, réalisé par un médecin autre que celui ayant effectué le premier examen, demandé sur signes d'appels échographiques, en cas de suspicion de pathologie foetale sévère : | 32 | E
+- deux fœtus ou plus............ Examen de complément de l'échographie du deuxième trimestre ou du troisième trimestre, réalisé par un médecin autre que celui ayant effectué le premier examen, demandé sur signes d'appels échographiques, en cas de suspicion de pathologie foetale sévère : | 32 | AP
 
-Une copie du compte rendu de l'examen initial motivant un examen de complément doit être impérativement jointe à la demande d'entente préalable. | |
+Une copie du compte rendu de l'examen initial motivant un examen de complément doit être impérativement jointe à la demande d'accord préalable. | |
 
 Examen au cours du deuxième trimestre : | |
 
-- un fœtus ............ | 30 | E
+- un fœtus ............ | 30 | AP
 
-- deux fœtus ou plus............ | 60 | E
+- deux fœtus ou plus............ | 60 | AP
 
 Examen au cours du troisième trimestre : | |
 
-- un fœtus ............ | 20 | E
+- un fœtus ............ | 20 | AP
 
-- deux fœtus ou plus............ | 40 | E
+- deux fœtus ou plus............ | 40 | AP
 
 3° Autres examens échographiques : | |
 
@@ -88,7 +88,7 @@ Examen polyvasculaire en un seul temps regroupant les deux études ci-dessus....
 
 Contrôle ou surveillance d'une pathologie............ | 20 |
 
-Cet acte doit faire l'objet d'une demande d'entente préalable à partir du troisième examen de contrôle dans un délai de six mois. | |
+Cet acte doit faire l'objet d'une demande d'accord préalable à partir du troisième examen de contrôle dans un délai de six mois. | |
 
 4° Examens vélocimétriques : | |
 

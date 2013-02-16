@@ -1,23 +1,35 @@
 # Article 2-17
 
-Les examens des troubles du sommeil sont pris en charge dans le cadre du diagnostic, du contrôle et de l'adaptation du traitement du syndrome des apnées du sommeil et, en ce qui concerne l'enregistrement polysomnographique, dans le cadre du diagnostic de la narcolepsie, avec ou sans cataplexie. Ils comprennent trois heures minimum d'enregistrement comportant la totalité des voies interprétables simultanément. |
+Les coefficients de cet article ne se cumulent pas avec ceux de l'article 1er ci-dessus.
 
-Ils font l'objet d'un compte rendu adressé au contrôle médical sur sa demande ; un archivage du signal brut est réalisé. |
+Discographie d'un disque ............ | 20 |
 
-L'appareillage permet le scorage et la rectification de l'analyse automatique. |
+Réduction d'une scoliose par manœuvre orthopédique (appareil plâtré compris), chaque séance............ | 40 |
 
-Un examen de contrôle peut être effectué à l'issue d'un délai de trois mois. Un examen annuel de contrôle peut être éventuellement pris en charge. |
+Abord des lésions rachidiennes par voie postérieure : | |
 
-Tout examen supplémentaire, motivé par une évolution clinique inhabituelle, doit faire l'objet d'une demande d'entente préalable. |
+Sans greffon ni ostéosynthèse ............ | 120 KCC | 50
 
-Enregistrement polygraphique ventilatoire ............ | 43
+Avec greffon ou ostéosynthèse ou les deux, y compris le prélèvement du greffon............ | 150 KCC | 70
 
-Enregistrement nocturne d'une durée minimale de six heures, associant une mesure de la saturation artérielle en oxygène effectuée par oxymétrie, une mesure de flux aérien naso-buccal, une mesure des efforts respiratoires et éventuellement une mesure de la position corporelle. |
+Abord des lésions rachidiennes par voie antérieure ou antéro-latérale : | |
 
-Le compte rendu doit comporter la durée de l'enregistrement (heures de début et de fin), le nombre d'apnées et d'hypopnées par heure (durée moyenne et durée maximale), le pourcentage respectif des événements obstructifs, centraux et mixtes, le nombre de désaturations, la saturation minimum, le temps passé avec une saturation inférieure à 90 %. |
+Sans greffon ni ostéosynthèse ............ | 150 KCC | 50
 
-Enregistrement polysomnographique ............ | 71
+Avec greffon ou ostéosynthèse ou les deux, y compris le prélèvement du greffon............ | 200 KCC | 70
 
-Outre les enregistrements prévus dans le cadre de la polygraphie, cet examen doit comporter un électroencéphalogramme (une dérivation), un électroculogramme (une dérivation), un électromyogramme (une dérivation). |
+Traitement chirurgical d'une scoliose ou d'une cyphose avec réduction et fixation, y compris le prélèvement éventuel du greffon : | |
 
-Le compte rendu doit mentionner, en sus des éléments indiqués pour l'examen polygraphique ventilatoire, le temps total de sommeil, les pourcentages respectifs des différents stades, le nombre d'éveils et le nombre de changement de stade. |
+Sans ostéosynthèse............ | 200 KCC | 100
+
+Avec ostéosynthèse............ | 250 KCC | 110
+
+Traitement d'une scoliose et/ou d'une cyphose, avec réduction, fixation et ostéosynthèse, portant sur au moins cinq niveaux vertébraux, y compris le prélèvement éventuel du greffon ............ | 300 KCC | 180
+
+Traitement chirurgical complet du spondylolisthésis (comprenant au minimum la résection de l'arc postérieur, la réduction, l'ostéosynthèse et la fusion intersomatique), y compris la prise de greffon, la laminectomie éventuelle et la libération des racines ............ | 250 KCC | 110
+
+Extraction d'un corps étranger intrarachidien ............ | 120 KCC | 50
+
+Ablation isolée du coccyx ............ | 10 KCC |
+
+Injection épidurale ............ | 8 |

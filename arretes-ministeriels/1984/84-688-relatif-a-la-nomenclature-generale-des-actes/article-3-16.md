@@ -1,12 +1,12 @@
 # Article 3-16
 
-Rééducation d'un pied (à l'exclusion de l'articulation tibio-tarsienne), en relation avec une intervention chirurgicale sur l'avant-pied, par séance d'une durée de trente minutes ............ | 4 | E
+Rééducation d'un pied (à l'exclusion de l'articulation tibio-tarsienne), en relation avec une intervention chirurgicale sur l'avant-pied, par séance d'une durée de trente minutes ............ | 4 | AP
 
-Rééducation des deux pieds (à l'exclusion des articulations tibio-tarsiennes), en relation avec une intervention chirurgicale sur les avant-pieds, par séance d'une durée de trente minutes............ | 6 | E
+Rééducation des deux pieds (à l'exclusion des articulations tibio-tarsiennes), en relation avec une intervention chirurgicale sur les avant-pieds, par séance d'une durée de trente minutes............ | 6 | AP
 
-Massage d'un pied (à l'exclusion de l'articulation tibio-tarsienne), en relation avec une intervention chirurgicale sur les avant-pieds ............ | 2 | E
+Massage d'un pied (à l'exclusion de l'articulation tibio-tarsienne), en relation avec une intervention chirurgicale sur les avant-pieds ............ | 2 | AP
 
-Massage des deux pieds (à l'exclusion des articulations tibio-tarsiennes), en relation avec une intervention chirurgicale sur les avant-pieds ............ | 3 | E
+Massage des deux pieds (à l'exclusion des articulations tibio-tarsiennes), en relation avec une intervention chirurgicale sur les avant-pieds ............ | 3 | AP
 
 Pansement petit............ | 0,75 |
 

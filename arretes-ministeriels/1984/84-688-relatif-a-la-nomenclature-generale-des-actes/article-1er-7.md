@@ -1,39 +1,15 @@
 # Article 1er-7
 
-Traitement du rhinophyma par décortication ............ | 30 KCC |
+Ces investigations doivent comporter la rédaction d'un compte rendu.
 
-Plastie narinaire réparatrice uni ou bilatérale ............ | 80 KCC | 30
+Prise d'un seuil tonal liminaire et éventuellement supraliminaire quelle que soit la technique utilisée : classique, automatique ou les deux simultanément ............ | 10
 
-Traitement chirurgical de la rhinite atrophique unilatérale............ | 60 KCC |
+Examen audiométrique tonal et vocal ............ | 15
 
-Traitement de la rhinite atrophique uni ou bilatérale par injection de substance plastique............ | 30 |
+Examen audiométrique spécial de l'enfant ............ | 15
 
-Réduction d'une fracture récente du nez avec l'appareillage............ | 20 |
+Audiométrie tonale liminaire avec étude de l'impédance acoustique et supraliminaire avec étude de la sensation suivant l'axe du temps, par audiométrie classique ou automatique, quel que soit le nombre de tests effectués ............ | 25
 
-Rhinoplastie postraumatique, y compris le traitement de la cloison ............ | 100 KCC/E | 30
+Examen labyrinthique............ | 10
 
-Chirurgie réparatrice de la pyramide nasale avec greffe osseuse ou cartilagineuse, non compris les temps de préparation de lambeaux cutanés. | 120 KCC/E | 50
-
-Ablation d'un corps étranger non enclavé des fosses nasales............ | 5 |
-
-Ablation d'un corps étranger enclavé des fosses nasales ............ | 10 |
-
-Hémostase nasale pour épistaxis ............ | 10 |
-
-Turbinectomie unilatérale............ | 15 KCC |
-
-Résection de crête de cloison ............ | 15 KCC |
-
-Résection ou reposition de la cloison à visée réparatrice ............ | 60 KCC |
-
-Traitement d'une synéchie nasale............ | 10 |
-
-Traitement d'une oblitération choanale membraneuse unilatérale ............ | 20 KCC |
-
-Traitement d'une oblitération choanale osseuse ............ | 100 KCC | 30
-
-Traitement d'un hématome ou abcès de la cloison............ | 10 KC |
-
-Traitement d'une polypose nasale unilatérale en une ou plusieurs séances (y compris les récidives dans les trois mois)............ | 15 |
-
-Fermeture autoplastique d'une communication bucco-nasale ou bucco-sinusale............ | 70 KCC | 30
+Examen électronystagmographique ............ | 30

@@ -1,19 +1,23 @@
 # Article 2-7
 
-Ponction isolée du sinus maxillaire ............ | 10
+Ablation de bouchon de cérumen ou épidermique uni ou bilatéral ............ | 5 |
 
-Lavage de sinus par ponction ou par la méthode de Proëtz avec maximum de dix séances............ | 5
+Ablation de bouchons épidermiques, sous anesthésie générale ............ | 10 |
 
-Trépano-ponction du sinus frontal............ | 15
+Ablation de corps étranger non enclavé du conduit auditif externe............ | 5 |
 
-Traitement par drainage permanent et instillations par voie endo-nasale d'une sinusite maxillaire ............ | 30 |
+Ablation de corps étranger enclavé du conduit auditif externe ............ | 10 |
 
-Traitement d'une lésion non maligne du sinus maxillaire, quelle qu'en soit l'origine, par trépanation de la fosse canine ............ | 80 KCC | 30
+Ablation de corps étranger nécessitant une opération sanglante ............ | 30 KCC |
 
-Traitement chirurgical par trépanation externe d'une atteinte infectieuse ou d'une lésion non maligne ethmoïdo-frontale unilatérale............ | 80 KCC | 30
+Exérèse d'une tumeur osseuse bénigne oblitérante du conduit auditif externe............ | 60 KCC |
 
-Traitement chirurgical d'un ostéome ethmoïdo-frontal ............ | 100 KCC | 40
+Traitement par curetage d'un othématome important............ | 15 KCC |
 
-Traitement d'une pansinusite unilatérale, quelle que soit la voie d'abord ............ | 120 KCC/E | 50
+Chirurgie corrective bilatérale des oreilles décollées ............ | 60 KCC | 30
 
-Traitement chirurgical d'une tumeur maligne des sinus ............ | 180 KCC | 80
+Reconstitution du pavillon de l'oreille pour aplasie ou mutilation grave, avec greffe cartilagineuse, non compris les temps de préparation des lambeaux cutanés ............ | 120 KCC | 40
+
+Résection simple d'une tumeur maligne de l'oreille externe............ | 20 KCC |
+
+Résection large d'une tumeur maligne de l'oreille externe............ | 60 KCC |
