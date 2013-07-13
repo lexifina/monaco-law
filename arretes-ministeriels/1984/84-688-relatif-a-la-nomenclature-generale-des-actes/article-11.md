@@ -2,7 +2,7 @@
 
 A.- Actes effectués dans la même séance qu'une consultation
 
-Les honoraires de la consultation et de la visite ne se cumulent pas avec ceux d'autres actes exécutés au cours de la même séance, sauf exceptions prévues ci-dessous.
+Les honoraires de la consultation et de la visite ne se cumulent pas avec ceux d'autres actes exécutés au cours de la même séance, sauf exceptions prévues ci-dessous. Par extension, les majorations prévues à la NGAP ne peuvent pas être appliquées à des actes techniques figurant à la CCAM et les modificateurs prévus au chapitre 19.03 de la CCAM ne peuvent pas être appliqués aux actes relevant de la NGAP.
 
 Seul l'acte dont les honoraires sont les plus élevés est noté sur la feuille de maladie.
 

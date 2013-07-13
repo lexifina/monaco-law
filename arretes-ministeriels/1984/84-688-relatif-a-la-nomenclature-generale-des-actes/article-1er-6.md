@@ -8,7 +8,7 @@ L'orthoptiste informe le médecin prescripteur de l'éventuelle adaptation du tr
 
 À l'issue de la dernière séance, l'orthoptiste adresse au médecin prescripteur une fiche retraçant l'évolution du traitement orthoptique. Celle-ci est tenue à la disposition du patient et du service médical à sa demande.
 
-Désignation de l'acte | Lettre-Clé | Coefficient ; AP
+Désignation de l'acte | Lettre-Clé ; | Coefficient ; AP
 
 Bilan orthoptique fonctionnel de la basse vision, d'une durée de 60 minutes avec un maximum de deux bilans par an.. | AMY | 20
 
