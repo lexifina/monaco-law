@@ -1,5 +1,7 @@
 # Article 2-10
 
-Curetage et ablation des séquestres pour ostéite et nécrose des maxillaires circonscrites à la région alvéolaire............ | 10 KC
+Incision d'un abcès de la langue ou du plancher de la bouche par voie buccale ............ | 20 KCC
 
-Curetage et ablation des séquestres pour ostéite ou nécrose du corps maxillaire (radiographie indispensable) ............ | 50 KCC
+Excision et suture d'une bride fibreuse ou du frein hypertrophié ............ | 10 KC
+
+Glosscctomie partielle correctrice ............ | 60 KCC

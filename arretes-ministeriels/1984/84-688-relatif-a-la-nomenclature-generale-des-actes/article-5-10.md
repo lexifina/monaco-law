@@ -1,23 +1,21 @@
 # Article 5-10
 
-La formalité de l'accord préalable est supprimée.
+Rééducation des maladies respiratoires avec désencombrement urgent (bronchiolite du nourrisson, poussée aiguë au cours d'une pathologie respiratoire chronique) : 8
 
-Le protocole doit comporter :
+Les séances peuvent être réalisées au rythme de deux par jour et la durée est adaptée en fonction de la situation clinique. Par dérogation aux dispositions liminaires du titre XIV, dans les cas où l'état du patient nécessite la conjonction d'un acte de rééducation respiratoire (pour un épisode aigu) et d'un acte de rééducation d'une autre nature, les dispositions de l'article 11 B des Dispositions Générales sont applicables à ces deux actes.
 
-- 1° Le nom des différents produits injectés.
+Rééducation des maladies respiratoires, obstructives, restrictives ou mixtes (en dehors des situations d'urgence) : 8
 
-- 2° Leur mode, durée et horaires d'administration.
+Rééducation respiratoire préopératoire ou postopératoire : 8
 
-- 3° Les nombres, durées et horaires des séances par vingt-quatre heures.
+Prise en charge kinésithérapique respiratoire du patient atteint de mucoviscidose comprenant :
 
-- 4° Le nombre de jours de traitement pour la cure.
+- la kinésithérapie respiratoire de ventilation et de désencombrement ;
 
-- 5° Les éventuels gestes associés (prélèvements intraveineux, héparinisation).
+- la réadaptation à l'effort :
 
-Séances de perfusion intraveineuse d'antibiotique quelle que soit la voie d'abord, sous surveillance continue, chez un patient atteint de mucoviscidose, avec un maximum de trois séances par vingt-quatre heures, la séance............ | 15
+- l'apprentissage de l'aérosolthérapïe, des méthodes d'auto drainage bronchique, des signes d'alertes respiratoires. 10
 
-Cette cotation est globale, elle inclut l'ensemble des gestes nécessaires à la réalisation de l'acte et à la surveillance du patient, ainsi que les autres actes infirmiers éventuels liés au traitement de la mucoviscidose.
+La fréquence des séances de kinésithérapie dépend de l'âge et de l'état clinique du patient, pouvant aller jusqu'à deux séances par jour en cas d'encombrement important ou d'exacerbation.
 
-Une feuille de surveillance détaillée permettant le suivi du malade doit être impérativement tenue au domicile du malade.
-
-En l'absence de surveillance continue, les cotations habituelles des perfusions s'appliquent en fonction de la voie d'abord.
+Lorsque deux séances non consécutives sont réalisées dans la même journée, chaque séance est cotée AMK10.

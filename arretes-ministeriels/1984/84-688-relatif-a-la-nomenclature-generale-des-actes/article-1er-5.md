@@ -1,47 +1,35 @@
 # Article 1er-5
 
-Ponction lombaire ou sous-occipitale avec ou sans injection médicamenteuse, avec ou sans épreuve au manomètre de Queckenstedt-Stookey ............ | 8 |
+Ponction d'un gros tronc veineux de la tête ou du cou ............ | 3
 
-Ponction lombaire ou sous-occipitale avec injection de substance de contraste ............ | 15 |
+Découverte d'une veine périphérique............ | 10
 
-Myélographie gazeuse, encéphalographie totale par voie lombaire ............ | 30 |
+Ponction artérielle percutanée ............ | 5
 
-Encéphalographie gazeuse fractionnée (diagnostique) ............ | 60 | 30
+Injection intra-artérielle ............ | 5
 
-Ponction ventriculaire (quel que soit le nombre des orifices de trépanation) ............ | 40 |
+Perfusion veineuse aux membres avec ou sans cathéter ............ | 5
 
-Le même acte chez le nourrisson sans trépanation ... | 15 |
+Mise en place d'un cathéter veineux à demeure par ponction de la jugulaire, de la fémorale ou de la sous-clavière ............ | 30
 
-Ventriculographie (quel que soit le nombre des orifices de trépanation) ............ | 60 | 30
+Cet acte n'est cumulable ni avec un acte de réanimation continue coté K 30 ou K 50 tel que prévu au titre XV, chapitre II, ni avec un acte d'anesthésie-réanimation (art. 22 [2°] des dispositions générales, première partie de la nomenclature générale des actes professionnels). |
 
-Le même acte chez le nourrisson sans trépanation ... | 20 |
+Transfusion de sang ou d'éléments figurés du sang.. | 10
 
-Électroencéphalogramme, quel que soit le nombre de chaînes de l'appareil, le temps passé, les procédés « d'activation » utilisés avec un minimum de six plumes ............ | 30 |
+Si cet acte est exécuté à l'occasion d'un acte chirurgical pendant la période couverte par l'honoraire global de l'acte il ne donne pas lieu à cotation. |
 
-Électroencéphalogramme pratiqué pour un seul malade intransportable, soit à domicile, soit dans un établissement dépourvu d'appareillage électroencéphalographique (frais de déplacement compris) ............ | 70 |
+Transfusion massive supérieure à trois litres de sang (chez l'adulte) en dehors d'un acte opératoire ............ | 40
 
-Électroencéphalogramme de plusieurs malades dans un établissement dépourvu d'appareillage électroencéphalographique, pour chaque malade (frais de déplacement compris) ............ | 30 |
+Exsanguino-transfusion (minimum quatre litres chez l'adulte) ............ | 80
 
-Électroencéphalogramme pendant toute la durée d'une intervention de chirurgie endo-thoracique ou de neuro-chirurgie ............ | 70 |
+Implantation d'un système diffuseur dans le système veineux central, y compris l'abord vasculaire, quel que soit le vaisseau choisi ............ | 60 KC
 
-Examen électrocorticographique ............ | 70 |
+Ablation d'un système diffuseur implanté dans le système veineux central, quelle que soit la technique ............ | 20 KC
 
-Échoencéphalogramme ............ | 10 |
+Plasmaphérèse............ | 80
 
-Électrodiagnostic de stimulation : | |
+Récupération peropératoire ou postopératoire immédiate, filtration et réinjection du sang épanché, avec lavage ............ | 40 KC
 
-Examen électrique galvano-faradique quels que soient le ou les territoires examinés ............ | 10 |
+Par dérogation à l'article 22 (2°) des dispositions générales (première partie de la nomenclature générale des actes professionnels), cet acte est coté en supplément à l'acte ou aux actes d'anesthésie-réanimation. |
 
-Chronaximétrie quels que soient le ou les territoires examinés ............ | 18 |
-
-Ces deux examens ne sont pas cumulables dans la même séance. | |
-
-Électromyogramme : quels que soient le ou les territoires examinés. Les documents devront être présentés au contrôle médical sur sa demande : | |
-
-Examen électromyographique par oscilloscopie, phonie ou enregistrement photographique à faible définition ............ | 15 |
-
-Examen électromyographique avec enregistrement photographique à définition normale (enregistrement continu d'au moins trois secondes permettant de discerner sur le document final un signal sinusoïdal de 1000 Hertz) ou recherche de spasmophilie avec épreuve du garrot sous contrôle EMG ............ | 27 |
-
-Examen de stimule-détection avec réception musculaire et mesures chronologiques ............ | 18 |
-
-Mesures de vitesse de conduction sensitive ............ | 18 |
+La récupération postopératoire immédiate doit être initialisée en salle d'opération et la retransfusion à laquelle elle donne lieu doit être effectuée dans les six heures qui suivent. Pour donner lieu à remboursement, la récupération hémorragique doit être au moins égale à 15 % de la volémie. Cette information doit être inscrite sur la fiche d'anesthésie. Lorsqu'une récupération postopératoire avec lavage fait suite à une récupération peropératoire avec lavage, un seul acte doit être coté. |

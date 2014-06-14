@@ -1,5 +1,15 @@
 # Article 3-24
 
-Radioscopie de longue durée............ | 14,50
+Examen radiologique de l'abdomen sans préparation, quel que soit le nombre d'incidences ............ | 15
 
-Cet acte n'est pas cumulable avec la cotation d'un autre examen radiologique.
+Examen radiologique de la vésicule et des voies biliaires et/ou pancréatiques, quel que soit le genre d'examen, incluant l'abdomen sans préparation............ | 43
+
+Examen radiologique isolé de l'œsophage............ | 40
+
+Transit oeso-gastro-duodénal, incluant l'abdomen sans préparation ............ | 85
+
+Examen radiologique du côlon incluant l'abdomen sans préparation ............ | 90
+
+Défécographie............ | 65
+
+Transit du grêle, incluant l'abdomen sans préparation ............ | 90

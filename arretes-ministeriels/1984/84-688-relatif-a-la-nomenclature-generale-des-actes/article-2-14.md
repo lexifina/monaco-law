@@ -1,13 +1,19 @@
 # Article 2-14
 
-Désignation de l'acte | Coefficient | Lettre clé
+1. Couronne dentaire ajustée ou coulée, entièrement métallique ............ | D50
 
-Enregistrement des rapports maxillo-mandibulaires en vue de la programmation d'un articulateur | 17 | D ou K
+Couronne dentaire unitaire à infrastructure céramique quand la dent ne peut être reconstituée de façon durable par une obturation ............ | D50
 
-Simulation des objectifs thérapeutiques sur moulages et / ou logiciel des arcades dentaires 51 D ou K | 51 | D ou K
+L'accord préalable de la caisse ne peut être donné que si la dent ne peut être reconstituée de façon durable par une obturation, en l'absence d'affection apicale, s'il existe un antagonisme valable, et sur présentation d'un cliché radiographique après traitement.
 
-Pose d'une plaque base résine pour guide radiologique préimplantaire | 73 | D ou K
+Sont en tout état de cause exclues du remboursement les couronnes préfabriquées et les couronnes posées sur les dents temporaires.
 
-Pose d'une plaque base résine pour guide chirurgical préimplantaire dentaire | 49 | D ou K
+2. Conception, adaptation et pose d'une infrastructure coronoradiculaire métallique coulée à ancrage radiculaire (inlay-core) : | D27
 
-Transformation d'un guide radiologique préimplantaire en guide chirurgical | 16 | D ou K
+3. Conception, adaptation et pose d'une infrastructure coronoradiculaire métallique coulée à ancrage radiculaire avec clavette (inlay-core avec clavette) : | D35
+
+4. Dent à tenon ne faisant pas intervenir une technique de coulée : | D35
+
+L'accord préalable de la caisse ne peut être donné que si la dent ne peut être reconstituée de façon durable par une obturation, s'il y a eu traitement et obturation radiculaire de la dent, en l'absence d'affection apicale, si la proposition intéresse une dent du groupe incisivo-canin ou du groupe pré-molaire, s'il existe un antagonisme valable, et sur présentation d'un cliché radiographique après traitement.
+
+Dépose des prothèses conjointes métalliques pour traitement radiothérapique des tumeurs faciales, obturation provisoire comprise, par élément pilier' : | D18

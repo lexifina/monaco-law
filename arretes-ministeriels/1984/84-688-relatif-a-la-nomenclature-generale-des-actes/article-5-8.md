@@ -1,21 +1,21 @@
 # Article 5-8
 
-Rééducation des maladies respiratoires avec désencombrement urgent (bronchiolite du nourrisson, poussée aiguë au cours d'une pathologie respiratoire chronique) : 8
+Désignation de l'acte | Coefficient | Lettre clé
 
-Les séances peuvent être réalisées au rythme de deux par jour et la durée est adaptée en fonction de la situation clinique. Par dérogation aux dispositions liminaires du titre XIV, dans les cas où l'état du patient nécessite la conjonction d'un acte de rééducation respiratoire (pour un épisode aigu) et d'un acte de rééducation d'une autre nature, les dispositions de l'article 11 B des Dispositions Générales sont applicables à ces deux actes.
+Pose d'une prothèse amovible supraimplantaire à plaque base résine comportant moins de 9 dents | 50 | SPR ou PRO
 
-Rééducation des maladies respiratoires, obstructives, restrictives ou mixtes (en dehors des situations d'urgence) : 8
+Pose d'une prothèse amovible supraimplantaire à plaque base résine comportant de 9 à 13 dents | 70 | SPR ou PRO
 
-Rééducation respiratoire préopératoire ou postopératoire : 8
+Pose d'une prothèse amovible complète unimaxillaire supra-implantaire à plaque base résine | 85 | SPR ou PRO
 
-Prise en charge kinésithérapique respiratoire du patient atteint de mucoviscidose comprenant :
+Pose d'une prothèse amovible complète bimaxillaire supra-implantaire à plaque base résine | 170 | SPR ou PRO
 
-- la kinésithérapie respiratoire de ventilation et de désencombrement ;
+Pose d'une prothèse amovible supraimplantaire à châssis métallique comportant moins de 9 dents | 110 | SPR ou PRO
 
-- la réadaptation à l'effort :
+Pose d'une prothèse amovible supraimplantaire à châssis métallique comportant de 9 à 13 dents | 130 | SPR ou PRO
 
-- l'apprentissage de l'aérosolthérapïe, des méthodes d'auto drainage bronchique, des signes d'alertes respiratoires. 10
+Pose d'une prothèse amovible complète unimaxillaire supra-implantaire à châssis métallique | 145 | SPR ou PRO
 
-La fréquence des séances de kinésithérapie dépend de l'âge et de l'état clinique du patient, pouvant aller jusqu'à deux séances par jour en cas d'encombrement important ou d'exacerbation.
+Pose d'une prothèse amovible complète bimaxillaire supra-implantaire à châssis métallique | 290 | SPR ou PRO
 
-Lorsque deux séances non consécutives sont réalisées dans la même journée, chaque séance est cotée AMK10.
+Changement de dispositif d'attachement d'une prothèse dentaire amovible supraimplantaire | 15 | SPR ou PRO

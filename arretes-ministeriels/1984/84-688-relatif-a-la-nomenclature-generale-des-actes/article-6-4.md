@@ -1,59 +1,35 @@
 # Article 6-4
 
-Appareillage (appareil compris) :
+Prélèvement en vue d'un examen de laboratoire : | |
 
-D'une à trois dents............ | 30
+D'une lésion intrabuccale de l'oro-pharynx............ | 5 |
 
-De quatre dents ............ | 35
+D'une lésion intrabuccale de l'hypo-pharynx ou du cavum ............ | 10 |
 
-De cinq dents ............ | 40
+Exérèse d'une tumeur bénigne de la bouche............ | 15 KC |
 
-De six dents ............ | 45
+Ablation par voie endo-buccale de fistules et gros kystes congénitaux............ | 80 KCC | 30
 
-De sept dents ............ | 50
+Diathermo-coagulation d'une leucoplasie, d'un lupus ou d'une tumeur bénigne ............ | 5 |
 
-De huit dents ............ | 55
+Résection linguale partielle pour tumeur maligne de la partie mobile de la langue ............ | 50 KCC |
 
-De neuf dents ............ | 60
+Diathermo-coagulation d'une tumeur maligne de la cavité buccale............ | 50 KCC |
 
-De dix dents ............ | 65
+Avec électronécrose du maxillaire............ | 100 KCC | 30
 
-De onze dents ............ | 70
+Tumeur maligne de l'oro-pharynx ou du plancher de la bouche : | |
 
-De douze dents ............ | 75
+Résection sans curage ganglionnaire ............ | 80 KCC | 30
 
-De treize dents ............ | 80
+Résection avec curage ganglionnaire ............ | 150 KCC | 50
 
-De quatorze dents ............ | 85
+Résection avec curage ganglionnaire jugulo-carotidien et sous-maxillaire et résection du maxillaire ............ | 180 KCC | 80
 
-Dent prothétique contreplaquée sur plaque base en matière plastique, supplément ............ | 10 AP
+Fibrome naso-pharyngien ............ | 180 KCC | 80
 
-Plaque base métallique, supplément ............ | 60 AP
+Pharyngectomie avec curage ganglionnaire jugulo-carotidien et sous-maxillaire............ | 200 KCC | 100
 
-La plaque base métallique n'est acceptée : |
+Ablation d'une glande salivaire autre que la parotide pour tumeur maligne............ | 80 KCC | 35
 
-- que si elle est justifiée par un articulé anormalement bas interdisant d'une façon absolue la plaque base en matière plastique, avec dents contre-plaquées ou massives : |
-
-- que si elle est indispensable à la stabilisation d'une prothèse maxillo-faciale. |
-
-Dent prothétique contreplaquée ou massive soudée sur plaque métallique de base, supplément............ | 15 AP
-
-Réparation de fracture sur la plaque base matière plastique ............ | 10
-
-Dents ou crochets ajoutés ou remplacés sur appareils en matière plastique : |
-
-Premier élément ............ | 10
-
-Les suivants, sur le même appareil ............ | 5
-
-Dents contreplaquées ou massives, ou crochets soudés, ajoutés ou remplacés sur un appareil métallique : |
-
-Par élément ............ | 20
-
-Réparation de fractures, de la plaque base métallique, non compris, s'il y a lieu, le remontage des dents sur matière plastique ............ | 15
-
-Dents ou crochets remontés sur matière plastique, après réparation de la plaque base métallique : |
-
-Par élément ............ | 3
-
-Remplacement de facette ou dent à tube............ | 8
+Parodectomie totale sans conservation du facial et curage ganglionnaire jugulo-carotidien et sous-maxillaire ............ | 180 KCC | 80

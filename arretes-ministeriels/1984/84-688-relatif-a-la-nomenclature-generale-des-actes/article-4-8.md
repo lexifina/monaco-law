@@ -1,11 +1,3 @@
 # Article 4-8
 
-Désignation de l'acte | Coefficient | Lettre clé
-
-Pose d'une prothèse amovible mandibulaire supra-implantaire à plaque base résine comportant moins de 9 dents | 50 | SCP ou SPM
-
-Pose d'une prothèse amovible mandibulaire supra-implantaire à plaque base résine comportant de 9 à 13 dents | 70 | SCP ou SPM
-
-Pose d'une prothèse amovible complète mandibulaire supra-implantaire à plaque base résine | 85 | SCP ou SPM
-
-Changement de dispositif d'attachement d'une prothèse dentaire amovible supra-implantaire | 15 | SCP ou SPM
+Lorsque les conditions d'attribution à titre fonctionnel ne sont pas remplies, l'attribution d'un appareil de prothèse peut être autorisée après avis du contrôle médical, au titre thérapeutique, lorsqu'un état pathologique du sujet, dûment constaté par le médecin, peut être influencé par l'état de la denture.

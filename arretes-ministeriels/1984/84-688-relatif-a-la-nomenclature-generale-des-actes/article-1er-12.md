@@ -1,61 +1,23 @@
 # Article 1er-12
 
-Lorsqu'une ou plusieurs extractions dentaires sont effectuées sous anesthésie générale, une demande d'accord préalable est nécessaire.
+Dents permanentes des enfants de moins de 13 ans |
 
-L'anesthésie locale ou loco-régionale pour les actes de cette section ne donne pas lieu à cotation.
+1. Cavité simple, traitement global (l'obturation de plusieurs cavités simples sur la même face ne peut être comptée que pour une seule obturation composée intéressant deux faces) ............ | 6 | 7
 
-Extraction :
+2. Cavité composée, traitement global intéressant deux faces ............ | 9 | 11
 
-D'une dent permanente ............ | 10 KC |
+3. Cavité composée, traitement global intéressant trois faces et plus ............ | 15 | 18
 
-De chacune des suivantes au cours de la même séance ............ | 5 KC |
+Les matériaux utilisés pour les actes ci-dessus (1, 2, 3) doivent être radio-opaques et détectables par des moyens physiques. | |
 
-Extraction : | |
+4. Soins de la pulpe et des canaux (ces soins ne peuvent être remboursés que si l'obturation a été effectuée à l'aide d'une pâte radio-opaque). | |
 
-D'une dent lactéale, quelle que soit la technique............ | 8 KC |
+Pulpotomie, pulpectomie coronaire avec obturation de la chambre pulpaire (traitement global). | 7 | 10
 
-De chacune des suivantes au cours de la même séance ............ | 4 KC |
+Pulpectomie coronaire et radiculaire avec obturation des canaux et soins consécutifs à une gangrène pulpairc (traitement global). | |
 
-Extraction d'une dent par alvéolectomie............ | 10 KC |
+Groupe incisivo-canin ............ | 10 | 12
 
-Lorsque les extractions sont effectuées sans anesthésie générale, les cotations à retenir concernant cette anesthésie sont pour : | |
+Groupe prémolaires ............ | 15 | 19
 
-Une à douze extractions............ | 25 |
-
-Treize et au-dessus............ | 30 |
-
-Pour les actes qui suivent, une radiographie pré-opératoire est obligatoire : | |
-
-L'anesthésie générale peut être effectuée sans demande d'accord préalable, lorsque au minimum trois dents de sagesse incluses, enclavées ou à l'état de germe sont extraites au cours d'une même séance : | |
-
-Extraction des dents de sagesse incluses, enclavées ou à l'état de germe : | |
-
-La première ............ | 40 KC |
-
-Chacune des suivantes au cours de la même séance. | 20 KC |
-
-Lorsque les extractions de dents de sagesse incluses, enclavées ou à l'état de germe, sont effectuées sous anesthésie générale, les cotations à retenir concernant cette anesthésie sont : | |
-
-Pour une dent ............ | 25 |
-
-Pour deux dents ou plus ............ | 40 |
-
-Germectomie pour une autre dent que la dent de sagesse............ | 20 KC |
-
-Extraction d'une dent incluse ou enclavée............ | 40 KC |
-
-Extraction d'une canine incluse............ | 50 KC | 30
-
-Extraction d'une odontoïde ou d'une dent surnuméraire incluse ou enclavée ............ | 40 KC |
-
-Extraction d'une dent en désinclusion non enclavée, dont la couronne est sous-muqueuse ............ | 20 KC |
-
-Extraction d'une dent en désinclusion dont la couronne est sous-muqueuse en position palatine ou linguale............ | 50 KC | 30
-
-Extraction d'une dent ectopique et incluse (coroné, gonion, branche montante, bord basilaire de la branche et du menton, sinus)............ | 80 KC | 30
-
-Extraction chirurgicale d'une dent permanente incluse, traitement radiculaire éventuel, réimplantation, contention : | |
-
-D'une dent ............ | 100 KC/AP | 30
-
-De deux dents ............ | 150 KC/AP | 40
+Groupe molaires ............ | 25 | 30

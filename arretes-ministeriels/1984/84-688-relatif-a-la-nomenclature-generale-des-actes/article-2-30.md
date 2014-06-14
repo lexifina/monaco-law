@@ -1,7 +1,3 @@
 # Article 2-30
 
-Téléradiographie du thorax, quel que soit le nombre d'incidences, y compris médiastin et cœur (avec ou sans opacification oesophagienne) ............ | 16
-
-Examen radiologique des poumons avec opacification bronchique............ | 25
-
-Téléradiographie du thorax pour suivi postopératoire d'une intervention thoracique, chez un patient hospitalisé ............ | 12
+La cotation en Z d'un examen radiologique est globale, quel que soit le support utilisé, à l'exception du supplément éventuel pour numérisation. Elle n'est applicable que si le minimum d'incidences indiqué dans certains libellés est réalisé.

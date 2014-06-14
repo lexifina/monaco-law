@@ -1,23 +1,17 @@
 # Article 3-16
 
-Rééducation d'un pied (à l'exclusion de l'articulation tibio-tarsienne), en relation avec une intervention chirurgicale sur l'avant-pied, par séance d'une durée de trente minutes ............ | 4 | AP
+Surveillance monitorée continue et traitement d'un ou deux malades au maximum, hospitalisés, sous la responsabilité d'un médecin, avec surveillance du tracé électrocardioscopique sur oscilloscope et du cardio-fréquence-mètre y compris éventuellement les actes habituels d'électrocardiographie et de réanimation et les prises continues ou intermittentes de pression avec ou sans enregistrements, quelle que soit la technique : |
 
-Rééducation des deux pieds (à l'exclusion des articulations tibio-tarsiennes), en relation avec une intervention chirurgicale sur les avant-pieds, par séance d'une durée de trente minutes............ | 6 | AP
+Pour une durée maximum de sept jours, par malade et par vingt-quatre heures ............ | 14
 
-Massage d'un pied (à l'exclusion de l'articulation tibio-tarsienne), en relation avec une intervention chirurgicale sur les avant-pieds ............ | 2 | AP
+Surveillance monitorée continue et traitement des malades hospitalisés au sein d'un centre de réanimation cardiaque, par plusieurs médecins spécialistes dont l'un au moins présent de façon constante, pour un maximum de dix malades, par équipe, avec surveillance du tracé électrocardioscopique sur oscilloscope et du cardio-fréquencemètres, y compris éventuellement les actes habituels d'électrocardiographie et de réanimation et les prises continues ou intermittentes de pression avec ou sans enregistrements, quelle que soit la technique : |
 
-Massage des deux pieds (à l'exclusion des articulations tibio-tarsiennes), en relation avec une intervention chirurgicale sur les avant-pieds ............ | 3 | AP
+Par équipe, par malade et par vingt-quatre heures ............ | 30
 
-Pansement petit............ | 0,75 |
+Seuls peuvent être cotés en supplément pour chaque malade : |
 
-Pansement moyen ou pansements multiples sur un pied............ | 1,25 |
+Choc électrique par défibrillateur (quel qu'en soit le nombre au cours de vingt-quatre heures)............ | 30
 
-Pansement moyen ou pansements multiples sur deux pieds ............ | 2 |
+Pose ou changement d'un cathéter endo-cavitaire pour entraînement électrosystolique ............ | 50
 
-Pansement d'hygroma consécutif à l'intervention du médecin............ | 1,50 |
-
-Traitement pédicural de cas pathologiques du domaine du pédicure (hygromas, onyxis, ect.) non justiciable d'un acte opératoire, suivant prescription médicale, pansement compris : | |
-
-Pour la première séance............ | 2 |
-
-Pour les suivantes ............ | 1,5 |
+Pose d'un micro-cathéter endo-cavitaire pour prise de pression dans les cavités droites ............ | 20

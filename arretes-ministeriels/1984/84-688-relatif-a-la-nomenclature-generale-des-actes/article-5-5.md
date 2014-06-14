@@ -1,5 +1,5 @@
 # Article 5-5
 
-L'attribution d'un appareil de prothèse pourra être autorisée après avis du contrôle médical, lorsque les dents manquantes sont jugées indispensables à l'exercice normal de la profession habituelle déclarée par l'assuré sur la feuille de prothèse dentaire.
+La responsabilité de l'assurance maladie est limitée aux traitements commencés avant le seizième anniversaire.
 
-Nota. - En cas d'appareils demandés à titre thérapeutique ou nécessaires à l'exercice de la profession, l'attribution d'un appareil de prothèse immédiate pourra être autorisée, après avis du contrôle médical, sous réserve que les conditions générales d'attribution soient remplies.
+Tout traitement doit concerner les dysmorphoses corrigibles et doit être commencé au plus tard six mois après la date de l'accord sous peine de la caducité de celui-ci.

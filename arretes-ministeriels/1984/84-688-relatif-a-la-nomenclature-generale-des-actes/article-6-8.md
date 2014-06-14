@@ -1,5 +1,11 @@
 # Article 6-8
 
-Squelette ou hémisquelette : bilan comprenant au minimum l'étude du crâne, du rachis entier, du bassin, d'un membre supérieur et d'un membre inférieur, quel que soit le nombre d'incidences............ | 120
+Irrigation colique dans les suites immédiates d'une stomie définitive, incluant le pansement et la surveillance de l'évacuation, avec un maximum de vingt séances, par séance............ | 4
 
-La majoration de 40 % prévue au 2 de l'article 4 des dispositions générales ne s'applique pas à cet examen.
+Dialyse péritonéale avec un maximum de quatre séances par jour, par séance ............ | 4
+
+Dialyse péritonéale par cycleur : |
+
+- branchement ou débranchement, par séance............ | 4
+
+- organisation de la surveillance, par période de douze heures ............ | 4

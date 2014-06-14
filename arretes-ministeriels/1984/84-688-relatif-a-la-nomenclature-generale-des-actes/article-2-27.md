@@ -1,9 +1,9 @@
 # Article 2-27
 
-Injections d'analgésique(s), à l'exclusion de la première par l'intermédiaire d'un cathéter intrathécal ou péridural............ | 5 AP
+Ces actes sont soumis à la formalité de l'accord préalable : |
 
-Injection intraveineuse par l'intermédiaire d'un site implanté, y compris l'héparinisation et le pansement ............ | 4
+1° Courants galvaniques, faradiques ou excitomoteurs, ultrasons, diathermie, ondes courtes en application de surface par séance d'une durée de vingt minutes comportant la mise en place d'électrodes fixes de surface au niveau de la peau ............ | 3
 
-Injection intraveineuse par l'intermédiaire d'un cathéter central, y compris l'héparinisation et le pansement ............ | 3
+En application intracavitaire............ | 4
 
-Prélèvement sanguin sans cathéter veineux central extériorisé ou chambre implantable... | 1
+2° Courants excitomoteurs par électrode mobile ou courants progressifs ............ | 5

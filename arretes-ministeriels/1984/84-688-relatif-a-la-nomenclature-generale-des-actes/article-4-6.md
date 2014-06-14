@@ -1,11 +1,31 @@
 # Article 4-6
 
-Traitement orthopédique de luxation uni ou bilatérale récente de la mandibule............ | 5 KC |
+Adénoïdectomie, y compris le traitement éventuel des complications ............ | 20 KCC |
 
-Traitement des plaies, traitement opératoire des lésions de l'articulation temporo-maxillaire, septiques ou aseptiques, quelle que soit la technique. | 40 KCC |
+Adénoïdectomie plus amygdalectomie chez l'enfant, y compris le traitement éventuel des complications............ | 30 KCC |
 
-Meniscectomie unilatérale, résection du condyle............ | 80 KCC | 30
+Amygdalectomie totale chez l'adulte (à partir de quinze ans) ............ | 40 KCC |
 
-Réduction sanglante de la luxation temporo-maxillaire ............ | 80 KCC | 30
+Traitement des hémorragies amygdaliennes post-opératoires chez l'adulte ............ | 20 KCC |
 
-Arthroplastie, traitement chirurgical d'une constriction permanente par articulation (endoprothèse non comprise) ............ | 100 KCC | 50
+Électrocoagulation ou cryothérapie des amygdales : | |
+
+Chaque séance ............ | 5 |
+
+Avec un plafond de ............ | 30 |
+
+Ablation d'un polype choanal ............ | 20 KC |
+
+Incision d'un abcès simple de l'amygdale ............ | 10 KC |
+
+Incision d'un phlegmon péri-amygdalien ou rétro-pharyngien ............ | 20 KCC |
+
+Ouverture par voie cervicule d'un abcès latéro-pharyngien ............ | 50 KCC |
+
+Pharyngotomic ............ | 100 KCC | 40
+
+Réparation d'un pharyngostome sans lambeau pédiculé ............ | 50 KCC |
+
+Réparation d'un pharyngostome avec lambeau pédiculé en un ou plusieurs temps (y compris leur préparation) ............ | 180 KCC | 80
+
+Pharyngoplastie pour séquelles de fente vélopalatine, quel que soit le procédé ............ | 150 KCC | 60

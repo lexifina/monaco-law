@@ -1,35 +1,13 @@
 # Article 1er-16
 
-Étude isolée de la mobilité pharyngo-laryngée lors de la phonation, quelle que soit la technique utilisée et le nombre d'épreuves effectuées............ | 10 |
+Traitement des agénésies dentaires multiples liées aux maladies rares, chez l'adulte, avec pose d'implants : Agénésie d'au moins 6 dents permanentes pour l'ensemble de la denture, non compris les dents de sagesse, dont l'une au moins des dents absentes fait partie des dents indiquées dans le tableau suivant :
 
-Laryngoscopie directe en suspension, avec biopsie(s) éventuelle(s), sous anesthésie générale............ | 30 | 30
+17, 16, 14, 13, 11 | 21, 23, 24, 26, 27
 
-Épluchage du larynx sous laryngoscopie directe en suspension, sous anesthésie générale ............ | 50 KC | 30
+47, 46, 44, 43, 42, 41 | 31, 32, 33, 34, 36, 37
 
-Nasofibrolaryngoscopie ............ | 15 |
+Le diagnostic de maladie rare doit être confirmé par un généticien ou un praticien d'un centre de référence ou de compétence des maladies rares.
 
-Supplément pour biopsie(s) éventuelle(s) ............ | 5 |
+Cette prise en charge s'applique lorsque la croissance est terminée.
 
-Panendoscopie des voies aérodigestives supérieures effectuée en salle d'opération, pour le bilan d'une lésion néoplastique, comprenant l'étude du larynx dans ses trois étages, l'étude de la trachée et de l'œsophage jusqu'au cardia et éventuellement l'étude des sinus, avec biopsie(s) éventuelle(s) ............ | 60 | 40
-
-Dilatation laryngée, par séance............ | 10 |
-
-Ouverture d'une collection endo ou périlaryngée par les voies naturelles............ | 20 KC |
-
-Ablation d'un polype du larynx par les voies naturelles ............ | 40 KC |
-
-Extraction d'un corps étranger de l'hypopharynx ou du larynx ............ | 20 KC |
-
-Traitement chirurgical par voie externe des sténoses laryngo-trachéales et des paralysies laryngées............ | 150 KCC | 60
-
-Thyrotomie............ | 80 KCC | 30
-
-Laryngectomie partielle............ | 100 KCC | 40
-
-Laryngectomie totale ou sus-glottique ............ | 180 KCC | 80
-
-Pharyngolaryngectomie avec curage ganglionnaire.. | 250 KCC | 130
-
-Pharyngolaryngectomie avec curage ganglionnaire bilatéral............ | 310 KCC | 165
-
-Injection de produit opaque pour laryngographie ............ | 10 |
+La prise en charge par les organismes sociaux est conditionnée par l'Accord Préalable du Dentiste-Conseil, étant précisé que l'accord préalable pourra être sollicitée par le praticien uniquement pour les patients bénéficiant d'une exonération du ticket modérateur au titre de la maladie ayant entraîné les agénésies dentaires à traiter.

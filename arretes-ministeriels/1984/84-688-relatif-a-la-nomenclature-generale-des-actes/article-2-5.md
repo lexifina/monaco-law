@@ -1,133 +1,91 @@
 # Article 2-5
 
-1. Exérèse d'une lésion expansive
+Les coefficients des actes de chirurgie non individualisés ne se cumulent pas avec les actes individualisés de chirurgie artérielle ou de chirurgie veineuse figurant au présent article.
 
-Les coefficients de cet article comprennent l'exérèse de la lésion et de ses différents prolongements éventuels, quelle que soit leur localisation.
+Distinguer trois catégories de vaisseaux :
 
-a) Lésions expansives sustentorielles :
+- 1. Vaisseaux principaux des membres ;
 
-Lésion de la voûte du crâne ............ | 120 KCC | 50
+- 2. Vaisseaux principaux du cou, de la face et de la fesse ;
 
-Lésion extra-parenchymateuse de la convexité ............ | 200 KCC | 130
+- 3. Vaisseaux principaux abdomino-pelviens.
 
-Lésion intra-parenchymateuse des hémisphères ............ | 200 KCC | 110
+Abord pour ligature, cathétérisme, suture, sympathectomie péri-artérielle, résection non suivie de rétablissement de la continuité : | |
 
-Lésion des ventricules latéraux ............ | 300 KCC | 140
+1. ............ | 30 KCC |
 
-Lésion du troisième ventricule ............ | 300 KCC | 140
+2. ............ | 50 KCC | 30
 
-Lésion de la ligne médiane (commissures et faux).. | 300 KCC | 140
+3. ............ | 80 KCC | 40
 
-b) Lésions expansives des régions sellaire et pinéale : | |
+Rétablissement de la continuité artérielle ou veineuse en cas de suppression définitive du tronc vasculaire principal : | |
 
-Lésion hypophysaire intrasellaire (voie rhinoseptale) ............ | 200 KCC | 110
+1. Vaisseaux principaux des membres (y compris l'endartériectomie) ............ | 150 KCC | 70
 
-Lésion hypophysaire à extension suprasellaire (quelle que soit la voie) ............ | 250 KCC | 130
+3. Ainsi que vaisseaux du cou ............ | 250 KCC | 110
 
-Lésion exclusivement suprasellaire (voie sous-frontale) ............ | 300 KCC | 150
+Traitement chirurgical des anévrismes artériels ou artério-veineux en dehors de la suture, et sans rétablissement de la continuité artérielle : | |
 
-Lésion expansive de la région pinéale ............ | 300 KCC | 150
+1. ............ | 80 KCC | 30
 
-c) Lésions expansives de la base du crâne : | |
+2. ............ | 100 KCC | 40
 
-Lésion de l'étage antérieur............ | 300 KCC | 130
+3. ............ | 150 KCC | 90
 
-Lésion de l'étage moyen et de la petite aile du sphénoïde ............ | 300 KCC | 130
+Traitement chirurgical des embolies ou thromboses aiguës des artères ou des veines profondes : | |
 
-Lésion du clivus et de l'incisure tentorielle ............ | 400 KCC | 150
+1. ............ | 100 KCC | 40
 
-Tumeur postérieure de l'orbite (par voie neuro chirurgicale) ............ | 250 KCC | 110
+3. Ainsi que vaisseaux du cou ............ | 150 KCC | 90
 
-d) Lésions expansives sous-tentorielles : | |
+Actes individualisés de chirurgie artérielle | |
 
-Tumeur des hémisphères cérébelleux............ | 200 KCC | 110
+Mise en place d'un tube aorto-aortique ............ | 250 KCC | 110
 
-Tumeur du vermis cérébelleux et/ou du quatrième ventricule ............ | 250 KCC | 140
+Mise en place d'un tube aorto-aortique avec réimplantation du tronc coeliaque et/ou de l'artère mésentérique supérieure et/ou des artères rénales. | 375 KCC | 165
 
-Tumeur du tronc cérébral ............ | 300 KCC | 140
+Pontage aorto-biiliaque ............ | 375 KCC | 165
 
-Tumeur de l'angle ponto-cérébelleux ............ | 450 KCC | 180
+Pontage aorto-bifémoral ............ | 375 KCC | 165
 
-Tumeur de la tente du cervelet ou du trou occipital. | 300 KCC | 130
+Pontage axillo uni ou bifémoral ............ | 250 KCC | 110
 
-2. Lésions infectieuses et parasitaires
+Pontage croisé inter-fémoral ............ | 250 KCC | 110
 
-Traitement d'un empyème extra-parenchymateux ............ | 100 KCC | 40
+Pontage aorto ou ilio-fémoral ............ | 250 KCC | 110
 
-Ponction d'un abcès intra-parenchymateux............ | 80 KCC |
+Pontage fémoro-poplité avec prothèse ............ | 150 KCC | 70
 
-Exérèse d'un abcès ou d'une parasitose intra-parenchymateux ............ | 200 KCC | 110
+Pontage fémoro-poplité en veine saphène autologue (y compris le prélèvement veineux) ............ | 190 KCC | 85
 
-3. Anévrismes artériels intra-crâniens
+Pontage fémoro-jambier avec prothèse ............ | 150 KCC | 70
 
-Exclusion d'un anévrisme artériel supra-tentoriel par voie neurochirurgicale ............ | 300 KCC | 180
+Pontage fémoro-jambier en veine saphène autologue (y compris le prélèvement veineux) ............ | 190 KCC | 90
 
-Exclusion d'un anévrisme artériel vertébrobasilaire par voie neurochirurgicale ............ | 300 KCC | 180
+Pontage séquentiel fémoro-poplité et sous-poplité composite avec prothèse et veine saphène autologue (y compris le prélèvement veineux) ............ | 190 KCC | 90
 
-Exclusion en un temps de deux (ou plus) anévrismes artériels par voie neurochirurgicale ............ | 350 KCC | 215
+Endartériectomie de la bifurcation carotidienne (carotide primitive, carotide interne et/ou externe) avec ou sans patch. avec ou sans shunt ............ | 300 KCC | 110
 
-Ligature de la carotide interne............ | 50 KCC |
+Les interventions endo-vasculaires effectuées avec un amplificateur de brillance numérisé sont inscrites à la quatrième partie de la présente nomenclature (Nomenclature des actes médicaux de radiologie vasculaire et d'imagerie interventionnelle), titre III (Radiologie interventionnelle), chapitre 1er (Angioplastie) et chapitre II (Actes divers de radiologie vasculaire interventionnelle). | |
 
-4. Anévrismes artério-veineux intra-crâniens
+Actes individualisés de chirurgie veineuse | |
 
-Exérèse des anévrismes artério-veineux méningés ............ | 200 KCC | 110
+Crossectomie et éveinage saphène interne étendu éventuellement associés à une crossectomie et/ou à un éveinage saphène externe ............ | 80 KCC | 30
 
-Exérèse des anévrismes artério-veineux corticaux à pédicule unique ............ | 200 KCC | 110
+Crossectomie saphène interne ............ | 30 KCC |
 
-Exérèse des anévrismes artério-veineux profonds ou corticaux à pédicules multiples ............ | 300 KCC | 180
+Crossectomie saphène externe............ | 30 KCC |
 
-5. Autres lésions vasculaires cérébrales
+Résection de crosse saphène interne pour récidive, y compris les éventuelles phlébectomies complémentaires............ | 79 KCC | 30
 
-Évacuation d'un hématome intra-cérébral sustentoriel ............ | 120 KCC | 90
+Crossectomie et ligature(s) de veine(s) perforante(s) par voie sous aponévrotique (CHIVA Cure conservatrice et hémodynamique de l'insuffisance veineuse en ambulatoire) ............ | 45 KC | 29
 
-Évacuation d'un hématome cérébelleux ............ | 200 KCC | 110
+Ligature(s) isolée(s) de veine(s) perforante(s) par voie sous aponévrotique ............ | 30 KC |
 
-Anastomose vasculaire extra-intra-crânienne ............ | 200 KCC | 110
+Résection isolée d'une veine ou d'un parquet variqueux ............ | 30 KC |
 
-Chirurgie réparatrice d'une artère intra-crânienne ............ | 150 KCC | 60
+Mise en place d'un filtre dans la veine cave inférieure............ | 80 KCC | 40
 
-6. Lésions traumatiques superficielles
+Thrombectomie de la veine cave inférieure ............ | 150 KCC | 90
 
-Excision d'une plaie du cuir chevelu avec esquillectomie ............ | 40 KCC | 30
-
-Traitement d'un scalp simple ............ | 30 KC |
-
-Traitement d'un scalp par lambeau de rotation ............ | 80 KCC | 30
-
-Traitement d'une embarrure fermée de la voûte ............ | 100 KCC | 35
-
-Traitement d'une embarrure ouverte ............ | 120 KCC | 45
-
-Cranioplastie par matériel (prothèse, homo ou auto-greffe) ............ | 100 KCC | 55
-
-7. Lésions traumatiques intra-crâniennes
-
-Évacuation d'un hématome extra-dural............ | 150 KCC | 60
-
-Évacuation d'un hématome sous-dural aigu et/ou traitement d'une contusion cérébrale............ | 120 KCC | 60
-
-Évacuation d'un hématome sous-dural chronique ............ | 80 KCC | 35
-
-Traitement d'une plaie cranio-cérébrale ............ | 150 KCC | 60
-
-Traitement d'une fistule traumatique du liquide céphalo-rachidien ............ | 200 KCC | 110
-
-8. Dérivation du liquide céphalo-rachidien
-
-Pose d'un drainage ventriculaire externe ............ | 40 KCC | 30
-
-Dérivation ventriculo-atriale ou péritonéale, lombo-péritonéale ............ | 120 KCC | 60
-
-Dérivation kysto ou sous duo-péritonéale ............ | 120 KCC | 60
-
-Ablation d'une dérivation extra-crânienne............ | 30 KCC |
-
-Ventriculo-cisternostomie (quelle qu'en soit la technique) ............ | 150 KCC | 60
-
-Dérivation interne (Torkildsen, intubation aqueducale) ............ | 150 KCC | 80
-
-9. Malformations cranio-encéphaliques
-
-Traitement des méningo-encéphalocèles ............ | 100 KCC | 40
-
-Traitement des craniosténoses ............ | 200 KCC | 110
+Pose isolée de clip sur la veine cave inférieure ............ | 80 KCC | 40

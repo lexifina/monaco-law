@@ -1,7 +1,9 @@
 # Article 1er-38
 
-KC | K | Z | ARE |
+Un site de mesure, un radiopharmaceutique quel que soit le nombre de mesures (la soustraction du bruit de fond est comprise dans la mesure) ............ | 30
 
-Exploration de la conduction intracardiaque comprenant l'enregistrement du potentiel hisien, l'exploration de la conduction auriculo-ventriculaire et de l'automatisme sinusal ............ | 90 | 14,5 | |
+Plusieurs sites de mesures au-delà du premier site, même radiopharmaceutique, une série de mesures au cours du temps :
 
-Exploration des tachycardies comportant le déclenchement et/ou l'arrêt des crises, la détermination de leur nature (auriculaire ou ventriculaire ou jonctionnelle) et de leur point d'origine (voie de conduction anormale, zone arythmogène) ............ | 120 | 25 | |
+Par site de mesure supplémentaire ............ | 10
+
+Avec un plafond de............ | 100

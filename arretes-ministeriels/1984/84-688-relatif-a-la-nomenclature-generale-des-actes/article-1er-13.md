@@ -1,13 +1,61 @@
 # Article 1er-13
 
-1. Les assurés n'ont droit qu'à la prestation d'appareils fonctionnels et thérapeutiques ou nécessaires à l'exercice d'une profession.
+Lorsqu'une ou plusieurs extractions dentaires sont effectuées sous anesthésie générale, une demande d'accord préalable est nécessaire.
 
-2. L'accord préalable de la caisse est nécessaire.
+L'anesthésie locale ou loco-régionale pour les actes de cette section ne donne pas lieu à cotation.
 
-3. En ce qui concerne le traitement prothétique des arcades dentaires, les coefficients prévus s'appliquent aux techniques actuelles de réalisation (empreintes, montage, dents et matériaux) permettant un appareillage conforme aux données acquises de la science.
+Extraction :
 
-4. Il n'est pas prévu de limitation pour la durée d'usage des prothèses en raison des modifications éventuelles de la morphologie de la bouche et de l'usure des appareils ou des dents ; le renouvellement des prothèses est soumis à l'avis du contrôle médical auquel le ou les appareils à remplacer doivent être présentés, sauf cas de force majeure.
+D'une dent permanente ............ | 10 KC |
 
-5. La prothèse demandée doit remplacer toutes les dents absentes sur une même arcade, sauf indications particulières.
+De chacune des suivantes au cours de la même séance ............ | 5 KC |
 
-6. Pour l'attribution d'un appareil de prothèse dentaire adjointe, cinq couples du groupe prémolaires et molaires en antagonisme physiologique dans la position d'occlusion normale doivent exister ou être rétablis par la prothèse de remplacement demandée (les dents de sagesse antagonistes comptant pour un demi couple).
+Extraction : | |
+
+D'une dent lactéale, quelle que soit la technique............ | 8 KC |
+
+De chacune des suivantes au cours de la même séance ............ | 4 KC |
+
+Extraction d'une dent par alvéolectomie............ | 10 KC |
+
+Lorsque les extractions sont effectuées sans anesthésie générale, les cotations à retenir concernant cette anesthésie sont pour : | |
+
+Une à douze extractions............ | 25 |
+
+Treize et au-dessus............ | 30 |
+
+Pour les actes qui suivent, une radiographie pré-opératoire est obligatoire : | |
+
+L'anesthésie générale peut être effectuée sans demande d'accord préalable, lorsque au minimum trois dents de sagesse incluses, enclavées ou à l'état de germe sont extraites au cours d'une même séance : | |
+
+Extraction des dents de sagesse incluses, enclavées ou à l'état de germe : | |
+
+La première ............ | 40 KC |
+
+Chacune des suivantes au cours de la même séance. | 20 KC |
+
+Lorsque les extractions de dents de sagesse incluses, enclavées ou à l'état de germe, sont effectuées sous anesthésie générale, les cotations à retenir concernant cette anesthésie sont : | |
+
+Pour une dent ............ | 25 |
+
+Pour deux dents ou plus ............ | 40 |
+
+Germectomie pour une autre dent que la dent de sagesse............ | 20 KC |
+
+Extraction d'une dent incluse ou enclavée............ | 40 KC |
+
+Extraction d'une canine incluse............ | 50 KC | 30
+
+Extraction d'une odontoïde ou d'une dent surnuméraire incluse ou enclavée ............ | 40 KC |
+
+Extraction d'une dent en désinclusion non enclavée, dont la couronne est sous-muqueuse ............ | 20 KC |
+
+Extraction d'une dent en désinclusion dont la couronne est sous-muqueuse en position palatine ou linguale............ | 50 KC | 30
+
+Extraction d'une dent ectopique et incluse (coroné, gonion, branche montante, bord basilaire de la branche et du menton, sinus)............ | 80 KC | 30
+
+Extraction chirurgicale d'une dent permanente incluse, traitement radiculaire éventuel, réimplantation, contention : | |
+
+D'une dent ............ | 100 KC/AP | 30
+
+De deux dents ............ | 150 KC/AP | 40

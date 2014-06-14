@@ -1,39 +1,23 @@
 # Article 4-14
 
-. Soins portant sur l'appareil respiratoire. |
+Rééducation des atteintes périphériques radiculaires ou tronculaires :
 
-Séance d'aérosols à visée prophylactique ............ | 5
+- atteintes localisées à un membre ou à la face............ | 8
 
-. Injections : |
+- atteintes intéressant plusieurs membres............ | 10
 
-Injection intramusculaire ou sous-cutanée ............ | 1,5
+Rééducation de l'hémiplégie ............ | 9
 
-Injection intraveineuse............ | 2,5
+Rééducation de la paraplégie et de la tétraplégie ............ | 11
 
-Injection intraveineuse d'un produit de chimiothérapie anticancéreuse............ | 7
+Rééducation des affections neurologiques stables ou évolutives pouvant regrouper des déficiences diverses (commande musculaire, tonus, sensibilité, équilibre, coordination...) en dehors de l'hémiplégie et de la paraplégie :
 
-. Perfusions, surveillance et planification des soins. |
+Localisation des déficiences à un membre et sa racine | 8
 
-Pour les chimiothérapies anticancéreuses, l'infirmier doit indiquer le nom de l'établissement hospitalier dans lequel il a suivi la formation spécifique.
+Localisation des déficiences à 2 membres ou plus, ou d'un membre et à tout ou partie du tronc et de la face | 10
 
-L'infirmier doit communiquer à l'organisme d'assurance maladie le protocole thérapeutique rédigé par le médecin prescripteur.
+Les cotations afférentes aux deux actes ci-dessus ne s'appliquent pas à la rééducation de la déambulation chez les personnes âgées.
 
-L'infirmier doit vérifier que le protocole comporte :
+Rééducation des malades atteints de myopathie | 11
 
-- 1° Les produits et les doses prescrites ainsi que leur mode d'administration ;
-
-- 2° Le nombre de cure(s) et séance(s) d'entretien de cathéter prévu(es) ;
-
-- 3° Les modalités de mise en œuvre de la thérapeutique, y compris précautions et surveillances spécifiques.
-
-Forfait pour séance de perfusion intraveineuse courte, d'une durée inférieure ou égale à une heure, sous surveillance continue............ | 10 AP
-
-Supplément forfaitaire pour surveillance continue d'une perfusion intraveineuse au-delà de la première heure, par heure (avec un maximum de cinq heures) ............ | 6
-
-Forfait pour séance de perfusion intraveineuse d'une durée supérieure à une heure, y compris le remplissage et la pose de l'infuseur, pompe portable ou pousse-seringue (comportant trois contrôles au maximum)............ | 15 AP
-
-Forfait pour l'organisation de la surveillance d'une perfusion, de la planification des soins, y compris la coordination des services de suppléance et le lien avec les services sociaux, à l'exclusion du jour de la pose et de celui du retrait, par jour ............ | 4
-
-Forfait pour arrêt et retrait du dispositif d'une perfusion intraveineuse d'une durée supérieure à vingt-quatre heures, y compris l'héparinisation et le pansement ............ | 5
-
-Une feuille de surveillance détaillée permettant le suivi du malade doit être impérativement tenue au domicile du malade.
+Rééducation des malades atteints d'encéphalopathie infantile | 11

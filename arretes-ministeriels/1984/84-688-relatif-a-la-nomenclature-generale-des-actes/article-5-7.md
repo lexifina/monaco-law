@@ -1,31 +1,21 @@
 # Article 5-7
 
-Mise en place de la circulation extracorporelle avec canulations, en supplément de l'acte thérapeutique ............ | 150 KCC
+Désignation de l'acte | Coefficient | Lettre clé
 
-Intervention portant sur un seul orifice, une seule cavité ou une seule artère coronaire ............ | 200 KCC
+Pose d'une prothèse amovible supra-implantaire à plaque base résine, comportant moins de 9 dents | 50 | SCP ou SPM
 
-Pour une deuxième lésion, en supplément ............ | 100 KCC
+Pose d'une prothèse amovible supra-implantaire à plaque base résine, comportant de 9 à 13 dents | 70 | SCP ou SPM
 
-Pour une troisième lésion, en supplément (par dérogation aux dispositions générales, articles 11 B - 1) ............ | 100 KCC
+Pose d'une prothèse amovible supra-implantaire complète unimaxillaire à plaque base résine | 85 | SCP ou SPM
 
-Supplément pour renforcement de l'équipe chirurgicale par un second chirurgien ............ | 150 KCC
+Pose d'une prothèse amovible supra-implantaire complète bimaxillaire à plaque base résine | 170 | SCP ou SPM
 
-Actes d'anesthésie-réanimation de chirurgie cardiaque : |
+Pose d'une prothèse amovible supra-implantaire à châssis métallique, comportant moins de 9 dents | 110 | SCP ou SPM
 
-Anesthésie-réanimation comprenant la visite préopératoire, l'ensemble des soins et des actes pré et per-opératoires, la surveillance électrocardioscopique, l'électroencéphalogramme, la mise en place éventuelle d'une sonde de Swan-Ganz, la mesure des pressions intracardiaques et/ou intravasculaires, per-opératoire et la surveillance de la post-réanimation à partir de J 4, pour l'équipe ............ | 250 KC
+Pose d'une prothèse amovible supra-implantaire à châssis métallique, comportant 9 à 13 dents | 130 | SCP ou SPM
 
-Cet acte n'est pas cumulable avec l'électroencéphalogramme prévu pendant la durée d'une intervention de chirurgie endo-thoracique, au titre III, chapitre I, article 1er. |
+Pose d'une prothèse amovible supra-implantaire complète unimaxillaire à châssis métallique | 145 | SCP ou SPM
 
-Réanimation, comprenant tous les actes de surveillance et de réanimation, notamment la surveillance continue des fonctions vitales, la mesure des gaz du sang et les tracés d'électrocardiogramme nécessités par l'état du malade : |
+Pose d'une prothèse amovible supra-implantaire complète bimaxillaire à châssis métallique | 290 | SCP ou SPM
 
-- du jour de l'intervention J 0 et J 3 inclus, pour l'équipe ............ | 250
-
-- à compter de J 4, pour un patient présentant une ou plusieurs défaillances vitales prolongées, pour l'équipe avec un maximum de dix jours, par jour. 50 |
-
-Les actes non couverts par les forfaits ci-dessus, nécessités par l'état de santé du patient et effectués par des médecins n'appartenant pas à l'équipe d'anesthésie-réanimation, peuvent donner lieu à cotation dans les conditions prévues par l'article 11-B des dispositions générales. |
-
-Surveillance de la circulation extracorporelle, sans hémofiltration ............ | 150 KC
-
-Surveillance de la circulation extracorporelle, avec hémofiltration ............ | 180 KC
-
-La cotation de la surveillance de la circulation extracorporelle est forfaitaire quel que soit le nombre de médecins intervenants : elle comprend l'examen préalable à la circulation extracorporelle, la surveillance et la conduite de celle-ci, la protection myocardique, l'hémodilution et la récupération per-circulation extracorporelle, à l'exclusion de la récupération per-opératoire, filtration et réinjection avec lavage du sang épanché, qui est cotée dans les conditions prévues par la nomenclature. |
+Changement de dispositif d'attachement d'une prothèse dentaire amovible supra-implantaire | 15 | SCP ou SPM

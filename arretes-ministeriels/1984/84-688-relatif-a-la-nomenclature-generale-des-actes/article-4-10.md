@@ -1,21 +1,27 @@
 # Article 4-10
 
-Ponction du péricarde............ | 15 |
+Désignation de l'acte | Coefficient | Lettre clé
 
-Suture d'une ou plusieurs plaies du cœur ou du péricarde ............ | 200 KCC | 100
+Pose d'implant préprothétique intraosseux intrabuccal- le premier implant | 202 | DC ou KC
 
-Péricardectomie ............ | 250 KCC | 110
+- chacun des suivants avec un maximum de 10 implants | 174 | DC ou KC
 
-Mise en place d'un stimulateur électrosystolique avec électrode épicardique ............ | 150 KCC | 60
+Dégagement et activation d'implant préprothétique intraosseux intrabuccal- le premier implant | 42 | DC ou KC
 
-Changement de boîtier ............ | 50 KCC |
+- chacun des suivants avec un maximum de 10 implants | 32 | DC ou KC
 
-Toute intervention portant sur un appareil valvulaire ............ | 200 KCC | 110
+Pose de moyen de liaison sur implant pré prothétique intraosseux intrabuccal- le premier moyen de liaison unitaire sur implant | 77 | DC ou KC
 
-Toute intervention portant sur le myocarde, ouvrant ou non une ou plusieurs cavités du cœur ............ | 250 KCC | 130
+- chacun des suivants jusqu'au 10ème moyen de liaison unitaire sur implant | 71 | DC ou KC
 
-Opération de revascularisation du myocarde par tunellisation (type Vineberg) : | |
+Pose de barre de conjonction entre 2 implants intrabuccaux | 46 | DC ou KC
 
-Avec une artère ............ | 250 KCC | 110
+Pose de barre de conjonction entre 3 implants intrabuccaux ou plus | 69 | DC ou KC
 
-Avec deux artères ............ | 300 KCC | 130
+Révision des piliers implanto portés d'une prothèse dentaire | 9 |
+
+Ablation d'un implant pré prothétique intraosseux intrabuccal avec résection osseuse- le premier implant | 34 | DC ou KC
+
+- chacun des suivants | 7 | DC ou KC
+
+Le recours à une anesthésie générale peut être nécessaire ; dans ce cas le code des actes d'anesthésie figure dans la Classification Commune des Actes Médicaux.

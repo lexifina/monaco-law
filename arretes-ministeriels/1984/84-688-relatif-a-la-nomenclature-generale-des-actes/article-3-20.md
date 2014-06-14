@@ -1,17 +1,19 @@
 # Article 3-20
 
-Préparation, remplissage, programmation de matériel pour perfusion à domicile, infuseur, pompe portable, pousse-seringue ............ | 3
+Pansements lourds et complexes nécessitant des conditions d'aseptie rigoureuse :
 
-Branchement de la perfusion et mise en route du dispositif ............ | 4
+Pansement de brûlure étendue ou de plaie chimique ou thermique étendue, sur une surface supérieure à 5 % de la surface corporelle ............ | 4
 
-Changement de flacon(s) ............ | 2
+Pansement d'ulcère étendu ou de greffe cutanée, sur une surface supérieure à 60 cm²............ | 4
 
-Arrêt et retrait du dispositif, y compris l'héparinisation et le pansement ............ | 3
+Pansement d'amputation nécessitant détersion, épluchage et régularisation ............ | 4
 
-Organisation de la surveillance de la perfusion (ne peuvent être cotés, à l'occasion de cet acte, des frais de déplacement ou des majorations de nuit ou de dimanche) : |
+Pansement de fistule digestive............ | 4
 
-- de moins de huit heures............ | 2
+Pansement pour pertes de substances traumatique ou néoplasique, avec lésions profondes, sous aponévrotiques, musculaires, tendineuses ou osseuses............ | 4
 
-- de plus de huit heures............ | 4
+Pansement chirurgical nécessitant un méchage ou une irrigation............ | 4
 
-Les cotations des différents stades d'une perfusion se cumulent à taux plein par dérogation à l'article 11 B des Dispositions générales.
+Pansement d'escarre profonde et étendue atteignant les muscles ou les tendons............ | 4
+
+Pansement chirurgical avec matériel d'ostéosynthèse extériorisé............ | 4

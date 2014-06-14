@@ -1,7 +1,7 @@
 # Article 4-15
 
-- 1 - Pour tout contrôle radiologique effectué sous appareil plâtré ou sous résine, la cotation est majorée de 20 %.
+Pose de sonde gastrique............ | 3
 
-- 2 - La cotation est majorée de 40 % pour un examen radiographique effectué chez l'enfant de moins de cinq ans.
+Alimentation entérale par gavage ou en déclive ou par nutri-pompe, y compris la surveillance, par séance ............ | 3
 
-- 3 - Sauf exception précisée dans la nomenclature, la cotation de toute radiographie comparative est minorée de 60 %.
+- Alimentation entérale par voie jéjunale avec sondage de la stomie, y compris le pansement et la surveillance, par séance............ | 4

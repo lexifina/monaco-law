@@ -1,11 +1,23 @@
 # Article 6-7
 
-Irrigation colique dans les suites immédiates d'une stomie définitive, incluant le pansement et la surveillance de l'évacuation, avec un maximum de vingt séances, par séance............ | 4
+Injection vaginale............ | 1,25
 
-Dialyse péritonéale avec un maximum de quatre séances par jour, par séance ............ | 4
+Soins gynécologiques au décours immédiat d'un traitement par curiethérapie............ | 1,5
 
-Dialyse péritonéale par cycleur : |
+Cathétérisme urétral chez la femme ............ | 3
 
-- branchement ou débranchement, par séance............ | 4
+Cathétérisme urétral chez l'homme............ | 4
 
-- organisation de la surveillance, par période de douze heures ............ | 4
+Changement de sonde urinaire à demeure chez la femme ............ | 3
+
+Changement de sonde urinaire à demeure chez l'homme ............ | 4
+
+Éducation à l'auto-sondage comprenant le sondage éventuel, avec un maximum de dix séances ............ | 3,5
+
+Réadaptation de vessie neurologique comprenant le sondage éventuel............ | 4,5
+
+Les deux cotations précédentes ne sont pas cumulables avec celles relatives au cathétérisme urétral ou au changement de sonde urinaire. |
+
+Instillation et/ou lavage vésical (sonde en place)............ | 1,25
+
+Pose isolée d'un étui pénien, une fois par vingt-quatre heures ............ | 1

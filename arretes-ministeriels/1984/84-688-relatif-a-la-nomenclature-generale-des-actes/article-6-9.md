@@ -1,9 +1,5 @@
 # Article 6-9
 
-Myélographie ............ | 80
+Squelette ou hémisquelette : bilan comprenant au minimum l'étude du crâne, du rachis entier, du bassin, d'un membre supérieur et d'un membre inférieur, quel que soit le nombre d'incidences............ | 120
 
-Saccoradiculographie, y compris l'éventuel basculage............ | 80
-
-Ces deux cotations ne sont pas cumulables entre elles. |
-
-Discographie (hors nucléolyse), quel que soit le nombre de disques explorés............ | 80
+La majoration de 40 % prévue au 2 de l'article 4 des dispositions générales ne s'applique pas à cet examen.

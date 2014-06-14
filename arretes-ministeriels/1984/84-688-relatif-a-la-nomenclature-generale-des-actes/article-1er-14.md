@@ -1,5 +1,13 @@
 # Article 1er-14
 
-Traitement des agénésies dentaires multiples liées aux maladies rares, chez l'enfant : oligodontie mandibulaire (agénésie d'au moins 6 dents permanentes à l'arcade mandibulaire, non compris les dents de sagesse) avec pose de 2 implants (voire 4 maximum) uniquement dans la région antérieure mandibulaire, au-delà de 6 ans et jusqu'à la fin de la croissance, après échec ou intolérance de la prothèse conventionnelle.
+1. Les assurés n'ont droit qu'à la prestation d'appareils fonctionnels et thérapeutiques ou nécessaires à l'exercice d'une profession.
 
-La prise en charge par les organismes sociaux est conditionnée par l'Accord Préalable du Dentiste-Conseil, étant précisé que l'accord préalable pourra être sollicitée par le praticien uniquement pour les patients bénéficiant d'une exonération du ticket modérateur au titre de la maladie ayant entraîné les agénésies dentaires à traiter.
+2. L'accord préalable de la caisse est nécessaire.
+
+3. En ce qui concerne le traitement prothétique des arcades dentaires, les coefficients prévus s'appliquent aux techniques actuelles de réalisation (empreintes, montage, dents et matériaux) permettant un appareillage conforme aux données acquises de la science.
+
+4. Il n'est pas prévu de limitation pour la durée d'usage des prothèses en raison des modifications éventuelles de la morphologie de la bouche et de l'usure des appareils ou des dents ; le renouvellement des prothèses est soumis à l'avis du contrôle médical auquel le ou les appareils à remplacer doivent être présentés, sauf cas de force majeure.
+
+5. La prothèse demandée doit remplacer toutes les dents absentes sur une même arcade, sauf indications particulières.
+
+6. Pour l'attribution d'un appareil de prothèse dentaire adjointe, cinq couples du groupe prémolaires et molaires en antagonisme physiologique dans la position d'occlusion normale doivent exister ou être rétablis par la prothèse de remplacement demandée (les dents de sagesse antagonistes comptant pour un demi couple).

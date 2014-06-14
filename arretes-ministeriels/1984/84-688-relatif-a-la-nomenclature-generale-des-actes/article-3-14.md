@@ -1,41 +1,21 @@
 # Article 3-14
 
-Création, insufflation ou exsufflation de pneumothorax ............ | 10
+Désignation de l'acte | Coefficient | Lettre clé
 
-Ponction de la plèvre (à but diagnostique ou thérapeutique) ............ | 4 |
+Greffe épithélio-conjonctive ou conjonctive sur la gencive sur un secteur de 1 à 3 dents | 38 | DC ou KC
 
-Pleuroscopie (à but diagnostique ou thérapeutique). | 40 |
+Greffe épithélio-conjonctive ou conjonctive sur la gencive sur un sextant | 45 | DC ou KC
 
-Symphyse provoquée (y compris la pleuroscopie et suites opératoires) ............ | 40 KC |
+Ostéoplastie additive de l'arcade alvéolaire sur un secteur de 1 à 3 dents | 41 | DC ou KC
 
-Ponction évacuatrice de la plèvre (avec ou sans lavage) ............ | 12 |
+Ostéoplastie additive de l'arcade alvéolaire sur un secteur de 4 à 6 dents | 129 | DC ou KC
 
-Ponction biopsie de la plèvre avec évacuation pleurale ............ | 15 |
+Pose d'une plaque base résine pour guide chirurgical préimplantaire dentaire pour une arcade | 49 | DC ou KC
 
-Aspiration ou drainage endo-cavitaire ............ | 20 |
+Ostéoplastie additive de l'arcade alvéolaire sur un secteur de 7 dents ou plus | 143 | DC ou KC
 
-Pleurotomie simple ............ | 20 KC |
+Plastie muco-gingivale par lambeau déplacé latéralement, coronairement ou apicalement | 36 | DC ou KC
 
-Pleurotomie avec résection costale ............ | 30 KCC |
+Comblement préimplantaire sousmuqueux du sinus maxillaire | 115 | DC ou KC
 
-Pneumotomie, spéléotomie, en un ou plusieurs temps ............ | 100 KCC | 50
-
-Thoracotomie ............ | 100 KCC | 50
-
-Thorocolaparotomie ............ | 120 KCC | 60
-
-Traitement par thoracotomie des lésions pariétales et pulmonaires dans les traumatismes graves du thorax ............ | 150 KCC | 70
-
-Décortication pleurale ............ | 150 KCC | 70
-
-Ablation d'un segment ou d'un poumon ............ | 150 KCC | 70
-
-Ablation d'un ou plusieurs lobes et de plusieurs segments dans les lobes différents ............ | 180 KCC | 70
-
-Traitement en un temps par une seule voie d'abord de lésions dans les deux poumons ............ | 200 KCC | 70
-
-Traitement par exérèse simultanée de lésions septiques pulmonaires et pleurales avec décortication. | 250 KCC | 90
-
-Pneumonectomie élargie pour cancer avec curage ganglionnaire médiastinal ............ | 250 KCC | 90
-
-Lobectomie élargie pour cancer avec curage ganglionnaire médiastinal ............ | 250 KCC | 90
+Le recours à l'anesthésie générale peut être nécessaire ; dans ce cas, le code des actes d'anesthésie figure dans la Classification commune des actes médicaux.

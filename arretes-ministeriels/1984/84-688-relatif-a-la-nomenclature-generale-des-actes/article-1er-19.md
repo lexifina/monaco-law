@@ -1,23 +1,61 @@
 # Article 1er-19
 
-Électrocardiogramme d'au moins douze dérivations. | 6,5
+Corporectomie vertébrale avec reconstruction............ | 250 KCC | 110
 
-Pour un patient non hospitalisé cet acte est cumulable avec la consultation (C ou Cs) ou la visite (V ou Vs), à l'exclusion de toute cotation d'acte supplémentaire, sauf celle prévue à l'article 11, A, a, des Dispositions générales. |
+Exérèse d'une lésion expansive épidurale (plus ou moins vertébrale) ............ | 150 KCC | 80
 
-Pour un patient hospitalisé cet acte est cumulable, dans les mêmes conditions que ci-dessus, avec un CX 0,80 ou un Cs X 0.80. |
+Exérèse d'une lésion expansive intra-durale, extra-médullaire ............ | 180 KCC | 80
 
-Supplément pour examen pratiqué au domicile du malade (en dehors de tout établissement de soins). | 5
+Exérèse d'une lésion intra-médullaire (inférieure ou égale à quatre métamères) ............ | 300 KCC | 130
 
-Électrocardiogramme et mesure des pressions intra-cardiaques ou intravasculaires pratiqués au cours d'une intervention............ | 50
+Exérèse d'une lésion intra-médullaire (supérieure à quatre métamères) ............ | 450 KCC | 150
 
-Électrocardiogramme peropératoire en dehors de la chirurgie cardiaque ............ | 30
+Ponction d'un kyste intra-médullaire ............ | 150 KCC | 50
 
-Ces deux derniers actes ne sont cotables que s'ils sont pratiqués par un praticien autre que le chirurgien ou l'anesthésiste. |
+Exérèse d'une lésion expansive géante de la queue de cheval ............ | 400 KCC | 130
 
-Électrocardiogramme continu de longue durée (HOLTER) d'une durée minimum de 24 heures avec établissement d'un compte rendu détaillé............ | 40
+Exérèse d'une lésion expansive en sablier ............ | 250 KCC | 110
 
-Électrocardiogramme avec épreuve d'effort dans une salle disposant des moyens nécessaires à la réanimation(1) ............ | 40
+Traitement d'une malformation artérioveineuse médullaire ............ | 400 KCC | 130
 
-Réadaptation à l'effort des patients atteints de pathologies cardiaques dans une salle disposant des moyens nécessaires à la réanimation avec un maximum de vingt séances, sur accord préalable: |
+Évacuation d'un hématome intra-rachidien ............ | 150 KCC | 60
 
-La séance ............ | 15
+Mise en place d'une traction cervicale (étrier, halo). | 50 KC |
+
+Réduction non sanglante d'une luxation vertébrale.. | 60 KC |
+
+Ostéosynthèse vertébrale par plaques, tiges ou crochets ............ | 150 KCC | 60
+
+Traitement d'une cavité syringomyélique (ponction, drainage) ............ | 150 KCC | 60
+
+Traitement d'une malformation de la charnière crânio-cervicale (voie postéricure) ............ | 200 KCC | 90
+
+Traitement d'une malformation de la charnière crânio-cervicale (voie transorale) ............ | 300 KCC | 130
+
+Traitement d'une myélo-méningocèle (spina bifida) | 150 KCC | 90
+
+Traitement des fistules sacrococcygiennes ............ | 60 KCC |
+
+Hernie discale lombaire (traitement chirurgical)............ | 120 KCC | 60
+
+Hernie discale lombaire (chimionucléolyse percutanée)............ | 40 KC |
+
+Hernie discale dorsale (voie postérieure ou postéro-latérale) ............ | 150 KCC | 60
+
+Avec greffe en supplément y compris le prélèvement du greffon ............ | 50 KCC |
+
+Hernie discale dorsale (voie antérieure ou antéro-latérale) ............ | 200 KCC | 90
+
+Avec greffe, en supplément y compris le prélèvement du greffon............ | 50 KCC |
+
+Hernie discale cervicale (molle ou cervicarthrosique) ............ | 150 KCC | 60
+
+Avec greffe, en supplément y compris le prélèvement du greffon............ | 50 KCC |
+
+Laminectomie pour sténose du canal cervical portant sur au moins trois niveaux (avec ou sans hernie) ............ | 150 KCC | 70
+
+Supplément pour pose d'un greffon osseux et/ou ostéosynthèse (y compris le prélèvement du greffon) ............ | 50 KCC |
+
+Laminectomie pour sténose du canal lombaire portant sur au moins deux niveaux (avec ou sans hernie) ............ | 150 KCC | 70
+
+Supplément pour pose d'un greffon osseux et/ou ostéosynthèse (y compris le prélèvement du greffon) ............ | 50 KCC |

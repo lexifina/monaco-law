@@ -1,19 +1,33 @@
 # Article 2-13
 
-1. Couronne dentaire ajustée ou coulée, entièrement métallique ............ | D50
+Trépanation du sinus maxillaire, par voie vestibulaire, pour recherche d'une racine dentaire ............ | 40 KC |
 
-Couronne dentaire unitaire à infrastructure céramique quand la dent ne peut être reconstituée de façon durable par une obturation ............ | D50
+Dégagement chirurgical de la couronne d'une dent permanente incluse ............ | 30 KC |
 
-L'accord préalable de la caisse ne peut être donné que si la dent ne peut être reconstituée de façon durable par une obturation, en l'absence d'affection apicale, s'il existe un antagonisme valable, et sur présentation d'un cliché radiographique après traitement.
+Régularisation d'une crête alvéolaire avec suture gingivale : | |
 
-Sont en tout état de cause exclues du remboursement les couronnes préfabriquées et les couronnes posées sur les dents temporaires.
+Localisée, et dans une autre séance que celle de l'extraction ............ | 5 KC |
 
-2. Conception, adaptation et pose d'une infrastructure coronoradiculaire métallique coulée à ancrage radiculaire (inlay-core) : | D27
+Étendue à la crête d'un hémimaxillaire ou de canine à canine ............ | 15 KC |
 
-3. Conception, adaptation et pose d'une infrastructure coronoradiculaire métallique coulée à ancrage radiculaire avec clavette (inlay-core avec clavette) : | D35
+Étendue à la totalité de la crête ............ | 30 KC |
 
-4. Dent à tenon ne faisant pas intervenir une technique de coulée : | D35
+Curetage péri-apical avec ou sans résection apicale (radiographie obligatoire, traitement et obturation du canal non compris) ............ | 15 KC |
 
-L'accord préalable de la caisse ne peut être donné que si la dent ne peut être reconstituée de façon durable par une obturation, s'il y a eu traitement et obturation radiculaire de la dent, en l'absence d'affection apicale, si la proposition intéresse une dent du groupe incisivo-canin ou du groupe pré-molaire, s'il existe un antagonisme valable, et sur présentation d'un cliché radiographique après traitement.
+Exérèse chirurgicale d'un kyste (radiographie obligatoire) : | |
 
-Dépose des prothèses conjointes métalliques pour traitement radiothérapique des tumeurs faciales, obturation provisoire comprise, par élément pilier' : | D18
+Kyste de petit volume par voie alvéolaire élargie............ | 15 KC |
+
+Kyste étendu aux apex de deux dents et nécessitant une trépanation osseuse ............ | 30 KC |
+
+Kyste étendu à un segment important du maxillaire. | 50 KC | 30
+
+Dans toutes les interventions sur kystes, la résection apicale et les extractions sont comprises, mais non les traitements des canaux. | |
+
+Pour la cure d'un kyste par marsupialisation, les coefficients sont de 50 % des précédents. | |
+
+Gingivectomie : | |
+
+Gingivectomie étendue à un sextant : (de canine à canine, de prémolaire à dent de sagesse)............ | 20 AP | KC
+
+Traitement d'une hémorragie post-opératoire dans une séance autre que celle de l'intervention ............ | 10 |

@@ -1,19 +1,21 @@
 # Article 1er-10
 
-Traitement des fractures des procès alvéolaires avec conservation des dents mobiles et déplacées -traitement radiculaire non compris............ | 50 KC |
+Réfection partielle d'une lèvre détruite par tumeur ou traumatisme............ | 80 KCC | 30
 
-Traitement orthopédique d'une fracture complète sans déplacement (appareillage compris)............ | 60 KC |
+Réfection totale d'une lèvre détruite par tumeur ou traumatisme, en un ou plusieurs temps ............ | 120 KCC |
 
-Traitement orthopédique d'une fracture complète avec déplacement (appareillage compris) ............ | 100 KC | 40
+Premier temps ............ | 40 |
 
-Traitement d'une disjonction crânio-faciale (appareillage compris) : | |
+Les autres ............ | 25 |
 
-Sans déplacement............ | 80 KCC | 30
+Traitement chirurgical de : | |
 
-Avec déplacement ............ | 120 KCC | 50
+Bec de lièvre unilatéral simple ............ | 60 KCC | 30
 
-Traitement d'une fracture complète et simultanée des deux maxillaires (appareillage compris) ............ | 150 KCC | 80
+Bec de lièvre total sans division vélopalatine ............ | 80 KCC | 40
 
-Traitement sanglant complet par ostéosynthèse des fractures des maxillaires, de l'os malaire ou du zygoma, quelle que soit leur forme anatomique (contention comprise)............ | 100 KCC | 40
+Division vélopalatine ............ | 100 KCC | 40
 
-Traitement chirurgical d'une pseudarthrose (prélèvement des greffons compris), voir : traitement sanglant complet d'une fracture d'un maxillaire. avec supplément de 50 %. | |
+Bec de lièvre avec division vélopalatine ............ | 120 KCC | 50
+
+Retouche de bec-de-lièvre ou de division vélopalatine, six mois au moins après l'opération principale ............ | 30 KCC |

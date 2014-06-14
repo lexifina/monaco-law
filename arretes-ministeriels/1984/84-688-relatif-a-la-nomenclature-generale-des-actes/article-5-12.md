@@ -1,21 +1,23 @@
 # Article 5-12
 
-Mammographie bilatérale d'au moins deux incidences effectuée dans le cadre du dépistage organisé du cancer du sein............ | 41
+La formalité de l'accord préalable est supprimée.
 
-Mammographie unilatérale effectuée en dehors du cadre du dépistage organisé du cancer du sein, comportant au moins deux incidences et incluant, le cas échéant, l'incidence axillaire et les agrandissements............ | 23
+Le protocole doit comporter :
 
-Mammographie bilatérale effectuée en dehors du cadre du dépistage organisé du cancer du sein, comportant au moins deux incidences et incluant, le cas échéant, l'incidence axillaire et les agrandissements............ | 41
+- 1° Le nom des différents produits injectés.
 
-Mammographie et repérage de microcalcifications avec mise en place d'un repère et contrôle immédiat ............ | 62
+- 2° Leur mode, durée et horaires d'administration.
 
-Galactographie ............ | 23
+- 3° Les nombres, durées et horaires des séances par vingt-quatre heures.
 
-Contrôle radiologique d'une pièce d'exérèse mammaire, comprenant un repère ............ | 14
+- 4° Le nombre de jours de traitement pour la cure.
 
-Hystéro-salpingographie incluant l'abdomen sans préparation ............ | 55
+- 5° Les éventuels gestes associés (prélèvements intraveineux, héparinisation).
 
-Radiopelvimétrie............ | 35
+Séances de perfusion intraveineuse d'antibiotique quelle que soit la voie d'abord, sous surveillance continue, chez un patient atteint de mucoviscidose, avec un maximum de trois séances par vingt-quatre heures, la séance............ | 15
 
-Étude du contenu utérin............ | 16
+Cette cotation est globale, elle inclut l'ensemble des gestes nécessaires à la réalisation de l'acte et à la surveillance du patient, ainsi que les autres actes infirmiers éventuels liés au traitement de la mucoviscidose.
 
-Génitographie externe, colpocystographie ............ | 35
+Une feuille de surveillance détaillée permettant le suivi du malade doit être impérativement tenue au domicile du malade.
+
+En l'absence de surveillance continue, les cotations habituelles des perfusions s'appliquent en fonction de la voie d'abord.
