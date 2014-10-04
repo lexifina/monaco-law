@@ -1,6 +1,6 @@
 # Article 1er-34
 
-Protocole de traitement. - La mise en œuvre de l'irradiation de haute énergie au-delà de 0,5 MeV impose l'établissement d'un protocole de traitement comprenant :
+La mise en œuvre de l'irradiation de haute énergie au-delà de 0,5 MeV impose l'établissement d'un protocole de traitement comprenant :
 
 - le résumé clinique ;
 

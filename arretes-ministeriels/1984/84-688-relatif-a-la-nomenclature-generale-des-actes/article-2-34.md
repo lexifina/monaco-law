@@ -1,6 +1,6 @@
 # Article 2-34
 
-Préparation du traitement. - Le mode d'acquisition des données est inclus dans la cotation de la préparation. Les modifications de technique et les réductions pour surdosage tumoral peuvent nécessiter :
+Le mode d'acquisition des données est inclus dans la cotation de la préparation. Les modifications de technique et les réductions pour surdosage tumoral peuvent nécessiter :
 
 - une nouvelle préparation ;
 

@@ -1,6 +1,6 @@
 # Article 3-26
 
-Irradiation par faisceaux de photons ou électrons. - 1° Champs fixes.
+1° Champs fixes.
 
 L'irradiation est cotée : Z 1 ;
 
