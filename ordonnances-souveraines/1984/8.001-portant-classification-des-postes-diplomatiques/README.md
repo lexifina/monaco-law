@@ -1,12 +1,11 @@
 # Ordonnance souveraine n° 8.001 du 9 mai 1984 portant classification des postes diplomatiques et consulaires à l'étranger
 
-Version en vigueur au 2 avril 2011.
+Version en vigueur au 13 décembre 2014.
 
-Source : Legimonaco, https://legimonaco.mc/tnc/ordonnance/1984/05-09-8.001@2011.04.02/
+Source : Legimonaco, https://legimonaco.mc/tnc/ordonnance/1984/05-09-8.001@2014.12.13/
 
 | | |
 | --- | --- |
 | Type | Texte réglementaire |
 | Nature | Ordonnance Souveraine |
 | Date du texte | 9 mai 1984 |
-| Publication |  |

@@ -4,7 +4,7 @@ Les postes consulaires sont les suivants :
 
 - Afrique du Sud : Johannesburg, Cap Town,
 
-- Allemagne (République Fédérale d') : Berlin, Düsseldorf, Frankfort, Hambourg, Munich, Stuttgart ; Düsseldorf, Francfort/Main, Hambourg, Munich, Potsdam, Stuttgart ;
+- Allemagne (République Fédérale d') : Düsseldorf, Francfort/Main, Hambourg, Munich, Potsdam, Stuttgart ;
 
 - Argentine : Buenos Aires ;
 
@@ -22,6 +22,8 @@ Les postes consulaires sont les suivants :
 
 - Burkina Faso : Ouagadougou ;
 
+- Burundi : Bujumbura ;
+
 - Cameroun : Douala ;
 
 - Canada : Montréal, Vancouver, Toronto ;
@@ -31,8 +33,6 @@ Les postes consulaires sont les suivants :
 - Chine (République Populaire de) : Beijing, Hong Kong, Shangai ;
 
 - Chypre : Nicosie ;
-
-- Chili : Valparaiso ;
 
 - Colombie : Bogota ;
 
@@ -56,11 +56,13 @@ Les postes consulaires sont les suivants :
 
 - Estonie : Tallinn ;
 
-- États-Unis d'Amérique : Atlanta, Boston, Chicago, Dallas, Las Vegas, Los Angeles, Miami, New York, San Francisco ;
+- États-Unis d'Amérique : Atlanta, Boston, Chicago, Dallas, Las Vegas, Los Angeles, Miami, New York, La Nouvelle Orléans, San Francisco ;
 
 - Finlande : Helsinki ;
 
 - France : Bordeaux, Calais, Le Havre, Lyon, Marseille, Montpellier, Nice, Papeete, Strasbourg, Toulouse ;
+
+- Gabon : Libreville ;
 
 - Grande-Bretagne : Birmingham, Bristol, Edimbourg, Londres, Manchester ;
 
@@ -92,6 +94,8 @@ Les postes consulaires sont les suivants :
 
 - Liechtenstein : Vaduz ;
 
+- Lituanie : Vilnius ;
+
 - Luxembourg : Luxembourg ;
 
 - Madagascar : Antananarivo ;
@@ -104,7 +108,7 @@ Les postes consulaires sont les suivants :
 
 - Mauritanie : Nouakchott ;
 
-- Mexique : Mexico ; Casablanca ;
+- Mexique : Mexico ;
 
 - Mongolie : Oulan-Bator ;
 
@@ -132,9 +136,17 @@ Les postes consulaires sont les suivants :
 
 - République de Bulgarie : Sofia ;
 
+- République de Corée : Séoul ;
+
 - République Dominicaine : Saint Domingue ;
 
+- République du Kazakhstan : Astana ;
+
 - République de Maurice : Port Louis ;
+
+- République Slovaque : Bratislava ;
+
+- République Tchèque : Prague ;
 
 - Roumanie : Bucarest ;
 
