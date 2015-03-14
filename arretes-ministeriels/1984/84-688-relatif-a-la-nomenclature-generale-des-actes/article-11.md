@@ -35,3 +35,11 @@ Pour chaque praticien, les actes sont notés conformément aux 1° et 2° ci-des
 - c) En odonto-stomatologie, lorsqu'un acte isolé distinct est accompli lors d'une des séances d'un traitement global.
 
 - d) Aux actes d'anatomie et de cytologie pathologiques.
+
+Le cumul des honoraires de la consultation de suivi de la grossesse avec un acte d'échographie biométrique et morphologique de la grossesse : lorsqu'une sage-femme, titulaire d'un diplôme interuniversitaire (DIU) ou d'un diplôme universitaire (DU) d'échographie obstétricale assurant le suivi médical de grossesse, réalise un acte d'échographie biométrique et morphologique de la grossesse normale et une consultation de suivi de la grossesse, elle peut facturer les honoraires de ces actes d'échographie avec les honoraires correspondant à la consultation de suivi de la grossesse.
+
+Cette consultation doit être réalisée conformément aux recommandations de la HAS : examen clinique général et gynécologique, recherche des facteurs de risque, adaptation des traitements en cours, information générale sur la grossesse et l'accouchement, repérage des situations de vulnérabilité, prescription des examens de dépistage, orientation en fonction des situations à risque.
+
+Il est rappelé que ces actes d'échographie biométrique et morphologique de la grossesse ne peuvent être facturés qu'une seule fois par trimestre.
+
+Chacun de ces deux actes (acte d'échographie et consultation) est facturé à taux plein.

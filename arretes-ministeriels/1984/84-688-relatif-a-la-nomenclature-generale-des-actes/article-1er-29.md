@@ -1,7 +1,9 @@
 # Article 1er-29
 
-Séance d'entretien de cathéter(s) en dehors des perfusions y compris le pansement : - cathéter péritonéal : soins au sérum physiologique et pansement............ | 4
+DÉSIGNATION DE L'ACTE | COEFFICIENT | LETTRE - CLÉ
 
-- cathéter veineux central ou site implantable : héparinisation et pansement ............ | 4
+Séance d'entretien de cathéter(s) en dehors des perfusions, y compris le pansement : | |
 
-Pansement de cathéter(s) veineux central ou péritonéal sans héparinisation............ | 3
+Cathéter péritonéal | 4 | AMI ou SFI
+
+Cathéter extériorisé ou site implantable ou cathéter veineux central implanté par voie périphérique | 4 | AMI ou SFI
