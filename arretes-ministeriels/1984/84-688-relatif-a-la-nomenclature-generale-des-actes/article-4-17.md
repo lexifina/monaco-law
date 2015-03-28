@@ -5,5 +5,3 @@
 - 2 - La cotation est majorée de 40 % pour un examen radiographique effectué chez l'enfant de moins de cinq ans.
 
 - 3 - Sauf exception précisée dans la nomenclature, la cotation de toute radiographie comparative est minorée de 60 %.
-
-- 4 (4 abrogé).
