@@ -1,8 +1,8 @@
 # Arrêté ministériel n° 84-688 du 30 novembre 1984 relatif à la nomenclature générale des actes professionnels des médecins, des chirurgiens-dentistes, des sages-femmes et des auxiliaires médicaux
 
-Version en vigueur au 28 mars 2015.
+Version en vigueur au 18 juillet 2015.
 
-Source : Legimonaco, https://legimonaco.mc/tnc/arrete-ministeriel/1984/11-30-84-688@2015.03.28/
+Source : Legimonaco, https://legimonaco.mc/tnc/arrete-ministeriel/1984/11-30-84-688@2015.07.18/
 
 | | |
 | --- | --- |

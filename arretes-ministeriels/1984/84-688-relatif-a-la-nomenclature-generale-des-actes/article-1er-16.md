@@ -1,5 +1,7 @@
 # Article 1er-16
 
+Conditions de prise en charge par l'Assurance maladie chez l'adulte
+
 Traitement des agénésies dentaires multiples liées aux maladies rares, chez l'adulte, avec pose d'implants : Agénésie d'au moins 6 dents permanentes pour l'ensemble de la denture, non compris les dents de sagesse, dont l'une au moins des dents absentes fait partie des dents indiquées dans le tableau suivant :
 
 17, 16, 14, 13, 11 | 21, 23, 24, 26, 27
