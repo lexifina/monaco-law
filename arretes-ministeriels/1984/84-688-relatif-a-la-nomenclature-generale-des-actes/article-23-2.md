@@ -1,7 +1,5 @@
 # Article 23-2
 
-Majoration de coordination infirmière.
-
 Lorsque l'infirmier(ère) réalise à domicile :
 
 - un pansement lourd et complexe inscrit au titre XVI, chapitre Ier, article 3, ou chapitre II, article 5 bis ;

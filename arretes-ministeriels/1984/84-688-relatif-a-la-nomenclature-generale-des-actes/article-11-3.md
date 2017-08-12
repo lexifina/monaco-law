@@ -48,13 +48,9 @@ Le résumé du plan de soins infirmiers constitue le support de la demande d'acc
 
 2) Séance de soins infirmiers, par séance d'une demi-heure, à raison de 4 au maximum par 24 heures............ | 3 AP
 
-La séance de soins infirmiers comprend l'ensemble des actions de soins liées aux fonctions d'entretien et de continuité de la vie, visant à protéger, maintenir, restaurer ou compenser les capacités d'autonomie de la personne.
+Par dérogation à cette disposition et à l'article 11 B des Dispositions générales, la séance de soins infirmiers peut se cumuler avec la cotation d'une perfusion, telle que définie au chapitre Ier ou au chapitre II du présent titre, ou d'un pansement lourd et complexe nécessitant des conditions d'asepsie rigoureuse. ' est supprimé et remplacé par le paragraphe suivant :
 
-La cotation forfaitaire par séance inclut l'ensemble des actes relevant de la compétence de l'infirmier réalisés au cours de la séance, la tenue du dossier de soins et de la fiche de liaison éventuelle.
-
-Par dérogation à cette disposition et à l'article 11 B des Dispositions générales, la séance de soins infirmiers peut se cumuler avec la cotation d'une perfusion, telle que définie au chapitre 1er ou au chapitre II du présent titre, ou d'un pansement lourd et complexe nécessitant des conditions d'aseptie rigoureuse.
-
-La cotation de séances de soins infirmiers est subordonnée à l'élaboration préalable du plan de soins infirmiers. Ces séances ne peuvent être prescrites pour une durée supérieure à trois mois. Leur renouvellement nécessite la prescription et l'élaboration d'un nouveau plan de soins infirmiers.
+Par dérogation à cette disposition et à l'article 11 B des Dispositions générales, la séance de soins infirmiers peut se cumuler avec la cotation d'un pansement lourd et complexe nécessitant des conditions d'asepsie rigoureuse, telle que définie au chapitre Ier du présent titre, ou avec la cotation d'une perfusion ou d'une séance à domicile, de surveillance clinique et de prévention pour un patient à la suite d'une hospitalisation pour épisode de décompensation d'une insuffisance cardiaque ou d'exacerbation d'une bronchopathie chronique obstructive (BPCO), telles que définies au chapitre II du présent titre.
 
 3) Mise en œuvre d'un programme d'aide personnalisée en vue d'insérer ou de maintenir le patient dans son cadre de vie, pendant lequel l'infirmier l'aide à accomplir les actes quotidiens de la vie, éduque son entourage ou organise le relais avec les travailleurs sociaux, par séance d'une demi-heure, à raison de 4 au maximum par 24 heures ............ | 3,1 AP
 
