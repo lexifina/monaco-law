@@ -1,7 +1,5 @@
 # Article 4-4
 
-Divers
-
 Pose d'un capteur de pression intra-crânienne ............ | 40 KKC |
 
 Volet déconipressif ou explorateur ............ | 100 KKC | 40
