@@ -42,7 +42,7 @@ Rééducation des anomalies des fonctions oro-myo-faciales et de l'oralité, par
 
 Rééducation des troubles de la communication et du langage écrit, par séance | 10,1 | AMO | AP
 
-Rééducation des troubles de la cognition mathématique (dyscalculie, troubles du raisonnement logico-mathématique...), par séance | 10,2 | AMO | AP
+Rééducation des troubles de la cognition mathématique (dyscalculie, troubles du raisonnement logico-mathématique..., par séance | 10,2 | AMO | AP
 
 Rééducation des troubles du graphisme et de l'écriture, par séance | 10 | AMO | AP
 
