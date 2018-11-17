@@ -76,7 +76,7 @@ L'avis ponctuel de consultant est accessible à tous les spécialistes quelle qu
 
 b) Honoraires :
 
-L'avis ponctuel de consultant peut être facturé, s'il répond aux conditions rappelées au paragraphe ci-dessus intitulé «Principes généraux' :
+L'avis ponctuel de consultant peut être facturé, s'il répond aux conditions rappelées au paragraphe ci-dessus intitulé «Principes généraux» :
 
 - C2 : consultation au cabinet du médecin spécialiste ;
 

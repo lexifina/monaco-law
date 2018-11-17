@@ -54,4 +54,4 @@ Le pédicure-podologue ayant obtenu un diplôme d'État avant le 1er janvier 201
 
 Le suivi d'une formation sur le thème du pied du patient diabétique et la pratique professionnelle doivent faire l'objet d'une attestation délivrée selon le cas par le responsable de la formation, par le directeur du réseau ou par le responsable du service de diabétologie.
 
-La facturation, le même jour, pour un même patient, de deux séances de prévention ou d'une séance de prévention et d'un acte du titre XII, chapitre II, article 3.- » Actes de Pédicurie ', n'est pas autorisée.
+La facturation, le même jour, pour un même patient, de deux séances de prévention ou d'une séance de prévention et d'un acte du titre XII, chapitre II, article 3.- « Actes de Pédicurie », n'est pas autorisée.
