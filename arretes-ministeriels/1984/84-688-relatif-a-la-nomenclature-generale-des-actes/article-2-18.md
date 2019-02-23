@@ -2,27 +2,29 @@
 
 DÉSIGNATION DE L'ACTE | COEFFICIENT | LETTRE CLÉ | AP
 
-Le bilan orthophonique fait l'objet d'une prescription médicale, accompagnée, si possible, des motivations de la demande de bilan et de tout élément susceptible d'orienter la recherche de l'orthophoniste.Deux types de prescriptions de bilan peuvent être établis :1. Bilan orthophonique avec rééducation si nécessaire :À l'issue de ce bilan, un compte rendu indiquant le diagnostic orthophonique est adressé au prescripteur. Si des séances de rééducation doivent être dispensées, ce compte rendu comprend les objectifs de la rééducation, le nombre et la nature des séances que l'orthophoniste détermine, par dérogation à l'article 5 des dispositions générales. Sauf contre-indication médicale, il établit une demande d'accord préalable ;2. Bilan orthophonique d'investigation :À l'issue de ce bilan, un compte rendu indiquant le diagnostic orthophonique est adressé au prescripteur, accompagné des propositions de l'orthophoniste. Le prescripteur peut alors prescrire une rééducation orthophonique en conformité avec la nomenclature. L'orthophoniste établit une demande d'accord préalable.À la fin du traitement, une note d'évolution est adressée au prescripteur.Le compte rendu de bilan est communiqué au service médical à sa demande.
+Le bilan orthophonique fait l'objet d'une prescription médicale, accompagnée, si possible, des motivations de la demande de bilan et de tout élément susceptible d'orienter la recherche de l'orthophoniste.Deux types de prescriptions de bilan peuvent être établis :1. Bilan orthophonique avec rééducation si nécessaire :À l'issue de ce bilan, un compte rendu indiquant le diagnostic orthophonique est adressé au prescripteur. Si des séances de rééducation doivent être dispensées, ce compte rendu comprend les objectifs de la rééducation, le nombre et la nature des séances que l'orthophoniste détermine, par dérogation à l'article 5 des dispositions générales. Sauf contre-indication médicale, il établit une demande d'accord préalable ;2. Bilan orthophonique d'investigation :À l'issue de ce bilan, un compte rendu indiquant le diagnostic orthophonique est adressé au prescripteur, accompagné des propositions de l'orthophoniste. Le prescripteur peut alors prescrire une rééducation orthophonique en conformité avec la nomenclature. L'orthophoniste établit une demande d'accord préalable.À la fin du traitement, une note d'évolution est adressée au prescripteur.Le compte rendu de bilan est communiqué au service médical à sa demande.Les cotations de cet article ne sont pas cumulables entre elles.
 
 1. Bilan avec compte rendu écrit obligatoire
 
-Bilan de la déglutition et des fonctions vélo-tubo-tympaniques | 22 | AMO |
+Bilan de la déglutition et des fonctions vélo-tubo-tympaniques | 26 | AMO |
 
-Bilan de la phonation | 30 | AMO |
+Bilan de la phonation | 34 | AMO |
 
-Bilan des fonctions oro-myo-faciales et de l'oralité | 30 | AMO |
+Bilan des fonctions oro-myo-faciales et de l'oralité | 34 | AMO |
 
-Bilan de la communication et du langage oral et/ou bilan d'aptitudes à l'acquisition de la communication et du langage écrit | 30 | AMO |
+Bilan de la communication et du langage oral et/ou bilan d'aptitudes à l'acquisition de la communication et du langage écrit | 34 | AMO |
 
-Bilan de la communication et du langage écrit | 30 | AMO |
+Bilan de la communication et du langage écrit | 34 | AMO |
 
-Bilan de la cognition mathématique (troubles du calcul, troubles du raisonnement logico-mathématique...) | 30 | AMO |
+Bilan de la cognition mathématique (troubles du calcul, troubles du raisonnement logico-mathématique...) | 34 | AMO |
 
-Bilan des troubles d'origine neurologique | 36 | AMO |
+Bilan des troubles d'origine neurologique | 40 | AMO |
 
-Bilan des bégaiements et des autres troubles de la fluence | 36 | AMO |
+Bilan des bégaiements et des autres troubles de la fluence | 40 | AMO |
 
-Bilan de la communication et du langage dans le cadre des handicaps moteur, sensoriel et/ou déficiences intellectuelles, des paralysies cérébrales, des troubles du spectre de l'autisme, des maladies génétiques et de la surdité | 36 | |
+Bilan de la communication et du langage dans le cadre des handicaps moteur, sensoriel et/ou déficiences intellectuelles, des paralysies cérébrales, des troubles du spectre de l'autisme, des maladies génétiques et de la surdité | 40 | |
+
+En cas de bilan orthophonique de renouvellement, la cotation du bilan est minorée de 30%.
 
 2. Rééducation individuelle (accord préalable)Pour les actes suivants, la séance doit avoir une durée minimale de 30 minutes, sauf mention particulière.La première série de 30 séances est renouvelable par séries de 20 séances au maximum.Si, à l'issue des 50 premières séances, la rééducation doit être poursuivie, la prescription d'un bilan orthophonique de renouvellement est demandée au prescripteur par l'orthophoniste. La poursuite du traitement est mise en œuvre conformément à la procédure décrite pour le premier type de bilan.
 
