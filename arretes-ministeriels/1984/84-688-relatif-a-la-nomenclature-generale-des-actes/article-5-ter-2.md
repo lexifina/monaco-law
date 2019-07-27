@@ -1,6 +1,6 @@
 # Article 5 ter-2
 
-Désignation de l'acte | Coefficient | Lettre Clé
+Désignation de l'acte | Coefficient | Lettre-clé
 
 Séance à domicile, de surveillance clinique et de prévention pour un patient à la suite d'une hospitalisation pour épisode de décompensation d'une insuffisance cardiaque ou d'exacerbation d'une bronchopathie chronique obstructive (BPCO).Ces séances s'inscrivent dans un programme de suivi infirmier en complément du suivi médical après sortie des patients hospitalisés pour décompensation d'une insuffisance cardiaque ou d'une exacerbation de BPCO.Il est réalisé selon le protocole thérapeutique et de surveillance contenu dans le document de sortie adressé au médecin traitant et aux professionnels de santé désignés par le patient.Selon le protocole thérapeutique et de surveillance, la séance comprend :- l'éducation du patient et/ou de son entourage ;- la vérification de l'observance des traitements médicamenteux et des mesures hygiéno-diététiques dans la vie quotidienne ainsi que l'adhésion du patient aux traitements ;- la surveillance des effets des traitements, de leur tolérance et de leurs effets indésirables ;- la vérification de la bonne utilisation des dispositifs d'auto mesure tensionnelle et de l'oxygénothérapie éventuellement ;- le contrôle des constantes cliniques (poids, œdèmes, pression artérielle, fréquence cardiaque, fréquence respiratoire, cyanose, sueurs, dyspnée...) et de l'état général ;- la participation au dépistage des complications de la maladie et des traitements. | 5,8 | AMI
 

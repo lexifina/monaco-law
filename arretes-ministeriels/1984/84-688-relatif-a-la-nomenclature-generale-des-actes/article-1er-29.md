@@ -1,6 +1,6 @@
 # Article 1er-29
 
-DÉSIGNATION DE L'ACTE | COEFFICIENT | LETTRE - CLÉ
+Désignation de l'acte | Coefficient | Lettre-clé
 
 Séance d'entretien de cathéter(s) en dehors des perfusions, y compris le pansement : | |
 

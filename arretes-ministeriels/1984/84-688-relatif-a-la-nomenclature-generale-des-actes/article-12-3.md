@@ -4,9 +4,9 @@ Garde d'un malade à domicile, nécessitant une surveillance constante et exclus
 
 Par période de six heures :
 
-- entre 8 heures et 20 heures............ | 13 AP
+- entre 8 heures et 20 heures | 13 AP
 
-- entre 20 heures et 8 heures............ | 16 AP
+- entre 20 heures et 8 heures | 16 AP
 
 Les cotations incluent les actes infirmiers.
 

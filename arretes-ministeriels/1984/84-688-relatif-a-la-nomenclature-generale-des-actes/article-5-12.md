@@ -1,6 +1,6 @@
 # Article 5-12
 
-DÉSIGNATION DE L'ACTE | COEFFICIENT | LETTRE -CLÉ
+Désignation de l'acte | Coefficient | Lettre-clé
 
 Le protocole doit comporter :1. Le nom des différents produits injectés ;2. Leur mode, durée et horaires d'administration ;3. Les nombre, durée et horaires des séances par vingt-quatre heures ;4. Le nombre de jours de traitement pour la cure ;5. Les éventuels gestes associés (prélèvements intraveineux, héparinisation...). | |
 

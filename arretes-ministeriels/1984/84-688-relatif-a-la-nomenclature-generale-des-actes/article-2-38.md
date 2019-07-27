@@ -2,17 +2,17 @@
 
 Scintigraphie plane statique :
 
-Par incidence............ | 30
+Par incidence | 30
 
-Avec un plafond, quel que soit le nombre d'organes, de............ | 100
+Avec un plafond, quel que soit le nombre d'organes, de | 100
 
-Examen du corps entier par dispositif spécialisé ............ | 100
+Examen du corps entier par dispositif spécialisé | 100
 
-Supplément pour quantification nécessitant le traitement informatique des données scintigraphiques............ | 30
+Supplément pour quantification nécessitant le traitement informatique des données scintigraphiques | 30
 
-Scintigraphie plane séquentielle et/ou étude dynamique quantitative nécessitant le traitement informatique des données scintigraphiques (la quantification par ordinateur est comprise dans la cotation) ............ | 150
+Scintigraphie plane séquentielle et/ou étude dynamique quantitative nécessitant le traitement informatique des données scintigraphiques (la quantification par ordinateur est comprise dans la cotation) | 150
 
-Tomoscintigraphie comportant la réalisation de plusieurs coupes tomographiques par caméra tomographique associée à un ordinateur ............ | 150
+Tomoscintigraphie comportant la réalisation de plusieurs coupes tomographiques par caméra tomographique associée à un ordinateur | 150
 
 En cas de scintigraphie plane et de tomoscintigraphie d'un même organe, la cotation applicable est plafonnée à 150.
 

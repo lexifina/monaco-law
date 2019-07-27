@@ -42,7 +42,7 @@ Contrôles balistiques radiologiques ou par imagerie portale.
 
 Ces contrôles peuvent être cotés lors de la mise en route ou lors des séances d'irradiation, par faisceau, selon les modalités figurant dans le tableau ci-dessous. Les faisceaux symétriques ne seront cotés qu'une fois (sauf pour la première semaine, lors de la mise en route du traitement : contrôle impératif de tous les champs, surtout si traitement par collimateur multilames pour détecter champ aberrant ou rotation collimateur inversée).
 
-PAR CONTRÔLE du faisceau | MAXIMUM par semaine de traitement (*) et par faisceau |
+PAR CONTRÔLEdu faisceau | MAXIMUMpar semaine de traitement (*) et par faisceau |
 
 Par gammagraphie | Z 5 | Z 25
 

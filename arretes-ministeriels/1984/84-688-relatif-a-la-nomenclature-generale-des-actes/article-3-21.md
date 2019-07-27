@@ -10,7 +10,7 @@ La séance de perfusion sous surveillance continue comprend la préparation des 
 
 La séance de perfusion supérieure à une heure, sans surveillance continue, comprend la préparation des produits à injecter, la préparation du matériel de perfusion, la pose de la perfusion, l'organisation de contrôles et la gestion des complications éventuelles ; ces contrôles et les interventions à domicile pour complications peuvent donner lieu à des frais de déplacement.
 
-DÉSIGNATION DE L'ACTE | COEFFICIENT | LETTRE -CLÉ
+Désignation de l'acte | Coefficient | Lettre-clé
 
 Forfait pour séance de perfusion courte, d'une durée inférieure ou égale à une heure, sous surveillance continue | 9 | AMI ou SFI
 

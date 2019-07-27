@@ -1,14 +1,10 @@
 # Article 4-16
 
-DÉSIGNATION DE L'ACTE | COEFFICIENT | LETTRE -CLÉ
+Désignation de l'acte | Coefficient | Lettre-clé
 
-Soins portant sur l'appareil respiratoire | |
+Soins portant sur l'appareil respiratoire :Séance d'aérosols à visée prophylactique | 5 | AMI ou SFI
 
-Séance d'aérosols à visée prophylactique | 5 | AMI ou SFI
-
-Injections : | |
-
-Injection intramusculaire ou sous-cutanée | 1,5 | AMI ou SFI
+Injections :Injection intramusculaire ou sous-cutanée | 1,5 | AMI ou SFI
 
 Injection intraveineuse | 2,5 | AMI ou SFI
 

@@ -2,11 +2,15 @@
 
 Désignation de l'acte | Coefficient | Lettre clé
 
-Greffe épithélio conjonctive ou conjonctive sur la gencive- sur un secteur de 1 à 3 dents | 38 | DC ou KC
+Greffe épithélio conjonctive ou conjonctive sur la gencive : | |
+
+- sur un secteur de 1 à 3 dents | 38 | DC ou KC
 
 - sur un sextant | 45 | DC ou KC
 
-Ostéoplastie additive de l'arcade alvéolaire - sur un secteur de 1 à 3 dents | 41 | DC ou KC
+Ostéoplastie additive de l'arcade alvéolaire : | |
+
+- sur un secteur de 1 à 3 dents | 41 | DC ou KC
 
 - sur un secteur de 4 à 6 dents | 129 | DC ou KC
 

@@ -1,8 +1,8 @@
 # Article 2-22
 
-Désignation de l'acte | Lettre-Clé | Coefficient
+Désignation de l'acte | Lettre-clé | Coefficient
 
-Prélèvement cervicovaginal(Prélèvement cervicovaginal pour frottis cytologique | SF | 4,1
+Prélèvement cervicovaginal(Prélèvement cervicovaginal pour frottis cytologique) | SF | 4,1
 
 Pose d'un dispositif intra-utérin | SF | 13,7
 

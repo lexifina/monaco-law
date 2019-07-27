@@ -34,13 +34,13 @@ L : | actes d'anatomie et de cytologie pathologiques pratiqués par le médecin 
 
 Z : | actes utilisant les radiations ionisantes pratiqués par le médecin ou le chirurgien-dentiste.
 
-ZM : | Actes de mammographie pratiqués par le médecin............
+ZM : | Actes de mammographie pratiqués par le médecin.
 
 ZN : | actes utilisant des radioéléments en sources non scellées pratiqués par le médecin.
 
 SPM ou SCP : | actes d'orthopédie dento-faciale, actes pour obturations dentaires définitives et traitement des parodontoses et actes de prothèse dentaire respectivement pratiqués par le médecin ou le chirurgien-dentiste.
 
-DIMP : | actes de prothèse dentaire réalisée sur implant
+DIMP : | actes de prothèse dentaire réalisée sur implant.
 
 D ou DC : | actes autres que d'orthopédie, dento-faciale, d'obturations dentaires définitives, de traitement des parodontoses et de prothèse dentaire pratiqués par le chirurgien-dentiste. La lettre-clé DC est utilisée par le chirurgien-dentiste pour les actes affectés à la lettre KC à la deuxième partie de la nomenclature.
 
@@ -64,9 +64,9 @@ AMO : | actes pratiqués par l'orthophoniste.
 
 AMY : | actes pratiqués par l'aide-orthoptiste.
 
-CGSF : | examen médical de suivi de grossesse réalisé par la sage-femme ;
+CGSF : | examen médical de suivi de grossesse réalisé par la sage-femme.
 
-SP : | séance de suivi postnatal réalisé par la sage-femme ;
+SP : | séance de suivi postnatal réalisé par la sage-femme.
 
 POD | actes de prévention pratiqué par le pédicure-podologue.
 

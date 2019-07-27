@@ -10,9 +10,9 @@ Exceptions :
 
 a) la consultation donnée par un chirurgien ou un spécialiste qui examine un malade pour la première fois dans un établissement de soins peut être notée sur la feuille de maladie en sus de l'intervention chirurgicale qui lui fait immédiatement suite lorsque cette intervention est pratiquée d'urgence et entraîne l'hospitalisation du malade ;
 
-b) le cumul des honoraires de l'acte de prélèvement cervicovaginal du titre XI, chapitre Ier, article 2, avec ceux de la consultation.
+b) le cumul des honoraires de l'acte de prélèvement cervicovaginal (code CCAM JKHD001) avec ceux de la consultation.
 
-Dans ce cas, l'acte de consultation est tarifé à taux plein et l'acte technique est tarifé à 50 % de sa valeur. Ce prélèvement n'est pris en charge qu'une fois tous les trois ans, dans le cadre du dépistage du cancer du col utérin, après la réalisation de deux frottis cervico-vaginaux annuels normaux chez les femmes de 25 à 65 ans.
+Dans ce cas, l'acte de consultation et l'acte technique sont tarifés à taux plein. Ce prélèvement n'est pris en charge qu'une fois tous les trois ans, dans le cadre du dépistage du cancer du col utérin, après la réalisation de deux frottis cervico-vaginaux annuels normaux chez les femmes de 25 à 65 ans.
 
 B. - Actes en K, KC, KCC, KE, D. DC, SF. SFI, AMI, AIS, AMP, AMO, AMY effectués au cours d'une même séance. - 1° Lorsqu'au cours d'une même séance plusieurs actes inscrits à la nomenclature sont effectués sur un même malade par le même praticien, l'acte du coefficient le plus important est seul inscrit avec son coefficient propre.
 

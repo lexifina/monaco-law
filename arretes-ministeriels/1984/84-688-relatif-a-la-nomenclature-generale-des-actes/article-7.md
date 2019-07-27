@@ -28,6 +28,6 @@ Elle fixe un délai pour la réception de ces pièces.
 
 Le délai au terme duquel, à défaut de décision expresse, la demande est réputée acceptée ne court qu'à compter de la réception des pièces requises.
 
-Lorsqu'il y a urgence manifeste, le praticien dispense l'acte mais remplit néanmoins la formalité ci-dessus indiquée en portant la mention : «acte d'urgence».
+Lorsqu'il y a urgence manifeste, le praticien dispense l'acte mais remplit néanmoins la formalité ci-dessus indiquée en portant la mention : « acte d'urgence ».
 
-D. - Lorsque la demande d'accord préalable porte sur la réalisation d'appareils de prothèse dentaire ou sur des actes d'orthopédie dento-faciale, l'absence de réponse de la caisse dans un délai de trois semaines, par exception à la règle générale prévue au paragraphe C, vaut rejet de la demande et permet à l'assuré d'engager la procédure prévue par les articles 44 et suivants de l'ordonnance souveraine n° 4.739 du 22 juin 1971 relatifs aux contestations «d'ordre médical.»
+D. - Lorsque la demande d'accord préalable porte sur la réalisation d'appareils de prothèse dentaire ou sur des actes d'orthopédie dento-faciale, l'absence de réponse de la caisse dans un délai de trois semaines, par exception à la règle générale prévue au paragraphe C, vaut rejet de la demande et permet à l'assuré d'engager la procédure prévue par les articles 44 et suivants de l'ordonnance souveraine n° 4.739 du 22 juin 1971 relatifs aux contestations « d'ordre médical. »

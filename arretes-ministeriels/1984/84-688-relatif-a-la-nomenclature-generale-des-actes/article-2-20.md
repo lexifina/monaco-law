@@ -10,13 +10,13 @@ Un examen de contrôle peut être effectué à l'issue d'un délai de trois mois
 
 Tout examen supplémentaire, motivé par une évolution clinique inhabituelle, doit faire l'objet d'une demande d'accord préalable. |
 
-Enregistrement polygraphique ventilatoire ............ | 43
+Enregistrement polygraphique ventilatoire | 43
 
 Enregistrement nocturne d'une durée minimale de six heures, associant une mesure de la saturation artérielle en oxygène effectuée par oxymétrie, une mesure de flux aérien naso-buccal, une mesure des efforts respiratoires et éventuellement une mesure de la position corporelle. |
 
 Le compte rendu doit comporter la durée de l'enregistrement (heures de début et de fin), le nombre d'apnées et d'hypopnées par heure (durée moyenne et durée maximale), le pourcentage respectif des événements obstructifs, centraux et mixtes, le nombre de désaturations, la saturation minimum, le temps passé avec une saturation inférieure à 90 %. |
 
-Enregistrement polysomnographique ............ | 71
+Enregistrement polysomnographique | 71
 
 Outre les enregistrements prévus dans le cadre de la polygraphie, cet examen doit comporter un électroencéphalogramme (une dérivation), un électroculogramme (une dérivation), un électromyogramme (une dérivation). |
 

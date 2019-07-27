@@ -24,7 +24,7 @@ Bilan des bégaiements et des autres troubles de la fluence | 40 | AMO |
 
 Bilan de la communication et du langage dans le cadre des handicaps moteur, sensoriel et/ou déficiences intellectuelles, des paralysies cérébrales, des troubles du spectre de l'autisme, des maladies génétiques et de la surdité | 40 | |
 
-En cas de bilan orthophonique de renouvellement, la cotation du bilan est minorée de 30%.
+En cas de bilan orthophonique de renouvellement, la cotation du bilan est minorée de 30 %.
 
 2. Rééducation individuelle (accord préalable)Pour les actes suivants, la séance doit avoir une durée minimale de 30 minutes, sauf mention particulière.La première série de 30 séances est renouvelable par séries de 20 séances au maximum.Si, à l'issue des 50 premières séances, la rééducation doit être poursuivie, la prescription d'un bilan orthophonique de renouvellement est demandée au prescripteur par l'orthophoniste. La poursuite du traitement est mise en œuvre conformément à la procédure décrite pour le premier type de bilan.
 
@@ -49,6 +49,8 @@ Rééducation des troubles de la cognition mathématique (dyscalculie, troubles 
 Rééducation des troubles du graphisme et de l'écriture, par séance | 10 | AMO | AP
 
 Rééducation des retards de parole, des troubles de la communication et du langage oral, par séance | 12,1 | AMO | AP
+
+Pour un patient de 3 à 6 ans inclus : | 12,6 | AMO | AP
 
 Rééducation des bégaiements et des autres troubles de la fluence, par séance | 12,2 | AMO | AP
 

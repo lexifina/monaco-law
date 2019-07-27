@@ -1,9 +1,9 @@
 # Article 3-28
 
-Forfait de base ............ | 20
+Forfait de base | 20
 
 Établissement des courbes : |
 
-Un tracé............ | 10 |
+Un tracé | 10
 
-Par tracé supplémentaire (avec maximum de deux), en supplément ............ | 5 |
+Par tracé supplémentaire (avec maximum de deux), en supplément | 5

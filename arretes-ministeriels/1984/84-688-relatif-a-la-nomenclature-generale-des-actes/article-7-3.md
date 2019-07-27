@@ -1,12 +1,12 @@
 # Article 7-3
 
-Rééducation pour artériopathie des membres inférieurs (claudication, troubles trophiques) : 7.
+Rééducation pour artériopathie des membres inférieurs (claudication, troubles trophiques) : 7,6.
 
-Rééducation pour insuffisance veineuse des membres inférieurs avec retentissement articulaire et/ou troubles trophiques : 7.
+Rééducation pour insuffisance veineuse des membres inférieurs avec retentissement articulaire et/ou troubles trophiques : 7,6.
 
 Rééducation pour lymphœdèmes vrais (après chirurgie et/ou radiothérapie, lymphœdèmes congénitaux) par drainage manuel :
 
-- pour un membre ou pour le cou et la face : 7 ;
+- pour un membre ou pour le cou et la face : 7,6 ;
 
 - pour deux membres : 9.
 

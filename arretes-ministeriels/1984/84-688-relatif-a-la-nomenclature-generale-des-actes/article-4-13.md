@@ -10,7 +10,9 @@ Deux types de forfaits sont pris en charge :
 
 Chaque forfait comprend également la réalisation, par le pédicure-podologue, d'un bilan-diagnostic podologique initial et la transmission au médecin traitant d'une fiche de synthèse au terme du traitement ou chaque année en cas de prolongation de soins, comprenant notamment : les résultats obtenus, des observations ou les difficultés rencontrées, et le cas échéant l'ajustement du diagnostic podologique et du projet thérapeutique.
 
-1 Gradation du groupe international de travail sur le pied diabétique (International Working Group of the Diabetic Foot) Grade 2 * neuropathie sensitive (définie par l'anomalie du test au mono filament de 10 g ou un seuil de perception vibratoire supérieure à 25 V), associée à une artériopathie des membres inférieurs (définie par l'absence des pouls du pied ou un IPS inférieur à 0,90) et/ou à une déformation du pied (hallux valgus, orteils en griffe ou en marteau, proéminence de la tête des métatarsiens).
+1 Gradation du groupe international de travail sur le pied diabétique (International Working Group of the Diabetic Foot).
+
+Grade 2 : neuropathie sensitive (définie par l'anomalie du test au mono filament de 10 g ou un seuil de perception vibratoire supérieure à 25 V), associée à une artériopathie des membres inférieurs (définie par l'absence des pouls du pied ou un IPS inférieur à 0,90) et/ou à une déformation du pied (hallux valgus, orteils en griffe ou en marteau, proéminence de la tête des métatarsiens).
 
 2 Gradation du groupe international de travail sur le pied diabétique (International Working Group of the Diabetic Foot).
 
@@ -34,7 +36,7 @@ Chaque séance de soins des forfaits comporte :
 
 L'évaluation du pédicure-podologue, réalisée au cours de la première séance, doit permettre d'établir, en tenant compte du projet du patient, le diagnostic podologique, les objectifs de la prise en charge thérapeutique préventive et éducative, le plan de soins et de choisir les actes et techniques les plus appropriés.
 
-Désignation de l'acte | Coefficient | Lettre-Clé
+Désignation de l'acte | Coefficient | Lettre-clé
 
 Séance de prévention des lésions des pieds à risque de grade 2 ou de grade 3 chez le patient diabétique, d'une durée de l'ordre de 45 minutes ne pouvant être inférieure à 30 minutes, par séance | 1 | POD
 
