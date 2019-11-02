@@ -16,7 +16,7 @@ Forfait pour séance de perfusion courte, d'une durée inférieure ou égale à 
 
 Supplément forfaitaire pour surveillance continue d'une perfusion au-delà de la première heure, par heure (avec un maximum de cinq heures) | 6 | AMI ou SFI
 
-Forfait pour séance de perfusion d'une durée supérieure à une heure avec organisation d'une surveillance | 5 | AMI ou SFI
+Forfait pour séance de perfusion d'une durée supérieure à une heure avec organisation d'une surveillance | 15 | AMI ou SFI
 
 Forfait pour l'organisation de la surveillance d'une perfusion, de la planification des soins, y compris la coordination avec les autres professionnels de santé, les prestataires et les services sociaux, à l'exclusion du jour de la pose et de celui du retrait, par jour (ne peuvent être notés, à l'occasion de cet acte, des frais de déplacements ou des majorations de nuit ou de dimanche) | 4 | AMI ou SFI
 

@@ -204,7 +204,7 @@ Uriage (Isère) | Rhumatologie et séquelles de traumatismes ostéo-articulaires
 
 Ussat-les-Bains (Ariège) | Neurologie. Gynécologie. Maladies de l'appareil génital. Thérapeutique des affections psychosomatiques.
 
-Vals-les-Bains (Ardèche) | Maladies de l'appareil digestif et maladies métaboliques.
+Vals-les-Bains (Ardèche) | Maladies de l'appareil digestif et maladies métaboliques.Rhumatologie
 
 Vernet-les-Bains (Pyrénées-Orientales) | Rhumatologie et séquelles de traumatismes ostéo-articulaires. Voies respiratoires.
 
