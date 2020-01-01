@@ -1,6 +1,6 @@
 # Article 1er-28
 
-Prélèvement par ponction veineuse directe | 1,5
+Prélèvement par ponction veineuse directeCet acte est cumulable à taux plein pour les AMI en dérogation à l'article 11-B. des Dispositions Générales | 1,5AMI ou SFI
 
 Saignée | 5
 

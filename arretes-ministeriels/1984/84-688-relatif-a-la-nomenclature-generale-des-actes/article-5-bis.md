@@ -26,6 +26,6 @@ Cette cotation inclut :
 
 La cotation de cet acte ne se cumule pas avec une prise en charge dans le cadre de la démarche de soins infirmiers prévue au titre XVI, chapitre Ier, article 11.
 
-Pansement lourd et complexe pour un patient diabétique insulino-traité, nécessitant des conditions d'asepsie rigoureuses et une détersion avec défibrination | 4
+Pansement lourd et complexe pour un patient diabétique insulino-traité, nécessitant une détersion avec défibrination | 4 | AMI ou SFI
 
 Ces actes peuvent se cumuler entre eux sans application de l'article 11 B des dispositions générales de la nomenclature générale des actes professionnels.
