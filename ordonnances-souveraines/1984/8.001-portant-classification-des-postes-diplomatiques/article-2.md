@@ -2,7 +2,7 @@
 
 Les postes consulaires sont les suivants :
 
-- Afrique du Sud : Johannesburg, Cap Town,
+- Afrique du Sud : Johannesburg ;
 
 - Allemagne (République Fédérale d') : Düsseldorf, Francfort/Main, Hambourg, Munich, Potsdam, Stuttgart ;
 
@@ -14,7 +14,7 @@ Les postes consulaires sont les suivants :
 
 - Bahamas : Nassau ;
 
-- Belgique : Anvers, Bruxelles, Liège, Ostende ;
+- Belgique : Anvers, Liège, Ostende ;
 
 - Bermudes (Îles) : Hamilton ;
 
@@ -60,7 +60,7 @@ Les postes consulaires sont les suivants :
 
 - Finlande : Helsinki ;
 
-- France : Bordeaux, Calais, Le Havre, Lyon, Marseille, Montpellier, Nice, Papeete, Strasbourg, Toulouse ;
+- France : Bordeaux, Lille, Lyon, Marseille, Nantes, Strasbourg, Toulouse ;
 
 - Gabon : Libreville ;
 
@@ -82,13 +82,15 @@ Les postes consulaires sont les suivants :
 
 - Israël : Tel Aviv ;
 
-- Italie : Bari, Bologne, Cagliari, Florence, Gênes, Livourne, Milan, Naples, Palerme, Rome, Trieste, Turin, Venise, Vintimille ;
+- Italie : Ancône, Bari, Bologne, Cagliari, Florence, Gênes, Milan, Naples, Palerme, Turin, Venise ;
 
 - Jamaïque : Kingston ;
 
 - Japon : Tokyo ;
 
 - Kenya : Nairobi ;
+
+- Lettonie : Riga ;
 
 - Liban : Beyrouth, Tripoli ;
 
@@ -150,7 +152,7 @@ Les postes consulaires sont les suivants :
 
 - Roumanie : Bucarest ;
 
-- Russie (Fédération de) : Moscou, Saint-Pétersbourg ;
+- Russie (Fédération de) : Moscou, Rostov-sur-le-Don, Saint-Pétersbourg ;
 
 - Saint-Marin : Saint-Marin ;
 
@@ -175,6 +177,8 @@ Les postes consulaires sont les suivants :
 - Tunisie : Tunis ;
 
 - Turquie : Istanbul ;
+
+- Vanuatu : Port-Vila ;
 
 - Venezuela : Caracas ;
 
