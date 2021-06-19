@@ -170,6 +170,8 @@ Les postes consulaires sont les suivants :
 
 - Suisse : Bâle, Berne, Genève, Lugano, Zurich ;
 
+- Sultanat d'Oman : Muscat ;
+
 - Thaïlande : Bangkok ;
 
 - Timor-Leste : Dili ;
