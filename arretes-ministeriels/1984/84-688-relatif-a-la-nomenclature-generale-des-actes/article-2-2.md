@@ -58,6 +58,8 @@ AMI : | actes pratiqués par l'infirmier ou l'infirmière à l'exception des act
 
 AIS : | actes infirmiers de soins. La lettre AIS est applicable aux séances de soins infirmiers et aux gardes au domicile des malades.
 
+PAI : | Forfait pour prise en charge du patient pour des soins infirmiers en pratique avancée
+
 AMP : | actes pratiqués par le pédicure.
 
 AMO : | actes pratiqués par l'orthophoniste.
