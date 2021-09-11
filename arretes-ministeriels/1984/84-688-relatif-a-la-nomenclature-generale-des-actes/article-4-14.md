@@ -2,7 +2,7 @@
 
 Rééducation des atteintes périphériques radiculaires ou tronculaires :
 
-- atteintes localisées à un membre ou à la face | 8,3
+- atteintes localisées à un membre ou à la face | 8,5
 
 - atteintes intéressant plusieurs membres | 10
 
@@ -12,7 +12,7 @@ Rééducation de la paraplégie et de la tétraplégie | 11
 
 Rééducation des affections neurologiques stables ou évolutives pouvant regrouper des déficiences diverses (commande musculaire, tonus, sensibilité, équilibre, coordination...) en dehors de l'hémiplégie et de la paraplégie :
 
-Localisation des déficiences à un membre et sa racine | 8,3
+Localisation des déficiences à un membre et sa racine | 8,5
 
 Localisation des déficiences à 2 membres ou plus, ou d'un membre et à tout ou partie du tronc et de la face | 10
 

@@ -1,14 +1,14 @@
 # Article 5-10
 
-Rééducation des maladies respiratoires avec désencombrement urgent (bronchiolite du nourrisson, poussée aiguë au cours d'une pathologie respiratoire chronique) | 8,3
+Rééducation des maladies respiratoires avec désencombrement urgent (bronchiolite du nourrisson, poussée aiguë au cours d'une pathologie respiratoire chronique) | 8,5
 
 Les séances peuvent être réalisées au rythme de deux par jour et la durée est adaptée en fonction de la situation clinique.
 
 Par dérogation aux dispositions liminaires du titre XIV, dans les cas où l'état du patient nécessite la conjonction d'un acte de rééducation respiratoire (pour un épisode aigu) et d'un acte de rééducation d'une autre nature, les dispositions de l'article 11 B des Dispositions générales sont applicables à ces deux actes.
 
-Rééducation des maladies respiratoires, obstructives, restrictives ou mixtes (en dehors des situations d'urgence) | 8,3
+Rééducation des maladies respiratoires, obstructives, restrictives ou mixtes (en dehors des situations d'urgence) | 8,5
 
-Rééducation respiratoire préopératoire ou postopératoire | 8,3
+Rééducation respiratoire préopératoire ou postopératoire | 8,5
 
 Prise en charge kinésithérapique respiratoire du patient atteint de mucoviscidose | 10
 
@@ -30,7 +30,7 @@ La séance comprend :
 
 - kinésithérapie respiratoire ;
 
-- réentrainement à l'exercice sur machine ;
+- réentraînement à l'exercice sur machine ;
 
 - renforcement musculaire ;
 
@@ -50,7 +50,7 @@ La séance comprend :
 
 - kinésithérapie respiratoire en prise en charge individuelle ;
 
-- réentrainement à l'exercice sur machine ;
+- réentraînement à l'exercice sur machine ;
 
 - renforcement musculaire ;
 
