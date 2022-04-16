@@ -116,6 +116,8 @@ Les postes consulaires sont les suivants :
 
 - Mozambique (République du) ; Maputo ;
 
+- Népal : Katmandou ;
+
 - Niger : Niamey ;
 
 - Norvège : Oslo ;
@@ -168,7 +170,7 @@ Les postes consulaires sont les suivants :
 
 - Suède : Göteborg, Stockolm ;
 
-- Suisse : Bâle, Berne, Genève, Lugano, Zurich ;
+- Suisse : Bâle, Berne, Lugano, Zurich ;
 
 - Sultanat d'Oman : Muscat ;
 
