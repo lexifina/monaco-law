@@ -8,7 +8,7 @@ Pansements de brûlure étendue ou de plaie chimique ou thermique étendue, sur 
 
 Pansement de brûlure suite à radiothérapie, sur une surface supérieure à 2 % de la surface corporelle | 4 | AMI
 
-Pansement d'ulcère étendu ou de greffe cutanée, sur une surface supérieure à 60 cm2 | 4 | AMI ou SFI
+Pansement d'ulcère étendu ou de greffe cutanée, sur une surface supérieure à 60 cm² | 4 | AMI ou SFI
 
 Pansement d'amputation nécessitant détersion, épluchage et régularisation | 4 | AMI ou SFI
 

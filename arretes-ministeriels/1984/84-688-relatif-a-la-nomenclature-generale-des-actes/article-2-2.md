@@ -24,6 +24,20 @@ VS : | visite au domicile du malade par le médecin spécialiste qualifié ou le
 
 VNPSY : | visite au domicile du malade par le médecin neuropsychiatre qualifié, psychiatre qualifié ou neurologue qualifié.
 
+TC | consultation à distance réalisée entre un patient et un médecin généraliste en cabinet de ville, dit « téléconsultant ».
+
+TGE | consultation à distance réalisée entre un patient et un médecin généraliste en soins externes d'un établissement de santé dit « téléconsultant ».
+
+TCS | consultation à distance réalisée entre un patient et un médecin spécialiste, autre qu'un neuropsychiatre, un psychiatre ou un neurologue, dit « téléconsultant ».
+
+TCNP | consultation à distance réalisée entre un patient et un médecin spécialiste en neuropsychiatrie, psychiatrie ou neurologie dit « téléconsultant ».
+
+TE1 | acte de téléexpertise de niveau 1 d'un médecin sollicité par un autre médecin.
+
+TE2 | acte de téléexpertise de niveau 2 d'un médecin sollicité par un autre médecin.
+
+TLS, TLD | acte infirmier d'accompagnement d'une consultation à distance réalisée entre un patient et un médecin.
+
 K ou KC : | actes de chirurgie et de spécialités pratiqués par le médecin.
 
 KCC : | actes de chirurgie et de spécialités pratiqués par le médecin spécialiste.

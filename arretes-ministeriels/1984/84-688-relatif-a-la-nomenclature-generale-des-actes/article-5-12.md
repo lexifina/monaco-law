@@ -1,5 +1,7 @@
 # Article 5-12
 
+Traitement à domicile d'un patient atteint de mucoviscidose par perfusions d'antibiotiques sous surveillance continue selon le protocole thérapeutique rédigé par un des médecins de l'équipe soignant le patient.
+
 Désignation de l'acte | Coefficient | Lettre-clé
 
 Le protocole doit comporter :1. Le nom des différents produits injectés ;2. Leur mode, durée et horaires d'administration ;3. Les nombre, durée et horaires des séances par vingt-quatre heures ;4. Le nombre de jours de traitement pour la cure ;5. Les éventuels gestes associés (prélèvements intraveineux, héparinisation...). | |

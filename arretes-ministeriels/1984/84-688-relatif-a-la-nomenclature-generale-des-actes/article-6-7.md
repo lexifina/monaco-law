@@ -21,3 +21,5 @@ Les deux cotations précédentes ne sont pas cumulables avec celles relatives au
 Instillation et/ou lavage vésical (sonde en place) | 1,25
 
 Pose isolée d'un étui pénien, une fois par vingt-quatre heures | 1
+
+Retrait de sonde urinaire | 2
