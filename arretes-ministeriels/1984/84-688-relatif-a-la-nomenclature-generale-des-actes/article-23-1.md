@@ -1,5 +1,7 @@
 # Article 23-1
 
+Majoration pour réalisation par un infirmier d'un acte unique
+
 Lorsqu'au cours de son intervention, l'infirmier(ère) réalise un acte unique de cotation AMI avec un coefficient inférieur ou égal à 1,5 au cabinet ou au domicile du patient, cet acte donne lieu à la majoration d'acte unique (MAU).
 
 Cette majoration peut se cumuler avec la majoration pour jeune enfant définie à l'article 23-3 des Dispositions générales.

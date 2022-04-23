@@ -21,3 +21,11 @@ Pansement nécessitant un méchage ou une irrigation | 4 | AMI ou SFI
 Pansement d'escarre profonde et étendue atteignant les muscles ou les tendons | 4 | AMI ou SFI
 
 Pansement chirurgical avec matériel d'ostéosynthèse extériorisé | 4 | AMI ou SFI
+
+Pansement d'ulcère ou de greffe cutanée, avec pose de compression | 5,1 | AMI
+
+Analgésie topique préalable à un pansement d'ulcère ou d'escarre.L'acte comprend la dépose du pansement, l'application du produit d'analgésie topique, la mise en attente.L'analgésie topique préalable à un pansement d'ulcère ou d'escarre, dans la limite de 8 par épisode de cicatrisation (défini par des soins de plaie et la délivrance de pansement continus, sans intervalle supérieur à 2 mois), renouvelable une fois au plus par épisode de cicatrisation.Lorsque l'analgésie topique et le pansement sont réalisés au cours de la même séance, les cotations de ces deux actes peuvent se cumuler entre eux à taux plein en dérogation des dispositions du B de l'article 11B des Dispositions générales. | 1,1 | AMI
+
+Pose de système de traitement par pression négative (console et pansement) à usage unique avec pansement faisant office de réservoir.Prescription initiale hospitalière pour 30 jours et pouvant être renouvelée une fois au maximum. Suivi hebdomadaire par le prescripteur initial de l'évolution de la plaie et de l'état général du patient.Indications médicales selon les recommandations HAS : traitement de seconde intention des plaies chroniques (ulcères de jambe veineux ou mixtes à prédominance veineuse et plaies du pied diabétique) faiblement à modérément exsudatives, après échec d'un traitement de première intention bien conduit.Un nouveau système de traitement est posé lorsque le système en place est saturé ou après 7 jours de traitement. | 4,6 | AMI
+
+Mise en place de pansement additionnel (sans changement de console) pour traitement par pression négative (TPN) à usage unique avec pansement faisant office de réservoir.Indications médicales selon les recommandations HAS. | 2,1 | AMI

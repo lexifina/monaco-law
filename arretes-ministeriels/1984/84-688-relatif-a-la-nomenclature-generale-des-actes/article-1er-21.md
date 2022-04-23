@@ -16,10 +16,8 @@ Ces deux derniers actes ne sont cotables que s'ils sont pratiqués par un pratic
 
 Électrocardiogramme continu de longue durée (HOLTER) d'une durée minimum de 24 heures avec établissement d'un compte rendu détaillé | 40
 
-Électrocardiogramme avec épreuve d'effort dans une salle disposant des moyens nécessaires à la réanimation (1) | 40
+Électrocardiogramme avec épreuve d'effort dans une salle disposant des moyens nécessaires à la réanimation | 40
 
-Réadaptation à l'effort des patients atteints de pathologies cardiaques dans une salle disposant des moyens nécessaires à la réanimation avec un maximum de vingt séances, sur accord préalable (1): |
+Réadaptation à l'effort des patients atteints de pathologies cardiaques dans une salle disposant des moyens nécessaires à la réanimation avec un maximum de vingt séances, sur accord préalable: |
 
 La séance | 15
-
-(1) L'électrocardiogramme avec épreuve d'effort, la réadaptation à l'effort des patients cardiaques ne peuvent être pratiqués que dans un établissement de soins comportant une unité de soins intensifs cardiologiques, ou une unité de réanimation ou une salle de surveillance post-interventionnelle, ou dans un établissement de réadaptation des cardiaques disposant d'une salle de réanimation.

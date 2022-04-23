@@ -12,10 +12,10 @@ Pansements de trachéotomie y compris l'aspiration et l'éventuel changement de 
 
 Ablation de fils ou d'agrafes, dix ou moins, y compris le pansement éventuel | 2 | AMI ou SFI
 
-Ablation de fils ou d'agrafes, plus de dix, y compris le pansement éventuelPansement de plaies opératoires étendues ou multiples, après abdominoplastie ou chirurgie mammaire. | 4 | AMI ou SFI
+Ablation de fils ou d'agrafes, plus de dix, y compris le pansement éventuel | 4 | AMI ou SFI
 
-Dans le cadre de la chirurgie mammaire et en cas de bilatéralité, deux actes peuvent être facturés, le deuxième en application de l'article 11B des Dispositions Générales | 3 | AMI
+Pansement de plaies opératoires étendues ou multiples, après abdominoplastie ou chirurgie mammaire.Dans le cadre de la chirurgie mammaire et en cas de bilatéralité, deux actes peuvent être facturés, le deuxième à 50% de son coefficient en application des dispositions du B de l'article 11 des Dispositions générales | 3 | AMI
 
-Pansement postopératoire d'exérèses multiples de varices et/ou de ligatures multiples de veines perforantes avec ou sans stripping. Sur un même membre, deux actes au plus peuvent être facturés, le deuxième en application de l'article 11 B des Dispositions Générales. | 3 | AMI
+Pansement postopératoire d'exérèses multiples de varices et/ou de ligatures multiples de veines perforantes avec ou sans stripping.Quelle que soit la localisation des plaies (sur un même membre ou sur deux membres), deux actes au plus peuvent être facturés | 3 | AMI
 
 Autre pansement | 2 | AMI ou SFI

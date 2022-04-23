@@ -29,3 +29,5 @@ La cotation de cet acte ne se cumule pas avec une prise en charge dans le cadre 
 Pansement lourd et complexe pour un patient diabétique insulino-traité, nécessitant une détersion avec défibrination | 4 | AMI ou SFI
 
 Ces actes peuvent se cumuler entre eux sans application de l'article 11 B des dispositions générales de la nomenclature générale des actes professionnels.
+
+Analgésie topique préalable à un pansementL'acte comprend la dépose du pansement, l'application du produit d'analgésie topique et la mise en attente.L'analgésie topique préalable à un pansement, dans la limite de 8 par épisode de cicatrisation (défini par des soins de plaie et la délivrance de pansement continus, sans intervalle supérieur à 2 mois), renouvelable une fois au plus par épisode de cicatrisation. | 1,1 | AMI
