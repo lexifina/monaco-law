@@ -32,6 +32,8 @@ TCS | consultation à distance réalisée entre un patient et un médecin spéci
 
 TCNP | consultation à distance réalisée entre un patient et un médecin spécialiste en neuropsychiatrie, psychiatrie ou neurologie dit « téléconsultant ».
 
+TCSF | consultation à distance réalisée entre un patient et une sage-femme, dite « téléconsultant »
+
 TE1 | acte de téléexpertise de niveau 1 d'un médecin sollicité par un autre médecin.
 
 TE2 | acte de téléexpertise de niveau 2 d'un médecin sollicité par un autre médecin.
@@ -82,7 +84,7 @@ AMY : | actes pratiqués par l'aide-orthoptiste.
 
 CGSF : | examen médical de suivi de grossesse réalisé par la sage-femme.
 
-SP : | séance de suivi postnatal réalisé par la sage-femme.
+SP : | Séance de suivi ou d'entretien postnatal réalisé par la sage-femme
 
 POD | actes de prévention pratiqué par le pédicure-podologue.
 
