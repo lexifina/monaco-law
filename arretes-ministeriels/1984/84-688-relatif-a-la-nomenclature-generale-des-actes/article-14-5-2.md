@@ -1,6 +1,6 @@
 # Article 14.5.2
 
-Une téléexpertise est une expertise sollicitée par un professionnel médical dit « professionnel médical requérant » et donnée par un médecin ou une sage-femme dit « professionnel médical requis s»,en dehors de la présence du patient concerné. Elle est réalisée avec un équipement adapté dans les conditions fixées par l'article 4 de l' Ordonnance Souveraine n° 9.190 du 8 avril 2022 relative à la télémédecine.
+Une téléexpertise est une expertise sollicitée par un professionnel médical dit « professionnel médical requérant » et donnée par un médecin ou une sage-femme dit « professionnel médical requis », en dehors de la présence du patient concerné. Elle est réalisée avec un équipement adapté dans les conditions fixées par l'article 4 de l' Ordonnance Souveraine n° 9.190 du 8 avril 2022 relative à la télémédecine.
 
 Le recours à la téléexpertise est apprécié au cas par cas par le professionnel médical requérant. La pertinence de la téléexpertise en fonction de la question à traiter est laissée à l'appréciation du professionnel médical requis.
 

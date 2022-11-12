@@ -22,7 +22,7 @@ Le protocole doit comporter : |
 
 Séance de perfusion de substances antimitotiques, quels que soient le ou les produits utilisés : |
 
-Perfusion courte (« bolus »), par séance d'une durée inférieure à six heures | 15 | AP
+Perfusion courte (« bolus » ), par séance d'une durée inférieure à six heures | 15 | AP
 
 Perfusion semi-continue, par séance d'une durée égale ou supérieure à six heures et inférieure à vingt-quatre heures | 20 | AP
 
