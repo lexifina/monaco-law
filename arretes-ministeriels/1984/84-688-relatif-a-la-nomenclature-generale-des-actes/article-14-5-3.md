@@ -2,7 +2,7 @@
 
 L'infirmier, en tant que professionnel de santé accompagnant, a notamment pour rôle d'assister le médecin ou la sage-femme dans la réalisation de certains actes participant à l'examen clinique et éventuellement d'accompagner le patient dans la bonne compréhension de la prise en charge proposée.
 
-Selon la situation, deux codes prestation sont prévus pour l'accompagnement du patient par l'infirmier à la téléconsultation réalisée par un « téléconsultant » :
+Selon la situation, deux codes prestation sont prévus pour l'accompagnement du patient par l'infirmier à la téléconsultation réalisée par un « téléconsultant »
 
 - - lorsque l'acte est réalisé au décours d'un soin infirmier, le code prestation est TLS ; dans ce cas, il est cumulable avec les actes réalisés au cours de la même séance, et à taux plein conformément à la lettre d) du chiffre 4 du paragraphe B de l'article 11 de la présente partie ;
 

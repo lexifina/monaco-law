@@ -1,17 +1,29 @@
 # Article 3-7
 
-Traitement chirurgical d'une cellulite ou adénie génienne (incision ou drainage filiforme) | 10 KC |
+Paracentèse du tympan unilatérale | 10 |
 
-Exérèse chirurgicale d'une tumeur maligne suivie de réparation quelle que soit la technique | 60 KCC | 30
+Ablation d'un polype de l'oreille moyenne | 10 KC |
 
-Traitement chirurgical d'une paralysie faciale par réparation plastique musculo-cutanée, quelle que soit la technique | 80 KCC | 30
+Injection transtympanique, avec maximum de quatre | 10 |
 
-Correction de dépression traumatique ou congénitale de la face n'intéressant pas l'orbite, par greffe osseuse, cutanéo-muqueuse, dermo-graisseuse ou par matériau inerte (prélèvement du greffon osseux non compris) | 80 KCC | 30
+Drainage permanent transtympanique sous microscopie pour otite séreuse (traitement global) | 30 |
 
-Traitement chirurgical d'une collection suppurée de la face, y compris éventuellement les extractions dentaires | 40 KCC |
+Traitement des otites chroniques par aspiration sous microscope : | |
 
-Réfection uni ou bilatérale d'un massif osseux par greffe osseuse, cartilagineuse, ou par matériau inerte, intéressant l'orbite, l'os malaire, les maxillaires et la mandibule pour lésion congénitale ou ancienne | 150 KCC | 60
+La séance (avec maximum de six séances) | 10 |
 
-Comblement bilatéral de dépressions sous-cutanées oro-faciales liées à une lipodystrophie iatrogène par autotransplantation de cellules graisseuses, y compris leur prélèvement, leur préparation et leur réinjection | AP 120 KCC | 60
+Mastoïdectomie | 80 KCC | 30
 
-Réinjection bilatérale complémentaire par autotransplantation de cellules graisseuses, y compris leur prélèvement et leur préparation, après un premier traitement par lipodystrophie iatrogène | AP 30 KCC |
+Évidement pétro-mastoïdien | 120 KCC | 50
+
+Exploration chirurgicale de l'oreille moyenne sous microscope | 80 KCC | 30
+
+Myringoplastie simple | 80 KCC | 30
+
+Mobilisation de l'étrier | 80 KCC | 30
+
+Fenestration, trépanation, labyrinthique, platinectomie totale ou partielle reconstitutive | 150 KCC | 60
+
+Tympanoplastie (y compris le temps osseux), quelle que soit la technique | 150 KCC | 60
+
+Résection du rocher pour tumeur de l'oreille moyenne | 200 KCC | 110

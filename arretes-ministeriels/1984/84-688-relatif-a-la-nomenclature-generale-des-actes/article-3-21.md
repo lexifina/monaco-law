@@ -1,27 +1,31 @@
 # Article 3-21
 
-Ces actes sont réalisés soit en application d'une prescription médicale qui, sauf urgence, est écrite, qualitative et quantitative, datée et signée, soit en application d'un protocole écrit, qualitatif et quantitatif préalablement établi, daté et signé par un médecin.
+Désignation de l'acte | Coefficient | Lettre clé
 
-La séance de perfusion permet d'administrer chez un patient des solutés et/ou des médicaments de façon continue ou discontinue par voie veineuse ou par voie sous-cutanée ou par voie endorectale.
+Bilan à la première prise en charge d'une plaie nécessitant un pansement lourd et complexe. Par dérogation à l'article 5 des Dispositions Générales, la prescription médicale des pansements de plaies comprend aussi la réalisation du bilan dans les conditions citées ci-dessous.Une séance au plus peut être facturée annuellement pour les plaies dont la durée de prise en charge est supérieure à un an ; pour les plaies d'une durée inférieure à un an, un nouveau bilan pourrait être réalisé en cas de récidive définie par une interruption des soins liés à la plaie d'au moins deux mois.Ce bilan comprend l'évaluation de la situation du patient, l'établissement d'une fiche descriptive de la plaie, l'élaboration d`un projet de soins et la réalisation du pansement.Cet acte n'est pas associable avec la majoration de coordination infirmière définie à l'article 23.2 des Dispositions Générales. | 11 | AMI
 
-Selon le protocole thérapeutique établi par le médecin prescripteur, la perfusion nécessite soit la surveillance continue de l'infirmier, soit l'organisation d'une surveillance pour les perfusions dont la durée est supérieure à une heure.
+Pansements de brûlure étendue ou de plaie chimique ou thermique étendue, sur une surface supérieure à 5 % de la surface corporelle | 4 | AMI ou SFI
 
-La séance de perfusion sous surveillance continue comprend la préparation des produits à injecter, la préparation du matériel de perfusion, la perfusion des produits de façon successive ou simultanée, la surveillance et l'arrêt de la perfusion avec le pansement.
+Pansement de brûlure suite à radiothérapie, sur une surface supérieure à 2 % de la surface corporelle | 4 | AMI
 
-La séance de perfusion supérieure à une heure, sans surveillance continue, comprend la préparation des produits à injecter, la préparation du matériel de perfusion, la pose de la perfusion, l'organisation de contrôles et la gestion des complications éventuelles ; ces contrôles et les interventions à domicile pour complications peuvent donner lieu à des frais de déplacement.
+Pansement d'ulcère étendu ou de greffe cutanée, sur une surface supérieure à 60 cm² | 4 | AMI ou SFI
 
-Désignation de l'acte | Coefficient | Lettre-clé
+Pansement d'amputation nécessitant détersion, épluchage et régularisation | 4 | AMI ou SFI
 
-Forfait pour séance de perfusion courte, d'une durée inférieure ou égale à une heure, sous surveillance continue | 9 | AMI ou SFI
+Pansement de fistule digestive | 4 | AMI ou SFI
 
-Supplément forfaitaire pour surveillance continue d'une perfusion au-delà de la première heure, par heure (avec un maximum de cinq heures) | 6 | AMI ou SFI
+Pansement pour pertes de substance traumatique ou néoplasique, avec lésions profondes, sous aponévrotiques, musculaires, tendineuses ou osseuses | 4 | AMI ou SFI
 
-Forfait pour séance de perfusion d'une durée supérieure à une heure, avec organisation d'une surveillance | 14 | AMI ou SFI
+Pansement nécessitant un méchage ou une irrigation | 4 | AMI ou SFI
 
-Forfait pour arrêt et retrait du dispositif d'une perfusion, y compris le pansement, la tenue du dossier de soins éventuellement la transmission d'informations nécessaires au médecin prescripteur ; ce forfait ne se cumule pas avec un forfait de perfusion sous surveillance continue | 5 | AMI ou SFI
+Pansement d'escarre profonde et étendue atteignant les muscles ou les tendons | 4 | AMI ou SFI
 
-Forfait pour l'organisation de la surveillance d'une perfusion, de la planification des soins, y compris la coordination avec les autres professionnels de santé, les prestataires et les services sociaux, à l'exclusion du jour de la pose et de celui du retrait, par jour (ne peuvent être notés, à l'occasion de cet acte, des frais de déplacements ou des majorations de nuit ou de dimanche) | 4 | AMI ou SFI
+Pansement chirurgical avec matériel d'ostéosynthèse extériorisé | 4 | AMI ou SFI
 
-Changement de flacon(s) ou branchement en Y sur dispositif en place ou intervention pour débranchement ou déplacement du dispositif ou contrôle du débit, pour une perfusion sans surveillance continue, en dehors de la séance de pose | 4, 1 | AMI ou SFI
+Pansement d'ulcère ou de greffe cutanée, avec pose de compression | 5,1 | AMI
 
-Un forfait pour séance de perfusion sous surveillance continue et un forfait pour séance de perfusion d'une durée supérieure à 1 heure avec organisation de la surveillance par contrôle, se cumulent le cas échéant à taux plein par dérogation à l'article 11B des dispositions générales. | |
+Analgésie topique préalable à un pansement d'ulcère ou d'escarre.L'acte comprend la dépose du pansement, l'application du produit d'analgésie topique, la mise en attente.L'analgésie topique préalable à un pansement d'ulcère ou d'escarre, dans la limite de 8 par épisode de cicatrisation (défini par des soins de plaie et la délivrance de pansement continus, sans intervalle supérieur à 2 mois), renouvelable une fois au plus par épisode de cicatrisation.Lorsque l'analgésie topique et le pansement sont réalisés au cours de la même séance, les cotations de ces deux actes peuvent se cumuler entre eux à taux plein en dérogation des dispositions du B de l'article 11B des Dispositions générales. | 1,1 | AMI
+
+Pose de système de traitement par pression négative (console et pansement) à usage unique avec pansement faisant office de réservoir.Prescription initiale hospitalière pour 30 jours et pouvant être renouvelée une fois au maximum. Suivi hebdomadaire par le prescripteur initial de l'évolution de la plaie et de l'état général du patient.Indications médicales selon les recommandations HAS : traitement de seconde intention des plaies chroniques (ulcères de jambe veineux ou mixtes à prédominance veineuse et plaies du pied diabétique) faiblement à modérément exsudatives, après échec d'un traitement de première intention bien conduit.Un nouveau système de traitement est posé lorsque le système en place est saturé ou après 7 jours de traitement. | 4,6 | AMI
+
+Mise en place de pansement additionnel (sans changement de console) pour traitement par pression négative (TPN) à usage unique avec pansement faisant office de réservoir.Indications médicales selon les recommandations HAS. | 2,1 | AMI

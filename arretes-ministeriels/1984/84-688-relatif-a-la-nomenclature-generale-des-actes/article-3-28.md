@@ -1,9 +1,5 @@
 # Article 3-28
 
-Forfait de base | 20
+(Type arthrose, chéloïde, hydrosadénite, névrites et névralgies, etc.) (Accord préalable)
 
-Établissement des courbes : |
-
-Un tracé | 10
-
-Par tracé supplémentaire (avec maximum de deux), en supplément | 5
+Quelles que soient les modalités de l'irradiation (kilovolts, dose, étalement)............ | 70
