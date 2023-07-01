@@ -24,6 +24,10 @@ VS : | visite au domicile du malade par le médecin spécialiste qualifié ou le
 
 VNPSY : | visite au domicile du malade par le médecin neuropsychiatre qualifié, psychiatre qualifié ou neurologue qualifié.
 
+TVA | Forfait mensuel de télésurveillance de niveau 1
+
+TVB | Forfait mensuel de télésurveillance de niveau 2
+
 TC | consultation à distance réalisée entre un patient et un médecin généraliste en cabinet de ville, dit « téléconsultant ».
 
 TGE | consultation à distance réalisée entre un patient et un médecin généraliste en soins externes d'un établissement de santé dit « téléconsultant ».
