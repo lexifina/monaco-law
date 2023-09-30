@@ -64,6 +64,10 @@ Les postes consulaires sont les suivants :
 
 - Gabon : Libreville ;
 
+- Géorgie : Tbilissi ;
+
+- Ghana : Accra ;
+
 - Grande-Bretagne : Birmingham, Bristol, Edimbourg, Londres, Manchester ;
 
 - Grèce : Athènes ;
@@ -101,6 +105,8 @@ Les postes consulaires sont les suivants :
 - Luxembourg : Luxembourg ;
 
 - Madagascar : Antananarivo ;
+
+- Malaisie : Kuala Lumpur ;
 
 - Mali : Bamako ;
 
