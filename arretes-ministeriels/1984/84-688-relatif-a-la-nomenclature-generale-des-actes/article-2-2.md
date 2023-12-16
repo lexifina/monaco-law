@@ -24,6 +24,8 @@ VS : | visite au domicile du malade par le médecin spécialiste qualifié ou le
 
 VNPSY : | visite au domicile du malade par le médecin neuropsychiatre qualifié, psychiatre qualifié ou neurologue qualifié.
 
+MCY | Consultation réalisée au cabinet par un psychiatre dans les deux jours ouvrables suivant la demande du médecin traitant
+
 TVA | Forfait mensuel de télésurveillance de niveau 1
 
 TVB | Forfait mensuel de télésurveillance de niveau 2
@@ -38,9 +40,7 @@ TCNP | consultation à distance réalisée entre un patient et un médecin spéc
 
 TCSF | consultation à distance réalisée entre un patient et une sage-femme, dite « téléconsultant »
 
-TE1 | acte de téléexpertise de niveau 1 d'un médecin sollicité par un autre médecin.
-
-TE2 | acte de téléexpertise de niveau 2 d'un médecin sollicité par un autre médecin.
+TE2 | acte de téléexpertise d'un médecin ou d'une sage-femme sollicitée par un autre professionnel de santé
 
 TLS, TLD | acte infirmier d'accompagnement d'une consultation à distance réalisée entre un patient et un médecin.
 
@@ -78,7 +78,7 @@ AMI : | actes pratiqués par l'infirmier ou l'infirmière à l'exception des act
 
 AIS : | actes infirmiers de soins. La lettre AIS est applicable aux séances de soins infirmiers et aux gardes au domicile des malades.
 
-PAI : | Forfait pour prise en charge du patient pour des soins infirmiers en pratique avancée
+PAI : | soins infirmiers en pratique avancée
 
 AMP : | actes pratiqués par le pédicure.
 

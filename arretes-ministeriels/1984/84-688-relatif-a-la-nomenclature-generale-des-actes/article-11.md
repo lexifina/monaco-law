@@ -8,9 +8,9 @@ Seul l'acte dont les honoraires sont les plus élevés est noté sur la feuille 
 
 Exceptions :
 
-a) la consultation donnée par un chirurgien ou un spécialiste qui examine un malade pour la première fois dans un établissement de soins peut être notée sur la feuille de maladie en sus de l'intervention chirurgicale qui lui fait immédiatement suite lorsque cette intervention est pratiquée d'urgence et entraîne l'hospitalisation du malade ;
+- a) la consultation donnée par un chirurgien ou un spécialiste qui examine un malade pour la première fois dans un établissement de soins peut être notée sur la feuille de maladie en sus de l'intervention chirurgicale qui lui fait immédiatement suite lorsque cette intervention est pratiquée d'urgence et entraîne l'hospitalisation du malade ;
 
-b) le cumul des honoraires de l'acte de prélèvement cervicovaginal (code CCAM JKHD001) avec ceux de la consultation.
+- b) le cumul des honoraires de l'acte de prélèvement cervicovaginal (code CCAM JKHD001) avec ceux de la consultation.
 
 Dans ce cas, l'acte de consultation et l'acte technique sont tarifés à taux plein. Ce prélèvement n'est pris en charge qu'une fois tous les trois ans, dans le cadre du dépistage du cancer du col utérin, après la réalisation de deux frottis cervico-vaginaux annuels normaux chez les femmes de 25 à 65 ans.
 
@@ -36,7 +36,9 @@ Pour chaque praticien, les actes sont notés conformément aux 1° et 2° ci-des
 
 - d) Aux actes d'anatomie et de cytologie pathologiques ;
 
-- e) Aux actes d'accompagnement infirmier à la téléconsultation TLS et TLD.
+- e) Aux actes d'accompagnement infirmier à la téléconsultation TLS et TLD ;
+
+- f) Aux actes infirmiers de vaccination réalisés à domicile.
 
 Le cumul des honoraires de la consultation de suivi de la grossesse avec un acte d'échographie biométrique et morphologique de la grossesse : lorsqu'une sage-femme, titulaire d'un diplôme interuniversitaire (DIU) ou d'un diplôme universitaire (DU) d'échographie obstétricale assurant le suivi médical de grossesse, réalise un acte d'échographie biométrique et morphologique de la grossesse normale et une consultation de suivi de la grossesse, elle peut facturer les honoraires de ces actes d'échographie avec les honoraires correspondant à la consultation de suivi de la grossesse.
 

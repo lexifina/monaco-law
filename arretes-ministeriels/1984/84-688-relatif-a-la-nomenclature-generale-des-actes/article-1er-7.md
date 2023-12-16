@@ -26,26 +26,14 @@ Bilan d'une amblyopie avec établissement d'un compte rendu tenu à la dispositi
 
 3) Actes de rééducation
 
-Les actes de rééducation s'adressent à des personnes atteintes de déséquilibres binoculaires, d'hétérophories, de strabismes, d'amblyopie fonctionnelle ou à des personnes ayant une déficience visuelle d'origine organique ou fonctionnelle susceptibles de compromettre les apprentissages ou la réalisation des actes essentiels au maintien de l'autonomie. | | |
+Les actes de rééducation s'adressent à des personnes atteintes de déséquilibres binoculaires, d'hétérophories, de strabismes, d'amblyopie fonctionnelle ou à des personnes ayant une déficience visuelle d'origine organique ou fonctionnelle susceptibles de compromettre les apprentissages ou la réalisation des actes essentiels au maintien de l'autonomie.L'orthoptiste informe le médecin prescripteur de l'éventuelle adaptation ou du renouvellement du traitement en fonction de son évolution et de l'état de santé du patient. À tout moment, le médecin prescripteur peut intervenir, en concertation avec l'orthoptiste, pour demander une modification du protocole thérapeutique ou interrompre le traitement.À l'issue de la dernière séance, l'orthoptiste adresse au médecin prescripteur une fiche retraçant l'évolution du traitement orthoptique. Celle-ci est tenue à la disposition du patient et du service médical à sa demande.Une demande d'accord préalable doit être obligatoirement formulée pour tout renouvellement. | | |
 
-L'orthoptiste informe le médecin prescripteur de l'éventuelle adaptation ou du renouvellement du traitement en fonction de son évolution et de l'état de santé du patient. À tout moment, le médecin prescripteur peut intervenir, en concertation avec l'orthoptiste, pour demander une modification du protocole thérapeutique ou interrompre le traitement. | | |
+Rééducation d'une déficience visuelle d'origine organique ou fonctionnelle, de l'ordre de 30 mn pour les patients de 16 ans et de moins de 16 ans, de l'ordre de 45 mn pour les patients de plus de 16 ans.Cette rééducation est destinée : - aux patients ayant une pathologie oculaire ou des lésions d'origine traumatique, tumorale, neurologique et/ou vasculaire entraînant une déficience visuelle ; - aux patients ayant des troubles des apprentissages et/ou des troubles neuro visuels objectivés dans le cadre d'un bilan pluridisciplinaire (médical et paramédical) ; | | |
 
-À l'issue de la dernière séance, l'orthoptiste adresse au médecin prescripteur une fiche retraçant l'évolution du traitement orthoptique. Celle-ci est tenue à la disposition du patient et du service médical à sa demande. | | |
+- patients de plus de 16 ans ; - patients de 16 ans et moins de 16 ans. | 1812 | AMYAMY |
 
-Rééducation d'une déficience visuelle d'origine organique ou fonctionnelle, de l'ordre de 30 mn pour les patients de 16 ans et de moins de 16 ans, de l'ordre de 45 mn pour les patients de plus de 16 ans. | | |
+Traitement de l'amblyopie par série de vingt séances de l'ordre de 20 minutes, par séance ; au-delà de 20 séances, l'orthoptiste établit une demande d'accord préalable dans le cadre de la prescription médicale initiale. | 5,8 | AMY |
 
-Cette rééducation est destinée : | | |
+Traitement du strabisme par série de vingt séances de l'ordre de 20 minutes par séance ; au-delà de 20 séances, l'orthoptiste établit une demande d'accord préalable dans le cadre de la prescription médicale initiale. | 6,5 | AMY |
 
-- aux patients ayant une pathologie oculaire ou des lésions d'origine traumatique, tumorale, neurologique et/ou vasculaire entraînant une déficience visuelle ; | | |
-
-- aux patients ayant des troubles des apprentissages et/ou des troubles neuro visuels objectivés dans le cadre d'un bilan pluridisciplinaire (médical et paramédical) ; | | |
-
-- patients de plus de 16 ans ; | 18 | AMY | AP
-
-- patients de 16 ans et moins de 16 ans. | 12 | AMY | AP
-
-Traitement de l'amblyopie par série de vingt séances de l'ordre de 20 minutes, par séance ; au-delà de 20 séances, l'orthoptiste établit une nouvelle demande d'accord préalable dans le cadre de la prescription médicale initiale. | 5,8 | AMY | AP
-
-Traitement du strabisme par série de vingt séances de l'ordre de 20 minutes par séance ; au-delà de 20 séances, l'orthoptiste établit une nouvelle demande d'accord préalable dans le cadre de la prescription médicale initiale. | 6,5 | AMY | AP
-
-Traitement des hétérophories et des déséquilibres binoculaires par série de vingt séances de l'ordre de 20 minutes, par séance ; au-delà de 20 séances, l'orthoptiste établit une nouvelle demande d'accord préalable dans le cadre de la prescription médicale initiale. | 4 | AMY | AP
+Traitement des hétérophories et des déséquilibres binoculaires par série de vingt séances de l'ordre de 20 minutes, par séance ; au-delà de 20 séances, l'orthoptiste établit une demande d'accord préalable dans le cadre de la prescription médicale initiale. | 4 | AMY |
