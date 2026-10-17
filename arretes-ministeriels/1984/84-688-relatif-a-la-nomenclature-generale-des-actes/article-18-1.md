@@ -1,3 +1,0 @@
-# Article 18-1
-
-Par dérogation à l'article 22 des dispositions générales de la nomenclature générale des actes professionnels des médecins, des chirurgiens dentistes, des sages-femmes et des auxiliaires médicaux, la consultation pré-anesthésique peut donner lieu à une cotation C2 pour un patient dont l'état clinique est évalué au niveau 3 ou supérieur de la classification de l'American Society of Anesthesiologists (classification ASA). Cette consultation donne lieu à un compte rendu écrit destiné au Médecin anesthésiste qui pratiquera l'anesthésie opératoire, à l'opérateur ainsi qu'au Médecin traitant. Le dossier d'anesthésie comporte les éléments médicaux ayant conduit à l'évaluation du score ASA du patient.
