@@ -32,6 +32,10 @@ Le montant de l'aide à l'achat d'un véhicule écologique est ainsi fixé :
 
 - 0 | 40 % du prix du véhicule (plafonné à 4.500 €)
 
-- 4°) Pour les véhicules mentionnés au c) du 1°) de l'article A. 172 1 1 une aide d'un montant de 30 %, hors option du véhicule, plafonné à 400 €, est accordée.
+- 4°) Pour les vélos à assistance électrique mentionnés au d) de l'article A. 172‑1‑1, une aide correspondant à 50 % du prix du véhicule, hors options, est accordée. Cette aide est plafonnée à 2.500 euros.
+
+- Pour les vélos à assistance électrique de type cargo ou longtail, une aide complémentaire de 500 euros est accordée.
+
+- Est considéré comme un vélo à assistance électrique de type cargo ou longtail tout vélo à assistance électrique spécialement conçu pour le transport de marchandises ou de personnes et équipé d'un espace de chargement ou d'un porte-bagages allongé permettant cet usage. Cette qualité est établie au regard des caractéristiques techniques figurant sur la documentation du fabricant ou du distributeur.
 
 - 5°) Pour tout véhicule éligible à l'aide au titre du a) du 1°) et utilisé dans le cadre d'une activité de taxi ou de véhicule de remise ou véhicule sanitaire léger (VSL), une aide forfaitaire complémentaire de 3.000 € est accordée.
