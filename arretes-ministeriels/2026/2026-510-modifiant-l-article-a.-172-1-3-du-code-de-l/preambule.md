@@ -1,1 +1,5 @@
-Le présent arrêté, publié au Journal de Monaco du 13 novembre 2026, entre en vigueur le 1er décembre 2026. Ses dispositions sont consultables dans la " version à venir " accessible via l'onglet " Historique – voir toutes les versions ".
+Vu la Constitution ;
+
+Vu le Code de l'environnement, notamment ses articles L. 172-1 et L. 250-2 et A. 172-1-1 et suivants ;
+
+Vu la délibération du Conseil de Gouvernement en date du 2 septembre 2026 ;
