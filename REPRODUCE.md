@@ -191,8 +191,7 @@ These choices were made when the tool was written, after looking at the data. Th
 
 ## What an AI model did
 
-This repository was built on 2026-10-28 in **Claude Code**, Anthropic's coding tool, by the model **Claude Opus 5.5**
-(model id `claude-opus-5-5`), working from a brief set at Lexifina: a private git history of Monaco law to the
+This repository was built on 2026-10-28 by an AI model, working from a brief set at Lexifina: a private git history of Monaco law to the
 standard of Lexifina's other law records.
 
 The model:
