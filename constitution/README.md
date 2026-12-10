@@ -103,3 +103,5 @@ Legimonaco <https://legimonaco.mc/constitution> · 2 versions, 1962-12-17 to 200
 | [Article 95](article-95.md) | Titre XI - Révision de la Constitution | 0 |  | in force |
 | [Article 96](article-96.md) | Titre XII - Dispositions finales | 0 |  | in force |
 | [Article 97](article-97.md) | Titre XII - Dispositions finales | 0 |  | in force |
+
+Notes : notes.json reprend l'historique de consolidation et les notes de Légimonaco, article par article.
