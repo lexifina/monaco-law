@@ -7,7 +7,8 @@
 The act is named by its folder (constitution, loi-1362). The article is its number as printed ("1er", "22-2-1",
 "preliminaire"), or "intitule" / "preambule". Every commit carries the day its text applies from in its "In-force:"
 trailer. Commits before 1970 are dated 1970-01-01 because git cannot store older dates, so the day is read from the
-trailer, never from the commit date. Standard library only.
+trailer, never from the commit date. A commit whose In-force a later correction commit fixes (Kind: correction,
+Supersedes: <that commit>) is read on the correction's In-force day. Standard library only.
 """
 import datetime as dt
 import re
@@ -21,15 +22,38 @@ def git(*args: str, cwd=None) -> str:
     return subprocess.run(['git', *args], capture_output=True, text=True, encoding='utf-8', check=True, cwd=cwd).stdout
 
 
+_REDATED: dict = {}
+
+
+def redated(branch: str, cwd=None) -> dict[str, str]:
+    """{commit: in-force day} from the correction commits on branch (Kind: correction) that name the commit in a
+    Supersedes trailer: its own In-force was wrong, and the correction's In-force is the day its text took effect. The
+    commit keeps its place in the history; the newest correction wins."""
+    key = (branch, cwd)
+    if key not in _REDATED:
+        fmt = '%(trailers:key=Supersedes,valueonly,separator=%x1f)%x1e%(trailers:key=In-force,valueonly,separator=)%x1d'
+        out: dict[str, str] = {}
+        for rec in git('log', '--no-merges', '--grep=^Kind: *correction', f'--format={fmt}', branch, cwd=cwd).split('\x1d'):
+            sup, _, day = rec.strip('\n').partition('\x1e')
+            for h in sup.split('\x1f'):
+                if h.strip() and day.strip():
+                    out.setdefault(h.strip(), day.strip())
+        _REDATED[key] = out
+    return _REDATED[key]
+
+
 def commit_on(day: str, path: str, cwd=None, branch: str = 'main') -> str | None:
-    """The last commit touching `path` whose In-force day is on or before `day` (history is linear and in order)."""
+    """The last commit touching `path` whose In-force day is on or before `day` (history is linear and in order); a
+    commit a correction supersedes is dated by the correction (redated())."""
     out = git('log', '--format=%H%x00%(trailers:key=In-force,valueonly,separator=)%x01', branch, '--', path, cwd=cwd)
+    fix = redated(branch, cwd)
     for rec in out.split('\x01'):
         rec = rec.strip()
         if not rec:
             continue
         h, d = rec.split('\x00')
-        if d.strip() and d.strip() <= day:
+        d = fix.get(h, d.strip())
+        if d and d <= day:
             return h
     return None
 
