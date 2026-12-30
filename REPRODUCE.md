@@ -42,10 +42,9 @@ The data was retrieved on 2026-10-28.
 
 ## The build, step by step
 
-1. Every later build ran with `--offline`. `tools/build.py` here is the same file as `scripts/monaco-law/build.py` there (git blob
-   `e5f571755743c0f13010a69cbf962d9b134e60f2`), with `tools/reproduce.py`, which writes this file, `tools/check_repo.py` and
-   `tools/test_repo.py`. The documentation commit is dated 2026-10-28, the day the data was retrieved (the newest file in the cache), not the
-   day of the run.
+1. `tools/build.py` here is the same file as `scripts/monaco-law/build.py` there (git blob `e5f571755743c0f13010a69cbf962d9b134e60f2`), with
+   `tools/reproduce.py`, which writes this file, `tools/check_repo.py` and `tools/test_repo.py`. The documentation commit is dated 2026-10-28,
+   the day the data was retrieved (the newest file in the cache), not the day of the run.
 2. `python -X utf8 scripts/monaco-law/check_repo.py` read every version back from git with
    `tools/en_vigueur_au.py`'s own lookup, on the day it applies from, and compared it with the official page:
    `20 versions checked (2535 files compared byte for byte), 0 mismatches; 20 versions checked word for word against the whole page, 0 mismatches` (against history tip `4a64606d7f3c74a38aeaf08057ae9cab69cb5272`).
